@@ -3,7 +3,7 @@ import { Comparison } from "../conditions/comparison.js";
 import { RARITY } from "../conditions/conditionSet.js";
 import { NameManager } from "../conditions/nameManager.js";
 import { OPERATOR } from "../conditions/operator.js";
-import { LEVEL_NEW, LEVEL_OK, VALUE_BAD } from "../constants.js";
+import { LEVEL_MAP, LEVEL_NEW, LEVEL_OK, VALUE_BAD } from "../constants.js";
 
 export function sectionHides(filter) {
 	leveling(filter);
@@ -17,12 +17,22 @@ function leveling(filter) {
 	let gearNames = NameManager.getGear(CATEGORY.GEAR.subtract(CATEGORY.FLASK));
 	let gearLevels = gearNames.getLevelBreakpoints();
 	gearLevels.forEach((level) => {
-		filter.multiHide((c) => { // Leveling normal/magic class weapons, class armour
-			c.areaLevel = new Comparison(level, OPERATOR.GTE);
-			c.names = new Comparison(gearNames.isCloseDrop(level, 0, false));
-			c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
-		});
+		if (level < LEVEL_MAP) {
+			filter.multiHide((c) => { // Leveling normal/magic class weapons, class armour
+				c.areaLevel = new Comparison(level, OPERATOR.GTE);
+				c.names = new Comparison(gearNames.isCloseDrop(level, 0, false));
+				c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
+			});
+		} else {
+			// Start hiding fodder rares in maps
+			filter.multiHide((c) => { // Leveling class weapons, class armour
+				c.areaLevel = new Comparison(level, OPERATOR.GTE);
+				c.names = new Comparison(gearNames.isCloseDrop(level, 0, false));
+				c.rarity = new Comparison(RARITY.UNIQUE, OPERATOR.LT);
+			});
+		}
 	})
+
 
 	// Flasks
 	let flaskNames = NameManager.getGear(CATEGORY.FLASK);
@@ -42,11 +52,22 @@ function other(filter) {
 		c.categories(CATEGORY.WEAPON_OTHER);
 		c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
 		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
+	}, (c) => { // Low ilvl other weapons
+		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
+		c.categories(CATEGORY.WEAPON_OTHER);
+		c.rarity = new Comparison(RARITY.RARE);
+		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
 	}, (c) => { // Low ilvl normal/magic other armour
-		c.areaLevel = new Comparison(LEVEL_NEW, OPERATOR.GT); // Allow other armour while new
+		c.areaLevel = new Comparison(LEVEL_NEW, OPERATOR.GT); // Start hiding other armour after act 1
 		c.categories(CATEGORY.ARMOUR);
 		c.names = new Comparison(NameManager.getGear(CATEGORY_CUSTOM.ARMOUR_OTHER));
 		c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
+		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
+	}, (c) => { // Low ilvl other armour
+		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
+		c.categories(CATEGORY.ARMOUR);
+		c.names = new Comparison(NameManager.getGear(CATEGORY_CUSTOM.ARMOUR_OTHER));
+		c.rarity = new Comparison(RARITY.RARE);
 		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
 	});
 
@@ -68,9 +89,14 @@ function other(filter) {
 
 function belts(filter) {
 	// Other common gear
-	filter.multiHide((c) => { // Low ilvl normal/magic belts
+	filter.multiHide((c) => { // Lower ilvl normal/magic belts
 		c.categories(CATEGORY.BELT);
 		c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
+		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
+	}, (c) => { // Lower ilvl belts
+		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
+		c.categories(CATEGORY.BELT);
+		c.rarity = new Comparison(RARITY.RARE);
 		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
 	});
 }

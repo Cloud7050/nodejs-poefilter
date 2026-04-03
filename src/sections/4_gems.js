@@ -4,6 +4,7 @@ import { NameManager } from "../conditions/nameManager.js";
 import { PAIR_GEM } from "../constants.js";
 import { EffectSet } from "../effects/effectSet.js";
 
+//TODO continue comments for sections
 export function sectionGems(filter) {
 	uncut(filter);
 	lineage(filter);
