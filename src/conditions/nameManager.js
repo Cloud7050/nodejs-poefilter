@@ -1307,7 +1307,7 @@ export class NameManager {
 			// new Name("Attuned Wand", ), // Lifesprig
 			// new Name("Barbed Spear", TIER.OTHER), // Saitha's Spear
 			// new Name("Bone Wand", ), // Sanguine Diviner
-			// new Name("Changeling Talisman", ), // Amor Mandragora
+			new Name("Changeling Talisman", 0.5), // Amor Mandragora
 			// new Name("Chiming Staff", ), // Sire of Shards, The Burden of Shadows
 			// new Name("Composite Bow", ), // Doomfletch
 			// new Name("Crescent Quarterstaff", ), // Matsya
@@ -1447,7 +1447,7 @@ export class NameManager {
 			// new Name("Heroic Armour", 0.5), // The Coming Calamity
 			// new Name("Hewn Mask", ), // The Hollow Mask
 			// new Name("Hexer's Robe", ), // The Black Doubt
-			// new Name("Hooded Mask", ), // Leer Cast
+			new Name("Hooded Mask", 0.5), // Leer Cast
 			// new Name("Horned Crown", ), // Bronzebeard
 			// new Name("Hunter Hood", ), // Elevore
 			// new Name("Hunting Shoes", ), // Powertread
@@ -1637,7 +1637,7 @@ export class NameManager {
 			new Name("Wide Belt", 0.5), // The Gnashing Sash // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EB3ebnXRT5 // NOTE may not be chanceable but people buy anyway
 
 			new Name("Heavy Belt", 6), // Headhunter // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82eQO8ZcJ
-			new Name("Tribal Mask", 23), // The Vertex // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJoO8KJJt0
+			new Name("Tribal Mask", 19), // The Vertex // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJoO8KJJt0
 		).value(min, max);
 	}
 	// Price of using Omen of the Ancients on normal belts to get Headhunter Heavy Belts

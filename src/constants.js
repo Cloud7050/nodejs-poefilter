@@ -70,7 +70,7 @@ export const ENDGAME_4 = 5000;
 
 //// Changing constants as you play
 // Area level to impact what drop levels are deemed usable
-export const LEVEL_AREA = 28;
+// export const LEVEL_AREA = 28;
 
 // General style defaults by rarity
 export const SIZE_NORMAL = EffectSet.INDEX_WISDOM;

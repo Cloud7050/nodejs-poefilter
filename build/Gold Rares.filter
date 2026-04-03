@@ -1,3 +1,7 @@
+###### [1] GLOBAL ######
+
+### Global style reset
+
 Show
 	#
 
@@ -7,6 +11,10 @@ Show
 	MinimapIcon 0 Grey Circle
 
 	Continue
+
+###### [2] CURRENCIES ######
+
+### Hide bad general currencies
 
 #Hide
 #	Class == "Stackable Currency"
@@ -65,6 +73,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Red Diamond
 
+### General currencies (no map)
+
 Show
 	Class == "Stackable Currency"
 	BaseType == "Scroll of Wisdom"
@@ -122,6 +132,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon -1
 
+### General currencies (map)
+
 Show
 	Class == "Stackable Currency"
 	BaseType == "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Blacksmith's Whetstone" "Glassblower's Bauble" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Orb of Alchemy" "Orb of Augmentation" "Orb of Transmutation" "Perfect Orb of Transmutation" "Regal Orb" "Regal Shard" "Transmutation Shard"
@@ -178,6 +190,8 @@ Show
 	PlayEffect Red
 	CustomAlertSound "renoir.wav" 250
 	MinimapIcon 0 Red Diamond
+
+### Gold (min area level 80)
 
 Hide
 	AreaLevel >= 80
@@ -243,6 +257,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 75)
+
 Hide
 	AreaLevel >= 75
 	Class == "Stackable Currency"
@@ -306,6 +322,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 70)
 
 Hide
 	AreaLevel >= 70
@@ -371,69 +389,7 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
-#Hide
-#	AreaLevel >= 65
-#	Class == "Stackable Currency"
-#	BaseType == Gold
-#	StackSize < 0
-#
-#	SetFontSize 27
-#	SetTextColor 255 239 173 255
-#	SetBackgroundColor 0 0 0 0
-#	SetBorderColor 255 239 173 255
-#	CustomAlertSound "None"
-#	MinimapIcon 2 Yellow Kite
-
-Show
-	AreaLevel >= 65
-	Class == "Stackable Currency"
-	BaseType == Gold
-	StackSize < 200
-
-	SetFontSize 27
-	SetTextColor 255 239 173 255
-	SetBackgroundColor 0 0 0 0
-	SetBorderColor 255 239 173 255
-	CustomAlertSound "None"
-	MinimapIcon 2 Yellow Kite
-
-Show
-	AreaLevel >= 65
-	Class == "Stackable Currency"
-	BaseType == Gold
-	StackSize < 1000
-
-	SetFontSize 32
-	SetTextColor 255 227 74 255
-	SetBackgroundColor 0 0 0 0
-	SetBorderColor 255 227 74 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Yellow UpsideDownHouse
-
-Show
-	AreaLevel >= 65
-	Class == "Stackable Currency"
-	BaseType == Gold
-	StackSize < 2000
-
-	SetFontSize 32
-	SetTextColor 252 220 0 255
-	SetBackgroundColor 0 0 0 0
-	SetBorderColor 252 220 0 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Yellow Cross
-
-Show
-	AreaLevel >= 65
-	Class == "Stackable Currency"
-	BaseType == Gold
-
-	SetFontSize 37
-	SetTextColor 252 220 0 255
-	SetBackgroundColor 0 0 0 0
-	SetBorderColor 252 220 0 255
-	CustomAlertSound "None"
-	MinimapIcon 0 Yellow Cross
+### Gold (min area level 65)
 
 #Hide
 #	AreaLevel >= 65
@@ -498,6 +454,74 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 65)
+
+#Hide
+#	AreaLevel >= 65
+#	Class == "Stackable Currency"
+#	BaseType == Gold
+#	StackSize < 0
+#
+#	SetFontSize 27
+#	SetTextColor 255 239 173 255
+#	SetBackgroundColor 0 0 0 0
+#	SetBorderColor 255 239 173 255
+#	CustomAlertSound "None"
+#	MinimapIcon 2 Yellow Kite
+
+Show
+	AreaLevel >= 65
+	Class == "Stackable Currency"
+	BaseType == Gold
+	StackSize < 200
+
+	SetFontSize 27
+	SetTextColor 255 239 173 255
+	SetBackgroundColor 0 0 0 0
+	SetBorderColor 255 239 173 255
+	CustomAlertSound "None"
+	MinimapIcon 2 Yellow Kite
+
+Show
+	AreaLevel >= 65
+	Class == "Stackable Currency"
+	BaseType == Gold
+	StackSize < 1000
+
+	SetFontSize 32
+	SetTextColor 255 227 74 255
+	SetBackgroundColor 0 0 0 0
+	SetBorderColor 255 227 74 255
+	CustomAlertSound "None"
+	MinimapIcon 1 Yellow UpsideDownHouse
+
+Show
+	AreaLevel >= 65
+	Class == "Stackable Currency"
+	BaseType == Gold
+	StackSize < 2000
+
+	SetFontSize 32
+	SetTextColor 252 220 0 255
+	SetBackgroundColor 0 0 0 0
+	SetBorderColor 252 220 0 255
+	CustomAlertSound "None"
+	MinimapIcon 1 Yellow Cross
+
+Show
+	AreaLevel >= 65
+	Class == "Stackable Currency"
+	BaseType == Gold
+
+	SetFontSize 37
+	SetTextColor 252 220 0 255
+	SetBackgroundColor 0 0 0 0
+	SetBorderColor 252 220 0 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 60)
 
 #Hide
 #	AreaLevel >= 60
@@ -563,6 +587,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 55)
+
 #Hide
 #	AreaLevel >= 55
 #	Class == "Stackable Currency"
@@ -626,6 +652,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 50)
 
 #Hide
 #	AreaLevel >= 50
@@ -691,6 +719,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 45)
+
 #Hide
 #	AreaLevel >= 45
 #	Class == "Stackable Currency"
@@ -754,6 +784,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 40)
 
 #Hide
 #	AreaLevel >= 40
@@ -819,6 +851,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 35)
+
 #Hide
 #	AreaLevel >= 35
 #	Class == "Stackable Currency"
@@ -882,6 +916,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 30)
 
 #Hide
 #	AreaLevel >= 30
@@ -947,6 +983,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 25)
+
 #Hide
 #	AreaLevel >= 25
 #	Class == "Stackable Currency"
@@ -1010,6 +1048,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 20)
 
 #Hide
 #	AreaLevel >= 20
@@ -1075,6 +1115,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 15)
+
 #Hide
 #	AreaLevel >= 15
 #	Class == "Stackable Currency"
@@ -1138,6 +1180,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 10)
 
 #Hide
 #	AreaLevel >= 10
@@ -1203,6 +1247,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Gold (min area level 5)
+
 #Hide
 #	AreaLevel >= 5
 #	Class == "Stackable Currency"
@@ -1266,6 +1312,8 @@ Show
 	SetBorderColor 252 220 0 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
+
+### Gold (min area level 0)
 
 #Hide
 #	AreaLevel >= 0
@@ -1331,6 +1379,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Yellow Cross
 
+### Lesser essences
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1387,6 +1437,8 @@ Show
 #	PlayEffect Purple
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Purple Diamond
+
+### Normal essences
 
 #Show
 #	Class == "Stackable Currency"
@@ -1445,6 +1497,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Purple Diamond
 
+### Greater essences
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1501,6 +1555,8 @@ Show
 #	PlayEffect Purple
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Purple Diamond
+
+### Corrupted/abyssal essences
 
 #Show
 #	Class == "Stackable Currency"
@@ -1559,6 +1615,8 @@ Show
 	CustomAlertSound "renoir.wav" 250
 	MinimapIcon 0 Purple Diamond
 
+### Gnawed abyssal bones (tier 1)
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1615,6 +1673,8 @@ Show
 #	PlayEffect Orange
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
+
+### Preserved abyssal bones (tier 2)
 
 #Show
 #	Class == "Stackable Currency"
@@ -1673,6 +1733,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
 
+### Ancient abyssal bones (tier 3)
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1729,6 +1791,8 @@ Show
 	PlayEffect Orange
 	CustomAlertSound "renoir.wav" 250
 	MinimapIcon 0 Orange Diamond
+
+### Expedition artifacts
 
 #Show
 #	Class == "Stackable Currency"
@@ -1787,6 +1851,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
 
+### Expedition coinage
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1843,6 +1909,8 @@ Show
 #	PlayEffect Orange
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
+
+### Breach catalysts
 
 Show
 	Class == "Stackable Currency"
@@ -1901,6 +1969,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
 
+### Delirium liquid emotions
+
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
@@ -1957,6 +2027,8 @@ Show
 #	PlayEffect Orange
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Orange Diamond
+
+### Boss splinters
 
 #Show
 #	Class == "Stackable Currency"
@@ -2015,6 +2087,8 @@ Show
 #	CustomAlertSound "renoir.wav" 250
 #	MinimapIcon 0 Pink Diamond
 
+### Sekhema keys
+
 Show
 	Class == "Stackable Currency"
 	BaseType == "Bronze Key"
@@ -2048,6 +2122,8 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 0 Green Cross
 
+### Base currency style
+
 Show
 	Class == "Stackable Currency"
 
@@ -2055,6 +2131,10 @@ Show
 	SetBorderColor 252 0 54 255
 	CustomAlertSound "None"
 	MinimapIcon 0 Red Cross
+
+###### [3] OMENS ######
+
+### Ritual omens
 
 Show
 	Class == Omen
@@ -2112,6 +2192,8 @@ Show
 	PlayEffect Orange
 	CustomAlertSound "renoir.wav" 250
 	MinimapIcon 0 Orange Diamond
+
+### Abyssal omens
 
 #Show
 #	Class == Omen
@@ -2951,7 +3033,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves "One Hand Maces" Spears Bows Crossbows Quarterstaves Talismans "Two Hand Maces" Bucklers Shields Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Bone Raiment" "Braced Tower Shield" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Intricate Gloves" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Splintered Tower Shield" "Steel Plate" "Tense Crossbow"
+	BaseType == "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hooded Mask" "Intricate Gloves" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Splintered Tower Shield" "Steel Plate" "Tense Crossbow"
 	Rarity == Unique
 
 	SetFontSize 32
@@ -5063,7 +5145,7 @@ Hide
 	DisableDropSound
 
 Hide
-	BaseType == "Amphora Relic" "Bone Raiment" "Braced Tower Shield" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Intricate Gloves" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Seal Relic" "Splintered Tower Shield" "Steel Plate" "Tapestry Relic" "Tense Crossbow"
+	BaseType == "Amphora Relic" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hooded Mask" "Intricate Gloves" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Seal Relic" "Splintered Tower Shield" "Steel Plate" "Tapestry Relic" "Tense Crossbow"
 	Rarity == Unique
 
 	DisableDropSound

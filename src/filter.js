@@ -70,6 +70,14 @@ export class Filter {
 		smartBlock(EffectSet.INDEX_DIVINE, PRICE_DIV);
 	}
 
+	header(id, span) {
+		this.spans.push(`###### [${id}] ${span.toUpperCase()} ######`, "");
+	}
+
+	comment(span) {
+		this.spans.push(`### ${span}`, "");
+	}
+
 	save() {
 		let relativeFilePath = `./build/${this.name}.filter`;
 		let content = this.spans.map((span) => span.trimEnd()).join("\n");

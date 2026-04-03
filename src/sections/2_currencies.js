@@ -8,6 +8,8 @@ import { EffectSet } from "../effects/effectSet.js";
 import { range } from "../utils.js";
 
 export function sectionCurrencies(filter) {
+	filter.header(2, "CURRENCIES");
+
 	general(filter);
 	gold(filter);
 
@@ -24,6 +26,7 @@ export function sectionCurrencies(filter) {
 }
 
 function general(filter) {
+	filter.comment("Hide bad general currencies");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getCurrencies(min, max).isBad());
@@ -32,7 +35,7 @@ function general(filter) {
 		effect(PAIR_CURRENCY);
 	});
 
-
+	filter.comment("General currencies (no map)");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getCurrencies(min, max).isBad(false).isNoMap());
@@ -40,6 +43,7 @@ function general(filter) {
 		effect(PAIR_CURRENCY);
 		e.disableMap();
 	});
+	filter.comment("General currencies (map)");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getCurrencies(min, max).isBad(false).isNoMap(false));
@@ -50,6 +54,7 @@ function general(filter) {
 
 function gold(filter) {
 	function perLevel(minLevel, goldHide, goldWisdom, goldAugment, goldAugmentExalt) {
+		filter.comment(`Gold (min area level ${minLevel})`);
 		filter.block((c, e) => {
 			c.areaLevel = new Comparison(minLevel, OPERATOR.GTE);
 			c.categories(CATEGORY.CURRENCY);
@@ -119,6 +124,7 @@ function gold(filter) {
 }
 
 function essences(filter) {
+	filter.comment("Lesser essences");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getEssences1(min, max));
@@ -126,6 +132,7 @@ function essences(filter) {
 		effect(PAIR_ESSENCE, EffectSet.INDEX_WISDOM);
 	});
 
+	filter.comment("Normal essences");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getEssences2(min, max));
@@ -133,6 +140,7 @@ function essences(filter) {
 		effect(PAIR_ESSENCE, EffectSet.INDEX_AUGMENT);
 	});
 
+	filter.comment("Greater essences");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getEssences3(min, max));
@@ -140,6 +148,7 @@ function essences(filter) {
 		effect(PAIR_ESSENCE, EffectSet.INDEX_EXALT);
 	});
 
+	filter.comment("Corrupted/abyssal essences");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getEssences4(min, max));
@@ -148,8 +157,8 @@ function essences(filter) {
 	});
 }
 
-// Abyssal bones
 function abyss(filter) {
+	filter.comment("Gnawed abyssal bones (tier 1)");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getAbyss1(min, max));
@@ -157,6 +166,7 @@ function abyss(filter) {
 		effect(PAIR_MECHANIC1, EffectSet.INDEX_AUGMENT);
 	});
 
+	filter.comment("Preserved abyssal bones (tier 2)");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getAbyss2(min, max));
@@ -164,6 +174,7 @@ function abyss(filter) {
 		effect(PAIR_MECHANIC1, EffectSet.INDEX_EXALT);
 	});
 
+	filter.comment("Ancient abyssal bones (tier 3)");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getAbyss3(min, max));
@@ -174,6 +185,7 @@ function abyss(filter) {
 
 // Artifacts, coinage
 function expedition(filter) {
+	filter.comment("Expedition artifacts");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getArtifacts(min, max));
@@ -181,6 +193,7 @@ function expedition(filter) {
 		effect(PAIR_MECHANIC1, EffectSet.INDEX_AUGMENT);
 	});
 
+	filter.comment("Expedition coinage");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getCoinage(min, max));
@@ -189,8 +202,8 @@ function expedition(filter) {
 	});
 }
 
-// Catalysts
 function breach(filter) {
+	filter.comment("Breach catalysts");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getCatalysts(min, max));
@@ -199,8 +212,8 @@ function breach(filter) {
 	});
 }
 
-// Liquid emotions
 function delirium(filter) {
+	filter.comment("Delirium liquid emotions");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getEmotions(min, max));
@@ -210,6 +223,7 @@ function delirium(filter) {
 }
 
 function splinters(filter) {
+	filter.comment("Boss splinters");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison(NameManager.getSplinters(min, max));
@@ -218,8 +232,8 @@ function splinters(filter) {
 	});
 }
 
-// Sekhema keys
 function keys(filter) {
+	filter.comment("Sekhema keys");
 	filter.block((c, e) => {
 		c.categories(CATEGORY.CURRENCY);
 		c.names = new Comparison("Bronze Key");
@@ -241,6 +255,7 @@ function keys(filter) {
 }
 
 function base(filter) {
+	filter.comment("Base currency style");
 	filter.block((c, e) => {
 		c.categories(CATEGORY.CURRENCY);
 
