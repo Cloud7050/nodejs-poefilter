@@ -237,23 +237,26 @@ export class NameManager {
 		return new NameManager(
 			new Name("Breach Splinter", 1 / 9),
 
-			new Name("Petition Splinter", 1.29),
+			//TODO
+			// new Name("Petition Splinter", 1.29),
 			new Name("Simulacrum Splinter", 1.85),
-			new Name("Runic Splinter", 6.7),
+			// new Name("Runic Splinter", 6.7),
 		).value(min, max);
 	}
 
 	static getArtifacts(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Order Artifact", 1 / 40), // Armour
-			new Name("Broken Circle Artifact", 1 / 38), // Weapons
-			new Name("Black Scythe Artifact", 1 / 4), // Jewellery/belts
-			new Name("Sun Artifact", 1 / 4), // Wildcard
+			//TODO
+			// new Name("Order Artifact", 1 / 40), // Armour
+			// new Name("Broken Circle Artifact", 1 / 38), // Weapons
+			// new Name("Black Scythe Artifact", 1 / 4), // Jewellery/belts
+			// new Name("Sun Artifact", 1 / 4), // Wildcard
 		).value(min, max);
 	}
 	static getCoinage(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Exotic Coinage", 50),
+			//TODO
+			// new Name("Exotic Coinage", 50),
 		).value(min, max);
 	}
 
@@ -277,11 +280,9 @@ export class NameManager {
 			new Name("Omen of Catalysing Exaltation", 11),
 			new Name("Omen of Chaotic Monsters", 13),
 			new Name("Omen of Secret Compartments", 16),
-			new Name("Omen of Corruption", 18.33),
 			new Name("Omen of Dextral Crystallisation", 20),
 			new Name("Omen of the Hunt", 23),
 			new Name("Omen of Chaotic Rarity", 25),
-			new Name("Omen of Recombination", 28),
 			new Name("Omen of Reinforcements", 77),
 			new Name("Omen of Sinistral Crystallisation", 101),
 			new Name("Omen of Sanctification", 334),
@@ -922,7 +923,7 @@ export class NameManager {
 			new Name("Warded Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 65),
 			new Name("Cryptic Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 70),
 			new Name("Champion Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 75),
-			new Name("Gladiatorial Helm", 5, CATEGORY_CUSTOM.HELMET_AM_EV, 80),
+			new Name("Cassis Helm", 5, CATEGORY_CUSTOM.HELMET_AM_EV, 80),
 
 			new Name("Iron Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 5),
 			new Name("Horned Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 10),
@@ -1114,7 +1115,7 @@ export class NameManager {
 			new Name("Rope Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 5),
 			new Name("Aged Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 16),
 			new Name("Goldcast Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 33),
-			new Name("Verisium Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 45),
+			new Name("Kalguuran Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 45),
 			new Name("Ornate Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 59),
 			new Name("Bound Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 65),
 			new Name("Ancient Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 70),
@@ -1382,7 +1383,7 @@ export class NameManager {
 			// new Name("Beaded Circlet", ), // Visage of Ayah
 			// new Name("Blacksteel Tower Shield", ), // Chernobog's Pillar
 			// new Name("Blazon Crest Shield", ), // Alkem Eira
-			// new Name("Bolstered Mitts", ), // Dreadfist
+			new Name("Bolstered Mitts", 0.5), // Dreadfist
 			new Name("Bone Raiment", 0.5), // Necromantle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJoG0XmqU7
 			// new Name("Braced Sabatons", ), // Darkray Vectors
 			new Name("Braced Tower Shield", 0.5), // Doomgate
@@ -1446,7 +1447,7 @@ export class NameManager {
 			// new Name("Hermit Garb", ), // Apron of Emiran
 			// new Name("Heroic Armour", 0.5), // The Coming Calamity
 			// new Name("Hewn Mask", ), // The Hollow Mask
-			// new Name("Hexer's Robe", ), // The Black Doubt
+			new Name("Hexer's Robe", 0.5), // The Black Doubt
 			new Name("Hooded Mask", 0.5), // Leer Cast
 			// new Name("Horned Crown", ), // Bronzebeard
 			// new Name("Hunter Hood", ), // Elevore
@@ -1455,7 +1456,7 @@ export class NameManager {
 			new Name("Intricate Gloves", 0.5), // Demon Stitcher // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7nD3MgkBf5
 			// new Name("Iron Buckler", ), // Bloodbarrier
 			// new Name("Iron Crown", ), // Crown of the Victor
-			// new Name("Iron Cuirass", ), // Edyrn's Tusks
+			new Name("Iron Cuirass", 0.5), // Edyrn's Tusks
 			// new Name("Iron Greaves", ), // Corpsewade
 			// new Name("Jade Tiara", ), // Scold's Bridle
 			new Name("Jewelled Gloves", 0.5), // Kitoko's Current
@@ -1553,7 +1554,7 @@ export class NameManager {
 			// new Name("Velour Shoes", ), // Beetlebite
 			// new Name("Velvet Cap", ), // Heatshiver
 			// new Name("Veiled Mask", ), // Atsak's Sight
-			// new Name("Verisium Cuffs", ), // The Prisoner's Manacles
+			// new Name("Kalguuran Cuffs", ), // The Prisoner's Manacles
 			new Name("Vermeil Circlet", 35), // Crown of Eyes // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/JB363e5RFl
 			new Name("Viper Cap", 29), // Constricting Command // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/02Erldw7Fg
 			// new Name("Visored Helm", ), // Ironride
@@ -1605,7 +1606,7 @@ export class NameManager {
 			new Name("Plate Belt", 19), // Goregirdle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/JB30qgYJhl
 			new Name("Primed Quiver", 299), // Cadiro's Gambit // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPeXJzXgfQ
 			// new Name("Prismatic Ring", ), // Gifts from Above
-			// new Name("Rawhide Belt", ), // Meginord's Girdle, Midnight Braid
+			new Name("Rawhide Belt", 7), // Meginord's Girdle >>> Midnight Braid // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/X3QVd2gKsP
 			new Name("Ring", average(400, 95)), // Kalandra's Touch > Sekhema's Resolve // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/3wWVvDkf5 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Kll7zLMni5
 			// new Name("Ruby Charm", 0.5), // Ngamahu's Chosen
 			// new Name("Ruby Ring", ), // Blistering Bond, Cracklecreep
@@ -1658,13 +1659,15 @@ export class NameManager {
 	static getUniqueTablets(min = undefined, max = undefined) {
 		return new NameManager(
 			// https://poe2db.tw/us/Tablet#TabletUnique
-			new Name("Breach Precursor Tablet", 0.5), // Wraeclast Besieged // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82Eq8JoiJ
-			new Name("Expedition Precursor Tablet", 12), // Forgotten By Time // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeWGJDpsV
-			new Name("Delirium Precursor Tablet", 0.5), // Clear Skies // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ60oa6Bc7
-			new Name("Ritual Precursor Tablet", 9), // Freedom of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og358r60tE
-			new Name("Precursor Tablet", average(480, 59)), // Visions of Paradise > The Grand Project // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJVLnWjwH0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYjaDzorCR
-			new Name("Overseer Precursor Tablet", 10), // Season of the Hunt >>> Cruel Hegemony // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9b4ZrMltg https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ6XBJMRI7
-			new Name("Abyss Precursor Tablet", 200), // Unforeseen Consequences // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbMajqnaI4
+			new Name("Breach Tablet", 0.5), // Wraeclast Besieged // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82Eq8JoiJ
+			//TODO
+			// new Name("Expedition Tablet", 12), // Forgotten By Time // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeWGJDpsV
+			new Name("Delirium Tablet", 0.5), // Clear Skies // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ60oa6Bc7
+			// new Name("Temple Tablet", 5), //TODO price unknown
+			new Name("Ritual Tablet", 9), // Freedom of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og358r60tE
+			new Name("Irradiated Precursor Tablet", average(480, 59)), // Visions of Paradise > The Grand Project // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJVLnWjwH0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYjaDzorCR
+			new Name("Overseer Tablet", 10), // Season of the Hunt >>> Cruel Hegemony // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9b4ZrMltg https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ6XBJMRI7
+			new Name("Abyss Tablet", 200), // Unforeseen Consequences // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbMajqnaI4
 		).value(min, max);
 	}
 	static getUniqueRelics(min = undefined, max = undefined) {
