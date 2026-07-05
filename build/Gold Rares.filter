@@ -5168,13 +5168,6 @@ Hide
 	DisableDropSound
 
 Hide
-	Class == Belts
-	Rarity == Normal Magic
-	ItemLevel < 80
-
-	DisableDropSound
-
-Hide
 	AreaLevel >= 65
 	Class == Belts
 	Rarity == Rare

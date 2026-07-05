@@ -89,11 +89,7 @@ function other(filter) {
 
 function belts(filter) {
 	// Other common gear
-	filter.multiHide((c) => { // Lower ilvl normal/magic belts
-		c.categories(CATEGORY.BELT);
-		c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
-		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
-	}, (c) => { // Lower ilvl belts
+	filter.multiHide((c) => { // Lower ilvl belts
 		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
 		c.categories(CATEGORY.BELT);
 		c.rarity = new Comparison(RARITY.RARE);
