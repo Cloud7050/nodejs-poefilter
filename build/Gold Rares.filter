@@ -3793,7 +3793,7 @@ Show
 
 Show
 	Class == Tablet
-	BaseType == "Abyss Tablet" "Irradiated Precursor Tablet" "Overseer Tablet"
+	BaseType == "Abyss Tablet" "Expedition Tablet" "Irradiated Tablet" "Overseer Tablet" "Temple Tablet"
 	Rarity == Unique
 
 	SetFontSize 45

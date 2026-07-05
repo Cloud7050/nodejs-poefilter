@@ -1,4 +1,4 @@
-import { LEVEL_HEAVY_BELT, LEVEL_ULTIMATE_FLASK, PRICE_DIV } from "../constants.js";
+import { LEVEL_HEAVY_BELT, LEVEL_ULTIMATE_FLASK, PRICE_CHANCE, PRICE_DIV } from "../constants.js";
 import { average } from "../utils.js";
 import { CATEGORY, CATEGORY_CUSTOM } from "./category.js";
 import { ConditionSet } from "./conditionSet.js";
@@ -1660,14 +1660,15 @@ export class NameManager {
 		return new NameManager(
 			// https://poe2db.tw/us/Tablet#TabletUnique
 			new Name("Breach Tablet", 0.5), // Wraeclast Besieged // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82Eq8JoiJ
-			//TODO
-			// new Name("Expedition Tablet", 12), // Forgotten By Time // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeWGJDpsV
 			new Name("Delirium Tablet", 0.5), // Clear Skies // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ60oa6Bc7
-			// new Name("Temple Tablet", 5), //TODO price unknown
 			new Name("Ritual Tablet", 9), // Freedom of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og358r60tE
-			new Name("Irradiated Precursor Tablet", average(480, 59)), // Visions of Paradise > The Grand Project // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJVLnWjwH0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYjaDzorCR
+			new Name("Irradiated Tablet", average(480, 59)), // Visions of Paradise > The Grand Project // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJVLnWjwH0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYjaDzorCR
 			new Name("Overseer Tablet", 10), // Season of the Hunt >>> Cruel Hegemony // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9b4ZrMltg https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ6XBJMRI7
 			new Name("Abyss Tablet", 200), // Unforeseen Consequences // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbMajqnaI4
+
+			//TODO prices unknown
+			new Name("Expedition Tablet", PRICE_CHANCE), // Forgotten By Time // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeWGJDpsV
+			new Name("Temple Tablet", PRICE_CHANCE),
 		).value(min, max);
 	}
 	static getUniqueRelics(min = undefined, max = undefined) {
