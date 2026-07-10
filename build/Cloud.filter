@@ -1792,6 +1792,65 @@ Show
 	CustomAlertSound "renoir.wav" 250
 	MinimapIcon 0 Orange Diamond
 
+### Expedition currencies
+
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 27
+#	SetTextColor 247 214 255 255
+#	SetBackgroundColor 25 2 36 255
+#	SetBorderColor 247 214 255 255
+#	CustomAlertSound "None"
+#	MinimapIcon 2 Purple Kite
+
+Show
+	Class == "Stackable Currency"
+	BaseType == Verisium
+
+	SetFontSize 32
+	SetTextColor 236 183 255 255
+	SetBackgroundColor 52 9 71 255
+	SetBorderColor 236 183 255 255
+	CustomAlertSound "None"
+	MinimapIcon 1 Purple UpsideDownHouse
+
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 37
+#	SetTextColor 231 167 255 255
+#	SetBackgroundColor 89 21 118 255
+#	SetBorderColor 231 167 255 255
+#	CustomAlertSound "None"
+#	MinimapIcon 0 Purple Cross
+
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 45
+#	SetTextColor 52 9 71 255
+#	SetBackgroundColor 216 127 255 255
+#	SetBorderColor 52 9 71 255
+#	PlayEffect Purple
+#	CustomAlertSound "WAH.mp3"
+#	MinimapIcon 0 Purple Star
+
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 45
+#	SetTextColor 191 62 248 255
+#	SetBackgroundColor 255 238 255 255
+#	SetBorderColor 191 62 248 255
+#	PlayEffect Purple
+#	CustomAlertSound "renoir.wav" 250
+#	MinimapIcon 0 Purple Diamond
+
 ### Expedition artifacts
 
 #Show
@@ -3033,7 +3092,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves "One Hand Maces" Spears Bows Crossbows Quarterstaves Talismans "Two Hand Maces" Bucklers Shields Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Splintered Tower Shield" "Steel Plate" "Tense Crossbow"
+	BaseType == "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hardwood Spear" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Splintered Tower Shield" "Steel Plate" "Tense Crossbow" "Woven Focus"
 	Rarity == Unique
 
 	SetFontSize 32
@@ -5150,7 +5209,7 @@ Hide
 	DisableDropSound
 
 Hide
-	BaseType == "Amphora Relic" "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Seal Relic" "Splintered Tower Shield" "Steel Plate" "Tapestry Relic" "Tense Crossbow"
+	BaseType == "Amphora Relic" "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hardwood Spear" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Seal Relic" "Splintered Tower Shield" "Steel Plate" "Tapestry Relic" "Tense Crossbow" "Woven Focus"
 	Rarity == Unique
 
 	DisableDropSound

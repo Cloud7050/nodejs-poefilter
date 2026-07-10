@@ -244,6 +244,12 @@ export class NameManager {
 		).value(min, max);
 	}
 
+	static getExpedition(min = undefined, max = undefined) {
+		return new NameManager(
+			//TODO
+			new Name("Verisium", 1 / 17),
+		).value(min, max);
+	}
 	static getArtifacts(min = undefined, max = undefined) {
 		return new NameManager(
 			//TODO
@@ -1327,7 +1333,7 @@ export class NameManager {
 			// new Name("Gelid Staff", ), // Taryn's Shiver
 			new Name("Giant Maul", 45), // The Hammer of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/YpZlBb2OiY
 			// new Name("Gothic Quarterstaff", ), // The Sentry
-			// new Name("Hardwood Spear", ), // Splinter of Lorrata
+			new Name("Hardwood Spear", 0.5), // Splinter of Lorrata
 			// new Name("Heavy Bow", ), // Lioneye's Glare
 			// new Name("Helix Spear", TIER.OTHER), // Spire of Ire
 			// new Name("Hunting Spear", ), // Chainsting
@@ -1565,7 +1571,7 @@ export class NameManager {
 			// new Name("Wayfarer Jacket", ), // The Dancing Mirage
 			// new Name("Wicker Tiara", 0.5), // The Devouring Diadem
 			// new Name("Wooden Buckler", ), // Nocturne
-			// new Name("Woven Focus", ), // Threaded Light
+			new Name("Woven Focus", 0.5), // Threaded Light
 			// new Name("Wrapped Greathelm", ), // Black Sun Crest
 			// new Name("Wrapped Sandals", 5), // Wanderlust // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/jWYmbm3LtX
 

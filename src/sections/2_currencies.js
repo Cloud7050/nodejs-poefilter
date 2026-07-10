@@ -2,7 +2,7 @@ import { CATEGORY } from "../conditions/category.js";
 import { Comparison } from "../conditions/comparison.js";
 import { NameManager } from "../conditions/nameManager.js";
 import { OPERATOR } from "../conditions/operator.js";
-import { CAMPAIGN_1, CAMPAIGN_2, CAMPAIGN_3, CAMPAIGN_4, ENDGAME_1, ENDGAME_2, ENDGAME_3, ENDGAME_4, LEVEL_CAMPAIGN, LEVEL_ENDGAME, LEVEL_GOLD_HOP, LEVEL_MAP, MAP_1, MAP_2, MAP_3, MAP_4, PAIR_CURRENCY, PAIR_ESSENCE, PAIR_GOLD, PAIR_MAP2, PAIR_MECHANIC1, PAIR_MECHANIC2, PAIR_QUEST } from "../constants.js";
+import { CAMPAIGN_1, CAMPAIGN_2, CAMPAIGN_3, CAMPAIGN_4, ENDGAME_1, ENDGAME_2, ENDGAME_3, ENDGAME_4, LEVEL_CAMPAIGN, LEVEL_ENDGAME, LEVEL_GOLD_HOP, LEVEL_MAP, MAP_1, MAP_2, MAP_3, MAP_4, PAIR_CURRENCY, PAIR_ESSENCE, PAIR_GOLD, PAIR_LEAGUE, PAIR_MAP2, PAIR_MECHANIC1, PAIR_MECHANIC2, PAIR_QUEST } from "../constants.js";
 import { Colour } from "../effects/colour.js";
 import { EffectSet } from "../effects/effectSet.js";
 import { range } from "../utils.js";
@@ -185,6 +185,14 @@ function abyss(filter) {
 
 // Artifacts, coinage
 function expedition(filter) {
+	filter.comment("Expedition currencies");
+	filter.priceBlocks((c, e, min, max, effect) => {
+		c.categories(CATEGORY.CURRENCY);
+		c.names = new Comparison(NameManager.getExpedition(min, max));
+
+		effect(PAIR_LEAGUE);
+	});
+
 	filter.comment("Expedition artifacts");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.CURRENCY);

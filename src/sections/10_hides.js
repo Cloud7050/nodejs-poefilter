@@ -33,7 +33,6 @@ function leveling(filter) {
 		}
 	})
 
-
 	// Flasks
 	let flaskNames = NameManager.getGear(CATEGORY.FLASK);
 	let flaskLevels = flaskNames.getLevelBreakpoints();
