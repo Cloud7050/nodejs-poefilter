@@ -3092,7 +3092,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves "One Hand Maces" Spears Bows Crossbows Quarterstaves Talismans "Two Hand Maces" Bucklers Shields Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hardwood Spear" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Splintered Tower Shield" "Steel Plate" "Tense Crossbow" "Woven Focus"
+	BaseType == "Hardwood Spear" "Woven Focus"
 	Rarity == Unique
 
 	SetFontSize 32
@@ -5221,7 +5221,7 @@ Hide
 	DisableDropSound
 
 Hide
-	BaseType == "Amphora Relic" "Bolstered Mitts" "Bone Raiment" "Braced Tower Shield" "Changeling Talisman" "Cultist Greathammer" "Engraved Focus" "Full Plate" "Hardwood Spear" "Hexer's Robe" "Hooded Mask" "Intricate Gloves" "Iron Cuirass" "Jewelled Gloves" "Keth Raiment" "Ridged Buckler" "Rough Greaves" "Seal Relic" "Splintered Tower Shield" "Steel Plate" "Tapestry Relic" "Tense Crossbow" "Woven Focus"
+	BaseType == "Amphora Relic" "Hardwood Spear" "Seal Relic" "Tapestry Relic" "Woven Focus"
 	Rarity == Unique
 
 	DisableDropSound

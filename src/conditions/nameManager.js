@@ -1316,13 +1316,13 @@ export class NameManager {
 			// new Name("Attuned Wand", ), // Lifesprig
 			// new Name("Barbed Spear", TIER.OTHER), // Saitha's Spear
 			// new Name("Bone Wand", ), // Sanguine Diviner
-			new Name("Changeling Talisman", 0.5), // Amor Mandragora
+			// new Name("Changeling Talisman", 0.5), // Amor Mandragora
 			// new Name("Chiming Staff", ), // Sire of Shards, The Burden of Shadows
 			// new Name("Composite Bow", ), // Doomfletch
 			// new Name("Crescent Quarterstaff", ), // Matsya
 			// new Name("Crude Bow", 1), // Widowhail
 			// new Name("Crumbling Maul", ), // Quecholli
-			new Name("Cultist Greathammer", 0.5), // The Empty Roar // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYzKnC5
+			// new Name("Cultist Greathammer", 0.5), // The Empty Roar // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYzKnC5
 			new Name("Desolate Crossbow", 90), // The Last Lament // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbWQVyrRi4
 			// new Name("Dualstring Bow", ), // Death's Harp
 			// new Name("Dyad Crossbow", ), // Double Vision
@@ -1362,7 +1362,7 @@ export class NameManager {
 			// new Name("Steelpoint Quarterstaff", ), // Nazir's Judgement
 			// new Name("Studded Greatclub", ), // Brain Rattler
 			// new Name("Temple Maul", ), // Shyaba
-			new Name("Tense Crossbow", 0.5), // Rampart Raptor
+			// new Name("Tense Crossbow", 0.5), // Rampart Raptor
 			// new Name("Torment Club", ), // Mjölner, Olrovasara
 			// new Name("Totemic Greatclub", ), // Marohi Erqi
 			// new Name("Vicious Talisman", ), // The Flesh Poppet
@@ -1391,10 +1391,10 @@ export class NameManager {
 			// new Name("Beaded Circlet", ), // Visage of Ayah
 			// new Name("Blacksteel Tower Shield", ), // Chernobog's Pillar
 			// new Name("Blazon Crest Shield", ), // Alkem Eira
-			new Name("Bolstered Mitts", 0.5), // Dreadfist
-			new Name("Bone Raiment", 0.5), // Necromantle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJoG0XmqU7
+			// new Name("Bolstered Mitts", 0.5), // Dreadfist
+			// new Name("Bone Raiment", 0.5), // Necromantle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJoG0XmqU7
 			// new Name("Braced Sabatons", ), // Darkray Vectors
-			new Name("Braced Tower Shield", 0.5), // Doomgate
+			// new Name("Braced Tower Shield", 0.5), // Doomgate
 			// new Name("Brimmed Helm", 2), // Greymake
 			// new Name("Bronze Greaves", ), // The Infinite Pursuit
 			// new Name("Burnished Gauntlets", ), // Aerisvane's Wings
@@ -1423,7 +1423,7 @@ export class NameManager {
 			// new Name("Emblem Crest Shield", ), // Saffell's Frame
 			// new Name("Embossed Boots", ), // Gamblesprint
 			// new Name("Embroidered Gloves", ), // Leopold's Applause
-			new Name("Engraved Focus", 0.5), // Carrion Call
+			// new Name("Engraved Focus", 0.5), // Carrion Call
 			// new Name("Enlightened Robe", ), // Silks of Veneration
 			// new Name("Explorer Armour", ), // Belly of the Beast, Pragmatism
 			new Name("Face Mask", 7), //  // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/9znegoZRuK
@@ -1434,7 +1434,7 @@ export class NameManager {
 			// new Name("Fierce Greathelm", ), // Blood Price
 			new Name("Fine Bracers", 50), // Maligaro's Virtuosity // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/aLpK6Eapue
 			// new Name("Firm Bracers", ), // Grip of Winter
-			new Name("Full Plate", 0.5), // Kingsguard // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/mkGmLZoBF6
+			// new Name("Full Plate", 0.5), // Kingsguard // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/mkGmLZoBF6
 			// new Name("Fur Plate", ), // Blackbraid
 			new Name("Furtive Wraps", 125), // Essentia Sanguis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/ky98XrYWC5
 			new Name("Garment", 29), // Tabula Rasa >>> Skin of the Loyal // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d83oQXQpIJ https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82n9Wp3sJ
@@ -1455,21 +1455,21 @@ export class NameManager {
 			// new Name("Hermit Garb", ), // Apron of Emiran
 			// new Name("Heroic Armour", 0.5), // The Coming Calamity
 			// new Name("Hewn Mask", ), // The Hollow Mask
-			new Name("Hexer's Robe", 0.5), // The Black Doubt
-			new Name("Hooded Mask", 0.5), // Leer Cast
+			// new Name("Hexer's Robe", 0.5), // The Black Doubt
+			// new Name("Hooded Mask", 0.5), // Leer Cast
 			// new Name("Horned Crown", ), // Bronzebeard
 			// new Name("Hunter Hood", ), // Elevore
 			// new Name("Hunting Shoes", ), // Powertread
 			// new Name("Intricate Crest Shield", 9), // Prism Guardian // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbWn6QqgF4
-			new Name("Intricate Gloves", 0.5), // Demon Stitcher // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7nD3MgkBf5
+			// new Name("Intricate Gloves", 0.5), // Demon Stitcher // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7nD3MgkBf5
 			// new Name("Iron Buckler", ), // Bloodbarrier
 			// new Name("Iron Crown", ), // Crown of the Victor
-			new Name("Iron Cuirass", 0.5), // Edyrn's Tusks
+			// new Name("Iron Cuirass", 0.5), // Edyrn's Tusks
 			// new Name("Iron Greaves", ), // Corpsewade
 			// new Name("Jade Tiara", ), // Scold's Bridle
-			new Name("Jewelled Gloves", 0.5), // Kitoko's Current
+			// new Name("Jewelled Gloves", 0.5), // Kitoko's Current
 			// new Name("Jingling Crest Shield", ), // Crest of Ardura
-			new Name("Keth Raiment", 0.5), // Prayers for Rain
+			// new Name("Keth Raiment", 0.5), // Prayers for Rain
 			// new Name("Knight Armour", ), // Perfidy, Widow's Reign
 			// new Name("Lace Hood", ), // Radiant Grief
 			// new Name("Laced Boots", ), // Briarpatch
@@ -1502,12 +1502,12 @@ export class NameManager {
 			// new Name("Raider Plate", ), // The Road Warrior
 			// new Name("Rampart Tower Shield", ), // Lycosidae
 			// new Name("Rhoahide Coat", ), // Briskwrap
-			new Name("Ridged Buckler", 0.5), // Kaltenhalt // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYPDRu5
+			// new Name("Ridged Buckler", 0.5), // Kaltenhalt // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYPDRu5
 			// new Name("Ringmail Gauntlets", ), // Jarngreipr
 			// new Name("Riveted Mitts", ), // Treefingers
 			// new Name("Rogue Armour", ), // The Barrow Dweller
 			new Name("Rope Cuffs", 20), // Gravebind // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/2KmjGRe5Tk
-			new Name("Rough Greaves", 0.5), // Legionstride
+			// new Name("Rough Greaves", 0.5), // Legionstride
 			// new Name("Rusted Cuirass", ), // Bramblejack
 			// new Name("Rusted Greathelm", ), // Horns of Bynden, Wings of Caelyn
 			new Name("Sacred Focus", 13 * PRICE_DIV), // Rathpith Globe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og3Pv3RrcE
@@ -1535,9 +1535,9 @@ export class NameManager {
 			// new Name("Spiral Wraps", 5), // Hand of Wisdom and Action // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/aLLVdmpKTe
 			// new Name("Spired Greathelm", ), // Thrillsteel
 			// new Name("Spiritbone Crown", ), // Keeper of the Arc
-			new Name("Splintered Tower Shield", 0.5), // Dionadair
+			// new Name("Splintered Tower Shield", 0.5), // Dionadair
 			// new Name("Stacked Sabatons", ), // Obern's Bastion
-			new Name("Steel Plate", 0.5), // Wandering Reliquary // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EBaEaMjKS5
+			// new Name("Steel Plate", 0.5), // Wandering Reliquary // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EBaEaMjKS5
 			// new Name("Stitched Gloves", ), // Doedre's Tenure
 			// new Name("Stone Greaves", ), // Birth of Fury
 			// new Name("Straw Sandals", ), // Luminous Pace
