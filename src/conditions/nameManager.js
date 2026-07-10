@@ -248,6 +248,8 @@ export class NameManager {
 		return new NameManager(
 			//TODO
 			new Name("Verisium", 1 / 17),
+
+			new Name("Runic Alloy", 26),
 		).value(min, max);
 	}
 	static getArtifacts(min = undefined, max = undefined) {

@@ -1827,17 +1827,17 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 0 Purple Cross
 
-#Show
-#	Class == "Stackable Currency"
-#	BaseType ==
-#
-#	SetFontSize 45
-#	SetTextColor 52 9 71 255
-#	SetBackgroundColor 216 127 255 255
-#	SetBorderColor 52 9 71 255
-#	PlayEffect Purple
-#	CustomAlertSound "WAH.mp3"
-#	MinimapIcon 0 Purple Star
+Show
+	Class == "Stackable Currency"
+	BaseType == "Runic Alloy"
+
+	SetFontSize 45
+	SetTextColor 52 9 71 255
+	SetBackgroundColor 216 127 255 255
+	SetBorderColor 52 9 71 255
+	PlayEffect Purple
+	CustomAlertSound "WAH.mp3"
+	MinimapIcon 0 Purple Star
 
 #Show
 #	Class == "Stackable Currency"
