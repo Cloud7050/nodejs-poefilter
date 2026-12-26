@@ -134,20 +134,20 @@ Show
 
 ### General currencies (map)
 
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 27
+#	SetTextColor 255 217 215 255
+#	SetBackgroundColor 35 2 3 255
+#	SetBorderColor 255 217 215 255
+#	CustomAlertSound "None"
+#	MinimapIcon 2 Red Kite
+
 Show
 	Class == "Stackable Currency"
-	BaseType == "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Blacksmith's Whetstone" "Glassblower's Bauble" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Orb of Alchemy" "Orb of Augmentation" "Orb of Transmutation" "Perfect Orb of Transmutation" "Regal Orb" "Regal Shard" "Transmutation Shard"
-
-	SetFontSize 27
-	SetTextColor 255 217 215 255
-	SetBackgroundColor 35 2 3 255
-	SetBorderColor 255 217 215 255
-	CustomAlertSound "None"
-	MinimapIcon 2 Red Kite
-
-Show
-	Class == "Stackable Currency"
-	BaseType == "Arcanist's Etcher" "Chance Shard" "Gemcutter's Prism" "Greater Jeweller's Orb" "Greater Regal Orb"
+	BaseType == "Artificer's Shard" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Orb of Augmentation" "Orb of Transmutation" "Regal Shard" "Transmutation Shard"
 
 	SetFontSize 32
 	SetTextColor 255 187 185 255
@@ -158,7 +158,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Exalted Orb" "Greater Exalted Orb" "Orb of Chance" "Perfect Orb of Augmentation" "Vaal Orb"
+	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Blacksmith's Whetstone" "Chance Shard" "Exalted Orb" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Regal Orb" "Orb of Alchemy" "Regal Orb" "Vaal Orb"
 
 	SetFontSize 37
 	SetTextColor 255 172 169 255
@@ -169,7 +169,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Chaos Orb" "Fracturing Orb" "Greater Chaos Orb" "Orb of Annulment" "Perfect Jeweller's Orb" "Perfect Regal Orb"
+	BaseType == "Chaos Orb" "Greater Chaos Orb" "Orb of Annulment" "Orb of Chance" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb"
 
 	SetFontSize 45
 	SetTextColor 68 8 12 255
@@ -181,7 +181,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Divine Orb" "Hinekora's Lock" "Mirror of Kalandra" "Perfect Chaos Orb" "Perfect Exalted Orb"
+	BaseType == "Divine Orb" "Fracturing Orb" "Hinekora's Lock" "Mirror of Kalandra" "Perfect Chaos Orb" "Perfect Exalted Orb"
 
 	SetFontSize 45
 	SetTextColor 240 65 75 255
@@ -1328,7 +1328,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Battle" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind"
+	BaseType == "Lesser Essence of Battle" "Lesser Essence of Enhancement" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Mind"
 
 	SetFontSize 32
 	SetTextColor 228 215 255 255
@@ -1339,7 +1339,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Sorcery"
+	BaseType == "Lesser Essence of Alacrity" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of the Body" "Lesser Essence of the Infinite"
 
 	SetFontSize 37
 	SetTextColor 228 215 255 255
@@ -1350,7 +1350,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Opulence"
+	BaseType == "Lesser Essence of Abrasion" "Lesser Essence of Opulence"
 
 	SetFontSize 45
 	SetTextColor 228 215 255 255
@@ -1387,7 +1387,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Essence of Battle" "Essence of Enhancement" "Essence of Flames" "Essence of Ice" "Essence of Sorcery"
+	BaseType == "Essence of Battle" "Essence of Flames" "Essence of Ice"
 
 	SetFontSize 32
 	SetTextColor 205 184 255 255
@@ -1398,7 +1398,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Essence of Alacrity" "Essence of Command" "Essence of Electricity" "Essence of Grounding" "Essence of Haste" "Essence of Insulation" "Essence of Ruin" "Essence of Seeking" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind"
+	BaseType == "Essence of Alacrity" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Grounding" "Essence of Haste" "Essence of Insulation" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind"
 
 	SetFontSize 37
 	SetTextColor 205 184 255 255
@@ -1446,7 +1446,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Greater Essence of Abrasion" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Perfect Essence of Alacrity" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of the Body"
 
 	SetFontSize 32
 	SetTextColor 194 169 255 255
@@ -1457,7 +1457,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Greater Essence of Alacrity" "Perfect Essence of Abrasion" "Perfect Essence of Battle" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Opulence" "Perfect Essence of Seeking" "Perfect Essence of Sorcery"
+	BaseType == "Greater Essence of Abrasion" "Greater Essence of Command" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Thawing" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
 
 	SetFontSize 37
 	SetTextColor 194 169 255 255
@@ -1468,7 +1468,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Greater Essence of Opulence" "Perfect Essence of Enhancement" "Perfect Essence of Haste"
+	BaseType == "Greater Essence of Opulence" "Perfect Essence of Battle" "Perfect Essence of Enhancement" "Perfect Essence of Haste" "Perfect Essence of Opulence"
 
 	SetFontSize 45
 	SetTextColor 194 169 255 255
@@ -1514,20 +1514,20 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 1 Purple Star
 
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 37
+#	SetTextColor 35 14 79 255
+#	SetBackgroundColor 168 132 255 255
+#	SetBorderColor 35 14 79 255
+#	CustomAlertSound "None"
+#	MinimapIcon 0 Purple Star
+
 Show
 	Class == "Stackable Currency"
-	BaseType == "Essence of Insanity"
-
-	SetFontSize 37
-	SetTextColor 35 14 79 255
-	SetBackgroundColor 168 132 255 255
-	SetBorderColor 35 14 79 255
-	CustomAlertSound "None"
-	MinimapIcon 0 Purple Star
-
-Show
-	Class == "Stackable Currency"
-	BaseType == "Essence of Delirium" "Essence of the Abyss"
+	BaseType == "Essence of Delirium" "Essence of Horror" "Essence of Hysteria" "Essence of Insanity" "Essence of the Abyss"
 
 	SetFontSize 45
 	SetTextColor 35 14 79 255
@@ -1537,17 +1537,17 @@ Show
 	CustomAlertSound "WAH.mp3"
 	MinimapIcon 0 Purple Star
 
-Show
-	Class == "Stackable Currency"
-	BaseType == "Essence of Horror" "Essence of Hysteria"
-
-	SetFontSize 45
-	SetTextColor 133 75 255 255
-	SetBackgroundColor 247 239 255 255
-	SetBorderColor 133 75 255 255
-	PlayEffect Purple
-	CustomAlertSound "renoir.wav" 250
-	MinimapIcon 0 Purple Diamond
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 45
+#	SetTextColor 133 75 255 255
+#	SetBackgroundColor 247 239 255 255
+#	SetBorderColor 133 75 255 255
+#	PlayEffect Purple
+#	CustomAlertSound "renoir.wav" 250
+#	MinimapIcon 0 Purple Diamond
 
 ### Gnawed abyssal bones (tier 1)
 
@@ -1562,27 +1562,27 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 2 Orange UpsideDownHouse
 
-Show
-	Class == "Stackable Currency"
-	BaseType == "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib"
-
-	SetFontSize 32
-	SetTextColor 255 206 166 255
-	SetBackgroundColor 57 28 0 255
-	SetBorderColor 255 206 166 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Orange UpsideDownHouse
-
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
 #
-#	SetFontSize 37
+#	SetFontSize 32
 #	SetTextColor 255 206 166 255
 #	SetBackgroundColor 57 28 0 255
 #	SetBorderColor 255 206 166 255
 #	CustomAlertSound "None"
-#	MinimapIcon 0 Orange UpsideDownHouse
+#	MinimapIcon 1 Orange UpsideDownHouse
+
+Show
+	Class == "Stackable Currency"
+	BaseType == "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib"
+
+	SetFontSize 37
+	SetTextColor 255 206 166 255
+	SetBackgroundColor 57 28 0 255
+	SetBorderColor 255 206 166 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Orange UpsideDownHouse
 
 #Show
 #	Class == "Stackable Currency"
@@ -1621,20 +1621,20 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 2 Orange Cross
 
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 32
+#	SetTextColor 255 194 144 255
+#	SetBackgroundColor 101 54 0 255
+#	SetBorderColor 255 194 144 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Orange Cross
+
 Show
 	Class == "Stackable Currency"
 	BaseType == "Preserved Jawbone" "Preserved Rib"
-
-	SetFontSize 32
-	SetTextColor 255 194 144 255
-	SetBackgroundColor 101 54 0 255
-	SetBorderColor 255 194 144 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Orange Cross
-
-Show
-	Class == "Stackable Currency"
-	BaseType == "Preserved Collarbone"
 
 	SetFontSize 37
 	SetTextColor 255 194 144 255
@@ -1645,7 +1645,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Preserved Cranium"
+	BaseType == "Preserved Collarbone" "Preserved Cranium"
 
 	SetFontSize 45
 	SetTextColor 255 194 144 255
@@ -1905,50 +1905,50 @@ Show
 
 ### Breach catalysts
 
-Show
-	Class == "Stackable Currency"
-	BaseType == "Neural Catalyst" "Sibilant Catalyst" "Skittering Catalyst" "Uul-Netol's Catalyst"
-
-	SetFontSize 27
-	SetTextColor 255 227 207 255
-	SetBackgroundColor 27 10 0 255
-	SetBorderColor 255 227 207 255
-	CustomAlertSound "None"
-	MinimapIcon 2 Orange Kite
-
-Show
-	Class == "Stackable Currency"
-	BaseType == "Adaptive Catalyst" "Carapace Catalyst" "Chayula's Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Reaver Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
-
-	SetFontSize 32
-	SetTextColor 255 206 166 255
-	SetBackgroundColor 57 28 0 255
-	SetBorderColor 255 206 166 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Orange UpsideDownHouse
-
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
 #
-#	SetFontSize 37
-#	SetTextColor 255 194 144 255
-#	SetBackgroundColor 101 54 0 255
-#	SetBorderColor 255 194 144 255
+#	SetFontSize 27
+#	SetTextColor 255 227 207 255
+#	SetBackgroundColor 27 10 0 255
+#	SetBorderColor 255 227 207 255
 #	CustomAlertSound "None"
-#	MinimapIcon 0 Orange Cross
+#	MinimapIcon 2 Orange Kite
 
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
 #
-#	SetFontSize 45
-#	SetTextColor 57 28 0 255
-#	SetBackgroundColor 255 166 84 255
-#	SetBorderColor 57 28 0 255
-#	PlayEffect Orange
-#	CustomAlertSound "WAH.mp3"
-#	MinimapIcon 0 Orange Star
+#	SetFontSize 32
+#	SetTextColor 255 206 166 255
+#	SetBackgroundColor 57 28 0 255
+#	SetBorderColor 255 206 166 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Orange UpsideDownHouse
+
+Show
+	Class == "Stackable Currency"
+	BaseType == "Carapace Catalyst" "Neural Catalyst" "Skittering Catalyst" "Uul-Netol's Catalyst"
+
+	SetFontSize 37
+	SetTextColor 255 194 144 255
+	SetBackgroundColor 101 54 0 255
+	SetBorderColor 255 194 144 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Orange Cross
+
+Show
+	Class == "Stackable Currency"
+	BaseType == "Adaptive Catalyst" "Chayula's Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Reaver Catalyst" "Sibilant Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
+
+	SetFontSize 45
+	SetTextColor 57 28 0 255
+	SetBackgroundColor 255 166 84 255
+	SetBorderColor 57 28 0 255
+	PlayEffect Orange
+	CustomAlertSound "WAH.mp3"
+	MinimapIcon 0 Orange Star
 
 #Show
 #	Class == "Stackable Currency"
@@ -1977,7 +1977,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Diluted Liquid Ire"
+	BaseType == "Diluted Liquid Guilt" "Diluted Liquid Ire"
 
 	SetFontSize 32
 	SetTextColor 255 206 166 255
@@ -1988,7 +1988,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Diluted Liquid Greed" "Diluted Liquid Guilt" "Liquid Despair" "Liquid Envy" "Liquid Paranoia"
+	BaseType == "Diluted Liquid Greed" "Liquid Envy" "Liquid Paranoia"
 
 	SetFontSize 37
 	SetTextColor 255 194 144 255
@@ -1999,7 +1999,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Concentrated Liquid Fear" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Liquid Disgust"
+	BaseType == "Concentrated Liquid Fear" "Liquid Despair" "Liquid Disgust"
 
 	SetFontSize 45
 	SetTextColor 57 28 0 255
@@ -2009,17 +2009,17 @@ Show
 	CustomAlertSound "WAH.mp3"
 	MinimapIcon 0 Orange Star
 
-#Show
-#	Class == "Stackable Currency"
-#	BaseType ==
-#
-#	SetFontSize 45
-#	SetTextColor 226 126 0 255
-#	SetBackgroundColor 255 244 238 255
-#	SetBorderColor 226 126 0 255
-#	PlayEffect Orange
-#	CustomAlertSound "renoir.wav" 250
-#	MinimapIcon 0 Orange Diamond
+Show
+	Class == "Stackable Currency"
+	BaseType == "Concentrated Liquid Isolation" "Concentrated Liquid Suffering"
+
+	SetFontSize 45
+	SetTextColor 226 126 0 255
+	SetBackgroundColor 255 244 238 255
+	SetBorderColor 226 126 0 255
+	PlayEffect Orange
+	CustomAlertSound "renoir.wav" 250
+	MinimapIcon 0 Orange Diamond
 
 ### Boss splinters
 
@@ -2045,28 +2045,28 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 1 Pink UpsideDownHouse
 
-Show
-	Class == "Stackable Currency"
-	BaseType == "Simulacrum Splinter"
-
-	SetFontSize 37
-	SetTextColor 255 172 231 255
-	SetBackgroundColor 110 17 97 255
-	SetBorderColor 255 172 231 255
-	CustomAlertSound "None"
-	MinimapIcon 0 Pink Cross
-
 #Show
 #	Class == "Stackable Currency"
 #	BaseType ==
 #
-#	SetFontSize 45
-#	SetTextColor 65 6 56 255
-#	SetBackgroundColor 255 129 227 255
-#	SetBorderColor 65 6 56 255
-#	PlayEffect Pink
-#	CustomAlertSound "WAH.mp3"
-#	MinimapIcon 0 Pink Star
+#	SetFontSize 37
+#	SetTextColor 255 172 231 255
+#	SetBackgroundColor 110 17 97 255
+#	SetBorderColor 255 172 231 255
+#	CustomAlertSound "None"
+#	MinimapIcon 0 Pink Cross
+
+Show
+	Class == "Stackable Currency"
+	BaseType == "Simulacrum Splinter"
+
+	SetFontSize 45
+	SetTextColor 65 6 56 255
+	SetBackgroundColor 255 129 227 255
+	SetBorderColor 65 6 56 255
+	PlayEffect Pink
+	CustomAlertSound "WAH.mp3"
+	MinimapIcon 0 Pink Star
 
 #Show
 #	Class == "Stackable Currency"
@@ -2129,20 +2129,20 @@ Show
 
 ### Ritual omens
 
+#Show
+#	Class == Omen
+#	BaseType ==
+#
+#	SetFontSize 27
+#	SetTextColor 255 227 207 255
+#	SetBackgroundColor 27 10 0 255
+#	SetBorderColor 255 227 207 255
+#	CustomAlertSound "None"
+#	MinimapIcon 2 Orange Kite
+
 Show
 	Class == Omen
-	BaseType == "Omen of Gambling"
-
-	SetFontSize 27
-	SetTextColor 255 227 207 255
-	SetBackgroundColor 27 10 0 255
-	SetBorderColor 255 227 207 255
-	CustomAlertSound "None"
-	MinimapIcon 2 Orange Kite
-
-Show
-	Class == Omen
-	BaseType == "Omen of Greater Exaltation" "Omen of Refreshment" "Omen of the Ancients"
+	BaseType == "Omen of Gambling" "Omen of Refreshment"
 
 	SetFontSize 32
 	SetTextColor 255 206 166 255
@@ -2153,7 +2153,7 @@ Show
 
 Show
 	Class == Omen
-	BaseType == "Omen of Answered Prayers" "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of Resurgence" "Omen of Sinistral Exaltation"
+	BaseType == "Omen of Answered Prayers" "Omen of Dextral Exaltation" "Omen of Greater Exaltation" "Omen of Resurgence" "Omen of the Ancients"
 
 	SetFontSize 37
 	SetTextColor 255 194 144 255
@@ -2164,7 +2164,7 @@ Show
 
 Show
 	Class == Omen
-	BaseType == "Omen of Amelioration" "Omen of Catalysing Exaltation" "Omen of Dextral Crystallisation" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Secret Compartments" "Omen of Sinistral Crystallisation" "Omen of the Blessed" "Omen of the Hunt"
+	BaseType == "Omen of Amelioration" "Omen of Bartering" "Omen of Catalysing Exaltation" "Omen of Dextral Crystallisation" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Exaltation" "Omen of the Blessed"
 
 	SetFontSize 45
 	SetTextColor 57 28 0 255
@@ -2176,7 +2176,7 @@ Show
 
 Show
 	Class == Omen
-	BaseType == "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling"
+	BaseType == "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Secret Compartments" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of the Hunt" "Omen of Whittling"
 
 	SetFontSize 45
 	SetTextColor 226 126 0 255
@@ -2201,7 +2201,7 @@ Show
 
 Show
 	Class == Omen
-	BaseType == "Omen of Dextral Necromancy" "Omen of Putrefaction" "Omen of the Blackblooded" "Omen of the Liege" "Omen of the Sovereign"
+	BaseType == "Omen of the Liege" "Omen of the Sovereign"
 
 	SetFontSize 32
 	SetTextColor 255 196 174 255
@@ -2210,20 +2210,20 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 1 Orange UpsideDownHouse
 
-#Show
-#	Class == Omen
-#	BaseType ==
-#
-#	SetFontSize 37
-#	SetTextColor 255 183 155 255
-#	SetBackgroundColor 112 37 0 255
-#	SetBorderColor 255 183 155 255
-#	CustomAlertSound "None"
-#	MinimapIcon 0 Orange Cross
+Show
+	Class == Omen
+	BaseType == "Omen of the Blackblooded"
+
+	SetFontSize 37
+	SetTextColor 255 183 155 255
+	SetBackgroundColor 112 37 0 255
+	SetBorderColor 255 183 155 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Orange Cross
 
 Show
 	Class == Omen
-	BaseType == "Omen of Abyssal Echoes" "Omen of Sinistral Necromancy"
+	BaseType == "Omen of Dextral Necromancy" "Omen of Putrefaction" "Omen of Sinistral Necromancy"
 
 	SetFontSize 45
 	SetTextColor 65 18 0 255
@@ -2235,7 +2235,7 @@ Show
 
 Show
 	Class == Omen
-	BaseType == "Omen of Light"
+	BaseType == "Omen of Abyssal Echoes" "Omen of Light"
 
 	SetFontSize 45
 	SetTextColor 244 90 0 255
@@ -2262,7 +2262,7 @@ Show
 
 Show
 	Class == "Uncut Skill Gems" "Uncut Spirit Gems" "Uncut Support Gems"
-	BaseType == "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 20)" "Uncut Skill Gem (Level 5)" "Uncut Support Gem (Level 5)"
+	BaseType == "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 9)" "Uncut Support Gem (Level 1)" "Uncut Support Gem (Level 2)"
 
 	SetFontSize 32
 	SetTextColor 80 250 255 255
@@ -2273,7 +2273,7 @@ Show
 
 Show
 	Class == "Uncut Skill Gems" "Uncut Spirit Gems" "Uncut Support Gems"
-	BaseType == "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 9)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Support Gem (Level 1)" "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)"
+	BaseType == "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)"
 
 	SetFontSize 37
 	SetTextColor 0 246 252 255
@@ -2284,7 +2284,7 @@ Show
 
 Show
 	Class == "Uncut Skill Gems" "Uncut Spirit Gems" "Uncut Support Gems"
-	BaseType == "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 8)" "Uncut Spirit Gem (Level 9)"
+	BaseType == "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 9)"
 
 	SetFontSize 45
 	SetTextColor 0 45 46 255
@@ -2296,7 +2296,7 @@ Show
 
 Show
 	Class == "Uncut Skill Gems" "Uncut Spirit Gems" "Uncut Support Gems"
-	BaseType == "Uncut Spirit Gem (Level 20)"
+	BaseType == "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Uncut Spirit Gem (Level 8)"
 
 	SetFontSize 45
 	SetTextColor 0 194 198 255
@@ -2321,7 +2321,7 @@ Show
 
 Show
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Ahn's Citadel" "Arakaali's Lust" "Daresso's Passion" "Kurgal's Leash" "Romira's Requital" "Sione's Temper" "Tacati's Ire" "Tawhoa's Tending" "Uruk's Smelting" "Varashta's Blessing" "Vilenta's Propulsion"
+	BaseType == "Arjun's Medal" "Varashta's Blessing"
 
 	SetFontSize 32
 	SetTextColor 0 45 46 255
@@ -2332,7 +2332,7 @@ Show
 
 Show
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Ailith's Chimes" "Arbiter's Ignition" "Atziri's Allure" "Doedre's Undoing" "Dominus' Grasp" "Einhar's Beastrite" "Kalisa's Crescendo" "Kaom's Madness" "Kulemak's Dominion" "Paquate's Pact" "Tecrod's Revenge" "Xoph's Pyre" "Zarokh's Refrain"
+	BaseType == "Ailith's Chimes" "Arakaali's Lust" "Daresso's Passion" "Einhar's Beastrite" "Kulemak's Dominion" "Kurgal's Leash" "Paquate's Pact" "Ratha's Assault" "Romira's Requital" "Tacati's Ire" "Tawhoa's Tending" "Vilenta's Propulsion"
 
 	SetFontSize 37
 	SetTextColor 0 45 46 255
@@ -2343,7 +2343,7 @@ Show
 
 Show
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Esh's Radiance" "Garukhan's Resolve" "Ixchel's Torment" "Rigwald's Ferocity" "Tul's Stillness" "Uhtred's Exodus"
+	BaseType == "Ahn's Citadel" "Arbiter's Ignition" "Atziri's Allure" "Doedre's Undoing" "Dominus' Grasp" "Garukhan's Resolve" "Ixchel's Torment" "Kalisa's Crescendo" "Kaom's Madness" "Sione's Temper" "Tecrod's Revenge" "Uruk's Smelting" "Zarokh's Refrain"
 
 	SetFontSize 45
 	SetTextColor 0 45 46 255
@@ -2355,7 +2355,7 @@ Show
 
 Show
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Arjun's Medal" "Atalui's Bloodletting" "Dialla's Desire" "Rakiata's Flow" "Ratha's Assault" "Uhtred's Augury" "Uhtred's Omen" "Uul-Netol's Embrace"
+	BaseType == "Atalui's Bloodletting" "Dialla's Desire" "Esh's Radiance" "Rakiata's Flow" "Rigwald's Ferocity" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Xoph's Pyre"
 
 	SetFontSize 45
 	SetTextColor 0 194 198 255
@@ -2394,7 +2394,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune"
+	BaseType == "Lesser Desert Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune"
 
 	SetFontSize 32
 	SetTextColor 212 235 255 255
@@ -2405,7 +2405,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Lesser Body Rune" "Lesser Inspiration Rune" "Lesser Robust Rune"
+	BaseType == "Lesser Adept Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Storm Rune"
 
 	SetFontSize 37
 	SetTextColor 212 235 255 255
@@ -2416,7 +2416,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Lesser Adept Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Storm Rune"
+	BaseType == "Lesser Body Rune"
 
 	SetFontSize 45
 	SetTextColor 212 235 255 255
@@ -2453,7 +2453,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Inspiration Rune" "Mind Rune" "Resolve Rune" "Robust Rune" "Stone Rune"
+	BaseType == "Mind Rune" "Stone Rune"
 
 	SetFontSize 32
 	SetTextColor 174 220 255 255
@@ -2464,7 +2464,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Adept Rune" "Body Rune" "Desert Rune" "Glacial Rune" "Rebirth Rune"
+	BaseType == "Adept Rune" "Desert Rune" "Glacial Rune" "Inspiration Rune" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Storm Rune"
 
 	SetFontSize 37
 	SetTextColor 174 220 255 255
@@ -2475,7 +2475,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Iron Rune" "Storm Rune"
+	BaseType == "Body Rune" "Iron Rune"
 
 	SetFontSize 45
 	SetTextColor 174 220 255 255
@@ -2512,7 +2512,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Greater Adept Rune" "Greater Body Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Iron Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Stone Rune" "Greater Storm Rune"
+	BaseType == "Greater Desert Rune" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Stone Rune"
 
 	SetFontSize 32
 	SetTextColor 154 213 255 255
@@ -2521,16 +2521,16 @@ Show
 	CustomAlertSound "None"
 	MinimapIcon 1 Cyan Cross
 
-#Show
-#	Class == Augment
-#	BaseType ==
-#
-#	SetFontSize 37
-#	SetTextColor 154 213 255 255
-#	SetBackgroundColor 0 70 101 255
-#	SetBorderColor 154 213 255 255
-#	CustomAlertSound "None"
-#	MinimapIcon 0 Cyan Cross
+Show
+	Class == Augment
+	BaseType == "Greater Adept Rune" "Greater Body Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune"
+
+	SetFontSize 37
+	SetTextColor 154 213 255 255
+	SetBackgroundColor 0 70 101 255
+	SetBorderColor 154 213 255 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Cyan Cross
 
 #Show
 #	Class == Augment
@@ -2569,20 +2569,20 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 2 Cyan Star
 
+#Show
+#	Class == Augment
+#	BaseType ==
+#
+#	SetFontSize 32
+#	SetTextColor 0 38 58 255
+#	SetBackgroundColor 97 195 255 255
+#	SetBorderColor 0 38 58 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Cyan Star
+
 Show
 	Class == Augment
-	BaseType == "Craiceann's Rune of Recovery" "Fenumus' Rune of Draining" "Lady Hestra's Rune of Winter" "Saqawal's Rune of Erosion" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws"
-
-	SetFontSize 32
-	SetTextColor 0 38 58 255
-	SetBackgroundColor 97 195 255 255
-	SetBorderColor 0 38 58 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Cyan Star
-
-Show
-	Class == Augment
-	BaseType == "Craiceann's Rune of Warding" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Greater Rune of Leadership" "Greater Rune of Nobility" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "The Greatwolf's Rune of Willpower"
+	BaseType == "Craiceann's Rune of Recovery" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Lady Hestra's Rune of Winter" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower"
 
 	SetFontSize 37
 	SetTextColor 0 38 58 255
@@ -2593,7 +2593,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Courtesan Mannan's Rune of Cruelty" "Fenumus' Rune of Spinning" "Greater Rune of Alacrity" "Greater Rune of Tithing" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Thane Leld's Rune of Spring"
+	BaseType == "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Farrul's Rune of the Chase" "Fenumus' Rune of Agony" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greater Rune of Tithing" "Hedgewitch Assandra's Rune of Wisdom" "Saqawal's Rune of the Sky"
 
 	SetFontSize 45
 	SetTextColor 0 38 58 255
@@ -2605,7 +2605,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Countess Seske's Rune of Archery" "Farrul's Rune of the Chase" "Hedgewitch Assandra's Rune of Wisdom"
+	BaseType == "Greater Rune of Alacrity"
 
 	SetFontSize 45
 	SetTextColor 0 160 226 255
@@ -2628,20 +2628,20 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 2 Cyan Kite
 
+#Show
+#	Class == Augment
+#	BaseType ==
+#
+#	SetFontSize 32
+#	SetTextColor 174 220 255 255
+#	SetBackgroundColor 0 38 58 255
+#	SetBorderColor 174 220 255 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Cyan UpsideDownHouse
+
 Show
 	Class == Augment
-	BaseType == "Bear Idol" "Cholotl's Soul Core of War" "Hayoxi's Soul Core of Heatproofing" "Idol of Grold" "Stag Idol" "Topotante's Soul Core of Dampening" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
-
-	SetFontSize 32
-	SetTextColor 174 220 255 255
-	SetBackgroundColor 0 38 58 255
-	SetBorderColor 174 220 255 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Cyan UpsideDownHouse
-
-Show
-	Class == Augment
-	BaseType == "Boar Idol" "Cat Idol" "Citaqualotl's Soul Core of Foulness" "Fox Idol" "Guatelitzi's Soul Core of Endurance" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of Thruldana" "Opiloti's Soul Core of Assault" "Owl Idol" "Ox Idol" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Snake Idol" "Tacati's Soul Core of Affliction" "Uromoti's Soul Core of Attenuation" "Wolf Idol" "Xopec's Soul Core of Power"
+	BaseType == "Atmohua's Soul Core of Retreat" "Bear Idol" "Boar Idol" "Cat Idol" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Hayoxi's Soul Core of Heatproofing" "Idol of Grold" "Owl Idol" "Snake Idol" "Stag Idol" "Tacati's Soul Core of Affliction" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Wolf Idol" "Xipocado's Soul Core of Dominion"
 
 	SetFontSize 37
 	SetTextColor 154 213 255 255
@@ -2652,7 +2652,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Amanamu's Gaze" "Atmohua's Soul Core of Retreat" "Estazunti's Soul Core of Convalescence" "Idol of Ralakesh" "Kurgal's Gaze" "Soul Core of Atmohua" "Soul Core of Azcapa" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Tecrod's Gaze" "Tzamoto's Soul Core of Ferocity" "Ulaman's Gaze"
+	BaseType == "Estazunti's Soul Core of Convalescence" "Fox Idol" "Guatelitzi's Soul Core of Endurance" "Idol of Eeshta" "Idol of Egrin" "Idol of Maxarius" "Idol of Thruldana" "Kurgal's Gaze" "Ox Idol" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Xopec's Soul Core of Power" "Zalatl's Soul Core of Insulation"
 
 	SetFontSize 45
 	SetTextColor 0 38 58 255
@@ -2664,7 +2664,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Idol of Sirrius" "Soul Core of Jiquani"
+	BaseType == "Amanamu's Gaze" "Idol of Ralakesh" "Idol of Sirrius" "Opiloti's Soul Core of Assault" "Soul Core of Azcapa" "Tecrod's Gaze" "Tzamoto's Soul Core of Ferocity" "Ulaman's Gaze"
 
 	SetFontSize 45
 	SetTextColor 0 160 226 255
@@ -4857,7 +4857,6 @@ Show
 	BaseType == "Rattling Sceptre" "Azure Amulet" "Distorted Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Twisted Amulet" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Rawhide Belt" "Linen Belt" "Stoic Sceptre" "Fire Quiver" "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Pearlescent Amulet" "Ruby Ring" "Sapphire Ring" "Lunar Amulet" "Omen Sceptre" "Sacral Quiver" "Topaz Ring" "Bloodstone Amulet" "Amethyst Ring" "Long Belt" "Stellar Amulet" "Plate Belt" "Shrine Sceptre" "Solar Amulet" "Ornate Belt" "Pearl Ring" "Blunt Quiver" "Gold Amulet" "Prismatic Ring" "Toxic Quiver" "Breach Ring" "Gold Ring" "Mail Belt" "Unset Ring" "Wrath Sceptre" "Heavy Belt" "Primed Quiver" "Penetrating Quiver" "Utility Belt" "Volant Quiver" "Fine Belt" "Dueling Wand" "Visceral Quiver" "Soldier Cuirass" "Swiftstalker Coat" "Vile Robe" "Wolfskin Mantle" "Sleek Jacket" "Ornate Plate" "Slipstrike Vest" "Flowing Raiment" "Rambler Jacket" "Skullcrusher Quarterstaff" "Alpha Talisman" "Utzaal Cuirass" "Wyrmscale Coat" "Sacramental Robe" "Death Mail" "Falconer's Jacket" "Sacrificial Regalia" "Molten Hammer" "Marauding Mace" "Stalking Spear" "Spiked Spear" "Guardian Bow" "Warmonger Bow" "Flexed Crossbow" "Desolate Crossbow" "Razor Quarterstaff" "Striking Quarterstaff" "Fang Talisman" "Thunder Talisman" "Ironwood Greathammer" "Massive Greathammer" "Akoyan Club" "Strife Pick" "Flying Spear" "Akoyan Spear" "Obliterator Bow" "Gemini Bow" "Elegant Crossbow" "Gemini Crossbow" "Bolting Quarterstaff" "Dreaming Quarterstaff" "Fungal Talisman" "Jade Talisman" "Fanatic Greathammer" "Tawhoan Greatclub" "Fortified Hammer" "Grand Spear" "Fanatic Bow" "Siege Crossbow" "Aegis Quarterstaff" "Maji Talisman" "Ruination Maul" "Desert Buckler" "Tawhoan Tower Shield" "Golden Targe" "Blacksteel Crest Shield" "Tasalian Focus" "Imperial Greathelm" "Freebooter Cap" "Ancestral Tiara" "Cryptic Crown" "Grinning Mask" "Warlord Cuirass" "Corsair Coat" "Feathered Raiment" "Massive Mitts" "Polished Bracers" "Sirenscale Gloves" "Blacksteel Gauntlets" "Adherent Cuffs" "Secured Wraps" "Tasalian Greaves" "Drakeskin Boots" "Sekhema Sandals" "Blacksteel Sabatons" "Cryptic Leggings" "Daggerfoot Shoes"
 	Rarity < Unique
 	ItemLevel >= 82
-	Corrupted False
 
 	#
 
@@ -4866,7 +4865,6 @@ Show
 	BaseType == "Ashen Staff" "Bone Wand" "Attuned Wand" "Gelid Staff" "Voltaic Staff" "Topaz Charm" "Withered Wand" "Stone Charm" "Silver Charm" "Siphoning Wand" "Thawing Charm" "Volatile Wand" "Pyrophyte Staff" "Staunching Charm" "Antidote Charm" "Galvanic Wand" "Chiming Staff" "Dousing Charm" "Reaping Staff" "Roaring Staff" "Golden Charm" "Paralysing Staff" "Sanctified Staff" "Reflecting Staff"
 	Rarity < Unique
 	ItemLevel >= 81
-	Corrupted False
 
 	#
 
@@ -4875,7 +4873,6 @@ Show
 	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
 	Rarity < Unique
 	ItemLevel >= 83
-	Corrupted False
 
 	#
 

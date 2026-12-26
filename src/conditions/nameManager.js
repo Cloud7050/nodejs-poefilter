@@ -19,237 +19,235 @@ export class NameManager {
 
 	static getCurrencies(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Transmutation Shard", 1 / 10000),
-			new Name("Regal Shard", 1 / 4000),
-			new Name("Greater Orb of Transmutation", 1 / 4000),
-			new Name("Artificer's Shard", 1 / 2000),
-			new Name("Greater Orb of Augmentation", 1 / 2000),
-			new Name("Orb of Transmutation", 1 / 1000),
-			new Name("Lesser Jeweller's Orb", 1 / 1000),
-			new Name("Orb of Alchemy", 1 / 598),
-			new Name("Orb of Augmentation", 1 / 400),
-			new Name("Regal Orb", 1 / 400),
-			new Name("Artificer's Orb", 1 / 200),
-			new Name("Blacksmith's Whetstone", 1 / 200),
-			new Name("Armourer's Scrap", 1 / 200),
-			new Name("Glassblower's Bauble", 1 / 200),
 			new Name("Scroll of Wisdom", 1 / 120).noMap(),
-			new Name("Perfect Orb of Transmutation", 1 / 110),
 
-			new Name("Greater Jeweller's Orb", 1 / 100),
-			new Name("Greater Regal Orb", 1 / 60),
-			new Name("Arcanist's Etcher", 1 / 5),
-			new Name("Gemcutter's Prism", 1 / 5),
-			new Name("Chance Shard", 1 / 10),
+			new Name("Transmutation Shard", 1 / 37),
+			new Name("Lesser Jeweller's Orb", 1 / 24),
+			new Name("Regal Shard", 1 / 10),
+			new Name("Artificer's Shard", 1 / 9),
+			new Name("Orb of Augmentation", 1 / 3.86),
+			new Name("Orb of Transmutation", 1 / 3.7),
+			new Name("Greater Orb of Augmentation", 1 / 2.2),
+			new Name("Greater Orb of Transmutation", 1 / 2.16),
 
-			new Name("Perfect Orb of Augmentation", 1),
 			new Name("Exalted Orb", 1),
-			new Name("Vaal Orb", 1),
-			new Name("Orb of Chance", 1),
-			new Name("Greater Exalted Orb", 2.14),
+			new Name("Regal Orb", 1.01),
+			new Name("Artificer's Orb", 1.09),
+			new Name("Chance Shard", 1.24),
+			new Name("Orb of Alchemy", 1.34),
+			new Name("Arcanist's Etcher", 1.8),
+			new Name("Greater Jeweller's Orb", 1.85),
+			new Name("Blacksmith's Whetstone", 1.85),
+			new Name("Armourer's Scrap", 2.47),
+			new Name("Glassblower's Bauble", 2.48),
+			new Name("Greater Regal Orb", 2.57),
+			new Name("Gemcutter's Prism", 3.13),
+			new Name("Vaal Orb", 5.17),
+			new Name("Greater Exalted Orb", 5.48),
 
-			new Name("Perfect Regal Orb", 11),
-			new Name("Perfect Jeweller's Orb", 20.5),
-			new Name("Chaos Orb", 40),
-			new Name("Greater Chaos Orb", 125),
-			new Name("Fracturing Orb", 280),
-			new Name("Orb of Annulment", PRICE_DIV / 3.33),
+			new Name("Orb of Chance", 13.3),
+			new Name("Chaos Orb", 14.7),
+			new Name("Perfect Orb of Transmutation", 21.1),
+			new Name("Perfect Regal Orb", 22.5),
+			new Name("Greater Chaos Orb", 42.7),
+			new Name("Perfect Orb of Augmentation", 75.6),
+			new Name("Orb of Annulment", PRICE_DIV / 2.7),
+			new Name("Perfect Jeweller's Orb", PRICE_DIV / 2.4),
 
 			new Name("Divine Orb", PRICE_DIV),
-			new Name("Perfect Exalted Orb", 2.25 * PRICE_DIV),
-			new Name("Perfect Chaos Orb", 2.5 * PRICE_DIV),
-			new Name("Hinekora's Lock", 626 * PRICE_DIV),
-			new Name("Mirror of Kalandra", 1600 * PRICE_DIV),
+			new Name("Perfect Exalted Orb", 2.05 * PRICE_DIV),
+			new Name("Perfect Chaos Orb", 2.45 * PRICE_DIV),
+			new Name("Fracturing Orb", 2.63 * PRICE_DIV),
+			new Name("Hinekora's Lock", 384 * PRICE_DIV),
+			new Name("Mirror of Kalandra", 2098 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getEssences1(min = undefined, max = undefined) {
 		return new NameManager(
 			new Name("Lesser Essence of Battle", 1 / 5),
-			new Name("Lesser Essence of the Body", 1 / 5),
-			new Name("Lesser Essence of Grounding", 1 / 4),
-			new Name("Lesser Essence of Insulation", 1 / 4),
-			new Name("Lesser Essence of Thawing", 1 / 4),
-			new Name("Lesser Essence of the Infinite", 1 / 4),
-			new Name("Lesser Essence of Haste", 1 / 3),
 			new Name("Lesser Essence of Ice", 1 / 2),
 			new Name("Lesser Essence of Ruin", 1 / 2),
-			new Name("Lesser Essence of the Mind", 1 / 2),
 			new Name("Lesser Essence of Seeking", 1 / 2),
+			new Name("Lesser Essence of the Mind", 1 / 2),
+			new Name("Lesser Essence of Enhancement", 1 / 1.6),
+			new Name("Lesser Essence of Insulation", 1 / 1.26),
+			new Name("Lesser Essence of Thawing", 1 / 1.1),
+			new Name("Lesser Essence of Sorcery", 1 / 1.07),
 
-			new Name("Lesser Essence of Abrasion", 1),
 			new Name("Lesser Essence of Alacrity", 1),
-			new Name("Lesser Essence of Electricity", 1),
-			new Name("Lesser Essence of Enhancement", 1),
 			new Name("Lesser Essence of Flames", 1),
-			new Name("Lesser Essence of Sorcery", 1),
+			new Name("Lesser Essence of the Infinite", 1.42),
+			new Name("Lesser Essence of the Body", 1.51),
+			new Name("Lesser Essence of Grounding", 1.62),
 			new Name("Lesser Essence of Command", 2),
+			new Name("Lesser Essence of Haste", 4.7),
+			new Name("Lesser Essence of Electricity", 4.97),
 
 			new Name("Lesser Essence of Opulence", 10),
-
+			new Name("Lesser Essence of Abrasion", 13.2),
 		).value(min, max);
 	}
 
 	static getEssences2(min = undefined, max = undefined) {
 		return new NameManager(
 			new Name("Essence of Battle", 1 / 5),
-			new Name("Essence of Enhancement", 1 / 4),
 			new Name("Essence of Flames", 1 / 2),
 			new Name("Essence of Ice", 1 / 2),
-			new Name("Essence of Sorcery", 1 / 2),
 
-			new Name("Essence of Insulation", 1),
 			new Name("Essence of Seeking", 1),
-			new Name("Essence of Thawing", 1),
 			new Name("Essence of the Infinite", 1),
 			new Name("Essence of the Mind", 1),
-			new Name("Essence of the Body", 1.5),
 			new Name("Essence of Alacrity", 2),
 			new Name("Essence of Command", 2),
-			new Name("Essence of Grounding", 3),
-			new Name("Essence of Electricity", 4),
-			new Name("Essence of Ruin", 4.33),
-			new Name("Essence of Haste", 8),
+			new Name("Essence of Grounding", 2.43),
+			new Name("Essence of Insulation", 2.74),
+			new Name("Essence of Enhancement", 3.26),
+			new Name("Essence of Thawing", 3.56),
+			new Name("Essence of Ruin", 4.15),
+			new Name("Essence of Electricity", 4.27),
+			new Name("Essence of Sorcery", 5.69),
+			new Name("Essence of Haste", 6.52),
+			new Name("Essence of the Body", 8.5),
 
-			new Name("Essence of Abrasion", 10),
-			new Name("Essence of Opulence", 47),
+			new Name("Essence of Abrasion", 25),
+			new Name("Essence of Opulence", 74.2),
 		).value(min, max);
 	}
 
 	static getEssences3(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Greater Essence of Sorcery", 1 / 80),
-			new Name("Greater Essence of Ice", 1 / 35),
-			new Name("Greater Essence of the Mind", 1 / 31),
-			new Name("Greater Essence of Flames", 1 / 30),
-			new Name("Greater Essence of Electricity", 1 / 24),
-			new Name("Perfect Essence of Thawing", 1 / 22),
-			new Name("Greater Essence of Battle", 1 / 20),
-			new Name("Greater Essence of the Body", 1 / 20),
-			new Name("Greater Essence of the Infinite", 1 / 20),
-			new Name("Perfect Essence of Command", 1 / 20),
-			new Name("Greater Essence of Abrasion", 1 / 15),
-			new Name("Greater Essence of Ruin", 1 / 9),
-			new Name("Perfect Essence of Ruin", 1 / 7),
-			new Name("Greater Essence of Command", 1 / 5),
-			new Name("Greater Essence of Enhancement", 1 / 5),
-			new Name("Greater Essence of Haste", 1 / 3),
-			new Name("Greater Essence of Seeking", 1 / 3),
-			new Name("Perfect Essence of the Infinite", 1 / 3),
-			new Name("Greater Essence of Grounding", 1 / 2),
-			new Name("Greater Essence of Insulation", 1 / 2),
-			new Name("Greater Essence of Thawing", 1 / 2),
-			new Name("Perfect Essence of Alacrity", 1 / 2),
-			new Name("Perfect Essence of Insulation", 1 / 2),
-			new Name("Perfect Essence of the Mind", 1 / 2),
-			new Name("Perfect Essence of the Body", 1 / 1.5),
+			new Name("Greater Essence of the Mind", 1 / 9.71),
+			new Name("Greater Essence of Battle", 1 / 6.19),
+			new Name("Greater Essence of Ice", 1 / 4),
+			new Name("Greater Essence of Flames", 1 / 3.35),
+			new Name("Greater Essence of Alacrity", 1 / 3.07),
+			new Name("Greater Essence of the Body", 1 / 2.65),
+			new Name("Greater Essence of Enhancement", 1 / 2),
+			new Name("Greater Essence of Electricity", 1 / 1.91),
+			new Name("Perfect Essence of Insulation", 1 / 1.75),
+			new Name("Perfect Essence of Ruin", 1 / 1.31),
+			new Name("Greater Essence of the Infinite", 1 / 1.29),
+			new Name("Greater Essence of Sorcery", 1 / 1.17),
+			new Name("Perfect Essence of the Body", 1 / 1.17),
+			new Name("Perfect Essence of Alacrity", 1 / 1.11),
+			new Name("Greater Essence of Seeking", 1 / 1.05),
 
-			new Name("Greater Essence of Alacrity", 1),
-			new Name("Perfect Essence of Grounding", 1),
-			new Name("Perfect Essence of Ice", 2),
-			new Name("Perfect Essence of Seeking", 2.5),
-			new Name("Perfect Essence of Sorcery", 2.5),
-			new Name("Perfect Essence of Battle", 3.33),
-			new Name("Perfect Essence of Flames", 4),
-			new Name("Perfect Essence of Opulence", 4),
-			new Name("Perfect Essence of Abrasion", 5),
-			new Name("Perfect Essence of Electricity", 8),
+			new Name("Perfect Essence of Thawing", 1.15),
+			new Name("Greater Essence of Insulation", 1.2),
+			new Name("Greater Essence of Thawing", 1.2),
+			new Name("Perfect Essence of Sorcery", 1.26),
+			new Name("Greater Essence of Grounding", 1.3),
+			new Name("Greater Essence of Command", 1.58),
+			new Name("Perfect Essence of Seeking", 1.87),
+			new Name("Greater Essence of Abrasion", 2.39),
+			new Name("Perfect Essence of the Mind", 2.91),
+			new Name("Perfect Essence of Ice", 3.06),
+			new Name("Perfect Essence of the Infinite", 3.11),
+			new Name("Perfect Essence of Flames", 3.24),
+			new Name("Perfect Essence of Electricity", 3.47),
+			new Name("Perfect Essence of Abrasion", 3.9),
+			new Name("Greater Essence of Ruin", 4.36),
+			new Name("Perfect Essence of Command", 5.71),
+			new Name("Greater Essence of Haste", 7.32),
+			new Name("Perfect Essence of Grounding", 7.47),
 
-			new Name("Greater Essence of Opulence", 10),
-			new Name("Perfect Essence of Enhancement", 12),
-			new Name("Perfect Essence of Haste", 25),
+			new Name("Perfect Essence of Enhancement", 13.2),
+			new Name("Perfect Essence of Opulence", 22.4),
+			new Name("Perfect Essence of Haste", 26.4),
+			new Name("Perfect Essence of Battle", 31.1),
+			new Name("Greater Essence of Opulence", 33.3),
 		).value(min, max);
 	}
 
 	static getEssences4(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Essence of Insanity", 1.5),
-
-			new Name("Essence of Delirium", 46),
-			new Name("Essence of the Abyss", 54),
-
-			new Name("Essence of Hysteria", 500),
-			new Name("Essence of Horror", 3 * PRICE_DIV),
+			new Name("Essence of the Abyss", 14.1),
+			new Name("Essence of Delirium", 18.6),
+			new Name("Essence of Insanity", 34),
+			new Name("Essence of Hysteria", 219),
+			new Name("Essence of Horror", 288),
 		).value(min, max);
 	}
 
 	static getAbyss1(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Gnawed Jawbone", 1 / 20),
-			new Name("Gnawed Rib", 1 / 20),
-			new Name("Gnawed Collarbone", 1 / 2),
+			new Name("Gnawed Rib", 4.38),
+			new Name("Gnawed Jawbone", 4.43),
+			new Name("Gnawed Collarbone", 7.65),
 		).value(min, max);
 	}
 	static getAbyss2(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Preserved Jawbone", 1 / 100),
-			new Name("Preserved Rib", 1 / 50),
+			new Name("Preserved Jawbone", 3.29),
+			new Name("Preserved Rib", 5.47),
 
-			new Name("Preserved Collarbone", 1.4),
-
-			new Name("Preserved Cranium", 10),
+			new Name("Preserved Collarbone", 47.4),
+			new Name("Preserved Cranium", 65.7),
 		).value(min, max);
 	}
 	static getAbyss3(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Ancient Rib", 1.5 * PRICE_DIV),
-			new Name("Ancient Jawbone", 3 * PRICE_DIV),
-			new Name("Ancient Collarbone", 6 * PRICE_DIV),
+			new Name("Ancient Rib", 1.83 * PRICE_DIV),
+			new Name("Ancient Collarbone", 2.32 * PRICE_DIV),
+			new Name("Ancient Jawbone", 5.4 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getEmotions(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Diluted Liquid Ire", 1 / 3),
+			new Name("Diluted Liquid Ire", 1 / 3.26),
+			new Name("Diluted Liquid Guilt", 1 / 1.15),
 
-			new Name("Diluted Liquid Greed", 1.5),
-			new Name("Liquid Envy", 2.57),
-			new Name("Liquid Paranoia", 4.1),
-			new Name("Diluted Liquid Guilt", 4.17),
-			new Name("Liquid Despair", 4.17),
+			new Name("Diluted Liquid Greed", 1.51),
+			new Name("Liquid Envy", 6.59),
+			new Name("Liquid Paranoia", 6.65),
 
-			new Name("Liquid Disgust", 15.56),
-			new Name("Concentrated Liquid Suffering", 30),
-			new Name("Concentrated Liquid Fear", 40),
-			new Name("Concentrated Liquid Isolation", 85),
+			new Name("Liquid Disgust", 21.6),
+			new Name("Liquid Despair", 63.3),
+			new Name("Concentrated Liquid Fear", 198),
+
+			new Name("Concentrated Liquid Suffering", 1.55 * PRICE_DIV),
+			new Name("Concentrated Liquid Isolation", 5.34 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getCatalysts(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Skittering Catalyst", 1 / 400), // Speed
-			new Name("Uul-Netol's Catalyst", 1 / 200), // Physical
-			new Name("Neural Catalyst", 1 / 200), // Mana
-			new Name("Sibilant Catalyst", 1 / 150), // Caster
+			new Name("Carapace Catalyst", 4.31), // Defence
+			new Name("Uul-Netol's Catalyst", 5.32), // Physical
+			new Name("Neural Catalyst", 5.66), // Mana
+			new Name("Skittering Catalyst", 6.47), // Speed
 
-			new Name("Adaptive Catalyst", 1 / 100), // Attribute
-			new Name("Carapace Catalyst", 1 / 100), // Defence
-			new Name("Chayula's Catalyst", 1 / 100), // Chaos
-			new Name("Xoph's Catalyst", 1 / 80), // Fire
-			new Name("Tul's Catalyst", 1 / 30), // Cold
-			new Name("Flesh Catalyst", 1 / 30), // Life
-			new Name("Reaver Catalyst", 1 / 3), // Attack
-			new Name("Esh's Catalyst", 1 / 1.27), // Lightning
+			new Name("Chayula's Catalyst", 10.3), // Chaos
+			new Name("Adaptive Catalyst", 12.5), // Attribute
+			new Name("Tul's Catalyst", 13), // Cold
+			new Name("Flesh Catalyst", 13.1), // Life
+			new Name("Esh's Catalyst", 14.8), // Lightning
+			new Name("Xoph's Catalyst", 23.3), // Fire
+			new Name("Sibilant Catalyst", 42.6), // Caster
+			new Name("Reaver Catalyst", 102), // Attack
 		).value(min, max);
 	}
 
 	static getSplinters(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Breach Splinter", 1 / 9),
+			new Name("Breach Splinter", 1 / 1.02),
 
 			//TODO
 			// new Name("Petition Splinter", 1.29),
-			new Name("Simulacrum Splinter", 1.85),
 			// new Name("Runic Splinter", 6.7),
+
+			new Name("Simulacrum Splinter", 11.6),
 		).value(min, max);
 	}
 
 	static getExpedition(min = undefined, max = undefined) {
 		return new NameManager(
 			//TODO
-			new Name("Verisium", 1 / 17),
+			new Name("Verisium", 1 / 37.3),
 
-			new Name("Runic Alloy", 26),
+			new Name("Runic Alloy", 19.8),
 		).value(min, max);
 	}
 	static getArtifacts(min = undefined, max = undefined) {
@@ -270,288 +268,287 @@ export class NameManager {
 
 	static getOmens(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Omen of Gambling", 1 / 800),
+			new Name("Omen of Gambling", 1 / 2.27),
+			new Name("Omen of Refreshment", 1 / 1.64),
 
-			new Name("Omen of Refreshment", 1 / 20),
-			new Name("Omen of the Ancients", 1 / 3),
-			new Name("Omen of Greater Exaltation", 1 / 3),
-
-			new Name("Omen of Dextral Exaltation", 3),
-			new Name("Omen of Resurgence", 4),
-			new Name("Omen of Sinistral Exaltation", 4),
-			new Name("Omen of Bartering", 7.2),
+			new Name("Omen of Resurgence", 3.78),
+			new Name("Omen of Greater Exaltation", 4.18),
+			new Name("Omen of the Ancients", 6.23),
 			new Name("Omen of Answered Prayers", 9),
+			new Name("Omen of Dextral Exaltation", 9.03),
 
-			new Name("Omen of the Blessed", 10),
-			new Name("Omen of Amelioration", 10),
-			new Name("Omen of Catalysing Exaltation", 11),
-			new Name("Omen of Secret Compartments", 16),
-			new Name("Omen of Dextral Crystallisation", 20),
-			new Name("Omen of the Hunt", 23),
-			new Name("Omen of Reinforcements", 77),
-			new Name("Omen of Sinistral Crystallisation", 101),
-			new Name("Omen of Sanctification", 334),
+			new Name("Omen of Bartering", 10.8),
+			new Name("Omen of Sinistral Exaltation", 14.3),
+			new Name("Omen of Catalysing Exaltation", 24.9),
+			new Name("Omen of Amelioration", 37.4),
+			new Name("Omen of the Blessed", 52.3),
+			new Name("Omen of Sinistral Crystallisation", 52.5),
+			new Name("Omen of Dextral Crystallisation", 56),
+			new Name("Omen of Reinforcements", 66.3),
+			new Name("Omen of Sanctification", 170),
 
-			new Name("Omen of Dextral Erasure", 2.18 * PRICE_DIV),
-			new Name("Omen of Whittling", 2.5 * PRICE_DIV),
-			new Name("Omen of Dextral Annulment", 3.5 * PRICE_DIV),
-			new Name("Omen of Sinistral Erasure", 4 * PRICE_DIV),
-			new Name("Omen of Sinistral Annulment", 5.33 * PRICE_DIV),
-			new Name("Omen of Chance", 6 * PRICE_DIV),
+			new Name("Omen of Secret Compartments", 1.5 * PRICE_DIV),
+			new Name("Omen of the Hunt", 2.71 * PRICE_DIV),
+			new Name("Omen of Whittling", 3.83 * PRICE_DIV),
+			new Name("Omen of Dextral Erasure", 4.52 * PRICE_DIV),
+			new Name("Omen of Dextral Annulment", 4.71 * PRICE_DIV),
+			new Name("Omen of Sinistral Erasure", 5.18 * PRICE_DIV),
+			new Name("Omen of Sinistral Annulment", 5.38 * PRICE_DIV),
+			new Name("Omen of Chance", 8.98 * PRICE_DIV),
 		).value(min, max);
 	}
 	static getOmensAbyss(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Omen of the Liege", 1 / 90), // Amanamu
-			new Name("Omen of Putrefaction", 1 / 14),
-			new Name("Omen of Dextral Necromancy", 1 / 12),
-			new Name("Omen of the Sovereign", 1 / 10), // Ulaman
-			new Name("Omen of the Blackblooded", 1 / 8), // Kurgal
+			new Name("Omen of the Sovereign", 1 / 2.15), // Ulaman
+			new Name("Omen of the Liege", 1 / 1.37), // Amanamu
 
-			new Name("Omen of Sinistral Necromancy", 26.5),
-			new Name("Omen of Abyssal Echoes", 68),
+			new Name("Omen of the Blackblooded", 9.99), // Kurgal
 
-			new Name("Omen of Light", 3.33 * PRICE_DIV),
+			new Name("Omen of Putrefaction", 11.7),
+			new Name("Omen of Dextral Necromancy", 70),
+			new Name("Omen of Sinistral Necromancy", 140),
+
+			new Name("Omen of Abyssal Echoes", 2.29 * PRICE_DIV),
+			new Name("Omen of Light", 15.3 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getUncut(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Uncut Skill Gem (Level 5)", 1 / 3),
-			new Name("Uncut Skill Gem (Level 18)", 1 / 3),
-			new Name("Uncut Support Gem (Level 5)", 1 / 2),
-			new Name("Uncut Skill Gem (Level 12)", 1 / 2),
-			new Name("Uncut Skill Gem (Level 14)", 1 / 2),
-			new Name("Uncut Skill Gem (Level 16)", 1 / 2),
-			new Name("Uncut Skill Gem (Level 17)", 1 / 2),
-			new Name("Uncut Skill Gem (Level 20)", 1 / 1.67),
+			new Name("Uncut Skill Gem (Level 18)", 1 / 6.44),
+			new Name("Uncut Support Gem (Level 1)", 1 / 4.94),
+			new Name("Uncut Skill Gem (Level 17)", 1 / 4.37),
+			new Name("Uncut Skill Gem (Level 13)", 1 / 2.32),
+			new Name("Uncut Skill Gem (Level 14)", 1 / 2.09),
+			new Name("Uncut Skill Gem (Level 12)", 1 / 1.79),
+			new Name("Uncut Support Gem (Level 2)", 1 / 1.68),
+			new Name("Uncut Skill Gem (Level 6)", 1 / 1.49),
+			new Name("Uncut Skill Gem (Level 4)", 1 / 1.32),
+			new Name("Uncut Skill Gem (Level 15)", 1 / 1.26),
+			new Name("Uncut Skill Gem (Level 16)", 1 / 1.25),
+			new Name("Uncut Skill Gem (Level 9)", 1 / 1.06),
 
-			new Name("Uncut Support Gem (Level 1)", 1),
-			new Name("Uncut Support Gem (Level 2)", 1),
-			new Name("Uncut Support Gem (Level 3)", 1),
-			new Name("Uncut Support Gem (Level 4)", 1),
-			new Name("Uncut Spirit Gem (Level 17)", 1),
-			new Name("Uncut Spirit Gem (Level 18)", 1),
-			new Name("Uncut Skill Gem (Level 3)", 1),
-			new Name("Uncut Skill Gem (Level 13)", 1),
-			new Name("Uncut Skill Gem (Level 15)", 1),
-			new Name("Uncut Skill Gem (Level 19)", 1),
-			new Name("Uncut Skill Gem (Level 9)", 4),
-			new Name("Uncut Skill Gem (Level 6)", 5),
-			new Name("Uncut Skill Gem (Level 11)", 5),
-			new Name("Uncut Spirit Gem (Level 13)", 6),
+			new Name("Uncut Skill Gem (Level 3)", 1.31),
+			new Name("Uncut Skill Gem (Level 11)", 2.14),
+			new Name("Uncut Skill Gem (Level 10)", 2.41),
+			new Name("Uncut Skill Gem (Level 2)", 2.66),
+			new Name("Uncut Spirit Gem (Level 6)", 3.51),
+			new Name("Uncut Support Gem (Level 3)", 3.72),
+			new Name("Uncut Spirit Gem (Level 12)", 3.87),
+			new Name("Uncut Skill Gem (Level 5)", 4.07),
+			new Name("Uncut Support Gem (Level 4)", 4.55),
+			new Name("Uncut Skill Gem (Level 8)", 5.51),
+			new Name("Uncut Spirit Gem (Level 10)", 5.59),
+			new Name("Uncut Support Gem (Level 5)", 6.18),
+			new Name("Uncut Spirit Gem (Level 13)", 6.35),
+			new Name("Uncut Spirit Gem (Level 5)", 7.76),
+			new Name("Uncut Spirit Gem (Level 18)", 8.87),
+			new Name("Uncut Spirit Gem (Level 17)", 9.16),
 
 			new Name("Uncut Spirit Gem (Level 11)", 10),
-			new Name("Uncut Spirit Gem (Level 12)", 10),
-			new Name("Uncut Spirit Gem (Level 19)", 10),
-			new Name("Uncut Skill Gem (Level 2)", 10),
-			new Name("Uncut Skill Gem (Level 4)", 10),
-			new Name("Uncut Skill Gem (Level 8)", 10),
-			new Name("Uncut Skill Gem (Level 10)", 10),
-			new Name("Uncut Skill Gem (Level 7)", 11),
-			new Name("Uncut Skill Gem (Level 1)", 15),
-			new Name("Uncut Spirit Gem (Level 10)", 28),
-			new Name("Uncut Spirit Gem (Level 5)", 30),
-			new Name("Uncut Spirit Gem (Level 6)", 41),
-			new Name("Uncut Spirit Gem (Level 16)", 45),
-			new Name("Uncut Spirit Gem (Level 7)", 55),
-			new Name("Uncut Spirit Gem (Level 14)", 70),
-			new Name("Uncut Spirit Gem (Level 15)", 80),
-			new Name("Uncut Spirit Gem (Level 4)", 143),
-			new Name("Uncut Spirit Gem (Level 9)", 311),
-			new Name("Uncut Spirit Gem (Level 8)", 480),
+			new Name("Uncut Skill Gem (Level 7)", 11.1),
+			new Name("Uncut Skill Gem (Level 1)", 11.4),
+			new Name("Uncut Spirit Gem (Level 7)", 15.5),
+			new Name("Uncut Skill Gem (Level 19)", 17.4),
+			new Name("Uncut Spirit Gem (Level 4)", 31.6),
+			new Name("Uncut Spirit Gem (Level 19)", 44.9),
+			new Name("Uncut Spirit Gem (Level 14)", 56.9),
+			new Name("Uncut Spirit Gem (Level 16)", 68.5),
+			new Name("Uncut Spirit Gem (Level 15)", 69.1),
+			new Name("Uncut Spirit Gem (Level 9)", 132),
 
-			new Name("Uncut Spirit Gem (Level 20)", 700),
+			new Name("Uncut Spirit Gem (Level 8)", 1.42 * PRICE_DIV),
+			new Name("Uncut Skill Gem (Level 20)", 3.03 * PRICE_DIV),
+			new Name("Uncut Spirit Gem (Level 20)", 3.09 * PRICE_DIV),
 		).value(min, max);
 	}
 	static getLineage(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Tacati's Ire", 1 / 9),
-			new Name("Daresso's Passion", 1 / 8),
-			new Name("Romira's Requital", 1 / 7),
-			new Name("Kurgal's Leash", 1 / 6),
-			new Name("Vilenta's Propulsion", 1 / 4),
-			new Name("Arakaali's Lust", 1 / 3),
-			new Name("Uruk's Smelting", 1 / 2),
 			new Name("Varashta's Blessing", 1 / 2),
-			new Name("Tawhoa's Tending", 1 / 2),
-			new Name("Sione's Temper", 1 / 2),
-			new Name("Ahn's Citadel", 1 / 2),
+			new Name("Arjun's Medal", 1 / 1.06),
 
-			new Name("Paquate's Pact", 1),
-			new Name("Kaom's Madness", 1),
-			new Name("Tecrod's Revenge", 1),
-			new Name("Kalisa's Crescendo", 1),
-			new Name("Zarokh's Refrain", 1),
-			new Name("Doedre's Undoing", 1),
 			new Name("Kulemak's Dominion", 1),
-			new Name("Einhar's Beastrite", 1),
-			new Name("Atziri's Allure", 1),
-			new Name("Xoph's Pyre", 2),
-			new Name("Arbiter's Ignition", 2.5),
-			new Name("Dominus' Grasp", 5), //TODO new price unknown
-			new Name("Ailith's Chimes", 6),
+			new Name("Tawhoa's Tending", 1),
+			new Name("Kurgal's Leash", 1.54),
+			new Name("Tacati's Ire", 1.59),
+			new Name("Vilenta's Propulsion", 2.92),
+			new Name("Ratha's Assault", 2.93),
+			new Name("Romira's Requital", 3.65),
+			new Name("Arakaali's Lust", 4.05),
+			new Name("Paquate's Pact", 6.76),
+			new Name("Daresso's Passion", 7.03),
+			new Name("Einhar's Beastrite", 7.82),
+			new Name("Ailith's Chimes", 9.33),
 
-			new Name("Garukhan's Resolve", 14),
-			new Name("Uhtred's Exodus", 16),
-			new Name("Tul's Stillness", 60),
-			new Name("Esh's Radiance", 65),
-			new Name("Rigwald's Ferocity", 90),
-			new Name("Ixchel's Torment", 225),
+			new Name("Uruk's Smelting", 12.5),
+			new Name("Zarokh's Refrain", 14.8),
+			new Name("Dominus' Grasp", 26.5),
+			new Name("Kalisa's Crescendo", 27.9),
+			new Name("Ahn's Citadel", 32.9),
+			new Name("Atziri's Allure", 41.6),
+			new Name("Tecrod's Revenge", 52.4),
+			new Name("Kaom's Madness", 68.2),
+			new Name("Doedre's Undoing", 85.5),
+			new Name("Arbiter's Ignition", 86.8),
+			new Name("Ixchel's Torment", 86.8),
+			new Name("Sione's Temper", 91.8),
+			new Name("Garukhan's Resolve", 259),
 
-			new Name("Uhtred's Omen", 6 * PRICE_DIV),
-			new Name("Ratha's Assault", 6 * PRICE_DIV),
-			new Name("Uul-Netol's Embrace", 11 * PRICE_DIV),
-			new Name("Atalui's Bloodletting", 16 * PRICE_DIV),
-			new Name("Rakiata's Flow", 20 * PRICE_DIV),
-			new Name("Dialla's Desire", 30 * PRICE_DIV),
-			new Name("Arjun's Medal", 41 * PRICE_DIV),
-			new Name("Uhtred's Augury", 50 * PRICE_DIV),
+			new Name("Uhtred's Omen", 13.2 * PRICE_DIV),
+			new Name("Esh's Radiance", 13.7 * PRICE_DIV),
+			new Name("Rakiata's Flow", 21.8 * PRICE_DIV),
+			new Name("Uhtred's Augury", 27.8 * PRICE_DIV),
+			new Name("Atalui's Bloodletting", 31.3 * PRICE_DIV),
+			new Name("Xoph's Pyre", 33.8 * PRICE_DIV),
+			new Name("Tul's Stillness", 36.9 * PRICE_DIV),
+			new Name("Uhtred's Exodus", 54.8 * PRICE_DIV),
+			new Name("Rigwald's Ferocity", 69.5 * PRICE_DIV),
+			new Name("Dialla's Desire", 123 * PRICE_DIV),
+			new Name("Uul-Netol's Embrace", 166 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getRunes1(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Lesser Desert Rune", 1 / 4),
-			new Name("Lesser Mind Rune", 1 / 3),
 			new Name("Lesser Rebirth Rune", 1 / 3),
 			new Name("Lesser Stone Rune", 1 / 3),
-			new Name("Lesser Glacial Rune", 1 / 2),
+			new Name("Lesser Mind Rune", 1 / 2.45),
+			new Name("Lesser Desert Rune", 1 / 1.07),
 
 			new Name("Lesser Inspiration Rune", 1),
-			new Name("Lesser Body Rune", 2),
-			new Name("Lesser Robust Rune", 5),
+			new Name("Lesser Storm Rune", 2.32),
+			new Name("Lesser Glacial Rune", 2.98),
+			new Name("Lesser Resolve Rune", 4.28),
+			new Name("Lesser Adept Rune", 5.21),
+			new Name("Lesser Iron Rune", 7.88),
+			new Name("Lesser Robust Rune", 8.31),
 
-			new Name("Lesser Resolve Rune", 10),
-			new Name("Lesser Storm Rune", 21),
-			new Name("Lesser Iron Rune", 22),
-			new Name("Lesser Adept Rune", 30),
+			new Name("Lesser Body Rune", 11.3),
 		).value(min, max);
 	}
 	static getRunes2(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Resolve Rune", 1 / 5),
-			new Name("Inspiration Rune", 1 / 3),
-			new Name("Mind Rune", 1 / 2),
-			new Name("Stone Rune", 1 / 2),
-			new Name("Robust Rune", 1 / 2),
+			new Name("Stone Rune", 1 / 1.13),
+			new Name("Mind Rune", 1 / 1.09),
 
-			new Name("Desert Rune", 1),
 			new Name("Rebirth Rune", 1),
-			new Name("Adept Rune", 1),
-			new Name("Body Rune", 2),
-			new Name("Glacial Rune", 3),
+			new Name("Inspiration Rune", 1.75),
+			new Name("Desert Rune", 1.96),
+			new Name("Resolve Rune", 3.89),
+			new Name("Adept Rune", 4.57),
+			new Name("Glacial Rune", 5.16),
+			new Name("Storm Rune", 5.84),
+			new Name("Robust Rune", 7.8),
 
-			new Name("Storm Rune", 14),
-			new Name("Iron Rune", 45),
+			new Name("Body Rune", 12.2),
+			new Name("Iron Rune", 21.3),
 		).value(min, max);
 	}
 	static getRunes3(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Greater Stone Rune", 1 / 40),
-			new Name("Greater Adept Rune", 1 / 25),
-			new Name("Greater Body Rune", 1 / 25),
-			new Name("Greater Resolve Rune", 1 / 15),
-			new Name("Greater Robust Rune", 1 / 15),
-			new Name("Greater Rebirth Rune", 1 / 15),
-			new Name("Greater Inspiration Rune", 1 / 10),
-			new Name("Greater Mind Rune", 1 / 5),
-			new Name("Greater Iron Rune", 1 / 5),
-			new Name("Greater Desert Rune", 1 / 3),
-			new Name("Greater Storm Rune", 1 / 3),
-			new Name("Greater Glacial Rune", 1 / 2),
+			new Name("Greater Stone Rune", 1 / 5.12),
+			new Name("Greater Inspiration Rune", 1 / 2.3),
+			new Name("Greater Mind Rune", 1 / 1.93),
+			new Name("Greater Desert Rune", 1 / 1.41),
+			new Name("Greater Rebirth Rune", 1 / 1.38),
+			new Name("Greater Glacial Rune", 1 / 1.24),
+
+			new Name("Greater Storm Rune", 1.23),
+			new Name("Greater Resolve Rune", 1.24),
+			new Name("Greater Adept Rune", 1.55),
+			new Name("Greater Iron Rune", 2.97),
+			new Name("Greater Body Rune", 3.18),
+			new Name("Greater Robust Rune", 6.92),
 		).value(min, max);
 	}
 	static getRunes4(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Craiceann's Rune of Recovery", 1 / 10),
-			new Name("Lady Hestra's Rune of Winter", 1 / 8),
-			new Name("Fenumus' Rune of Draining", 1 / 5),
-			new Name("Thane Myrk's Rune of Summer", 1 / 3),
-			new Name("The Greatwolf's Rune of Claws", 1 / 3),
-			new Name("Saqawal's Rune of Erosion", 1 / 2),
+			new Name("Thane Myrk's Rune of Summer", 1.22),
+			new Name("Thane Leld's Rune of Spring", 1.39),
+			new Name("Farrul's Rune of Grace", 1.78),
+			new Name("Craiceann's Rune of Recovery", 2),
+			new Name("Lady Hestra's Rune of Winter", 2.2),
+			new Name("Thane Girt's Rune of Wildness", 2.41),
+			new Name("Thane Grannell's Rune of Mastery", 3.49),
+			new Name("Saqawal's Rune of Memory", 4.23),
+			new Name("Fenumus' Rune of Spinning", 5.19),
+			new Name("Fenumus' Rune of Draining", 5.29),
+			new Name("The Greatwolf's Rune of Claws", 5.47),
+			new Name("Saqawal's Rune of Erosion", 6.9),
+			new Name("The Greatwolf's Rune of Willpower", 8.4),
+			new Name("Farrul's Rune of the Hunt", 8.92),
 
-			new Name("Greater Rune of Nobility", 1),
-			new Name("Farrul's Rune of the Hunt", 1),
-			new Name("Thane Girt's Rune of Wildness", 1),
-			new Name("Craiceann's Rune of Warding", 1),
-			new Name("Thane Grannell's Rune of Mastery", 1),
-			new Name("Fenumus' Rune of Agony", 2),
-			new Name("Greater Rune of Leadership", 5),
-			new Name("The Greatwolf's Rune of Willpower", 5),
-			new Name("Farrul's Rune of Grace", 9),
+			new Name("Courtesan Mannan's Rune of Cruelty", 10.8),
+			new Name("Craiceann's Rune of Warding", 21.4),
+			new Name("Fenumus' Rune of Agony", 21.5),
+			new Name("Saqawal's Rune of the Sky", 24.3),
+			new Name("Countess Seske's Rune of Archery", 24.7),
+			new Name("Greater Rune of Tithing", 43.9),
+			new Name("Hedgewitch Assandra's Rune of Wisdom", 45),
+			new Name("Farrul's Rune of the Chase", 57.8),
+			new Name("Greater Rune of Nobility", 76.4),
+			new Name("Greater Rune of Leadership", 228),
 
-			new Name("Saqawal's Rune of Memory", 10),
-			new Name("Fenumus' Rune of Spinning", 11),
-			new Name("Thane Leld's Rune of Spring", 13),
-			new Name("Courtesan Mannan's Rune of Cruelty", 16),
-			new Name("Greater Rune of Tithing", 26),
-			new Name("Greater Rune of Alacrity", 40),
-			new Name("Saqawal's Rune of the Sky", 74),
-
-			new Name("Countess Seske's Rune of Archery", 4 * PRICE_DIV),
-			new Name("Farrul's Rune of the Chase", 10 * PRICE_DIV),
-			new Name("Hedgewitch Assandra's Rune of Wisdom", 21 * PRICE_DIV),
+			new Name("Greater Rune of Alacrity", 3.42 * PRICE_DIV),
 		).value(min, max);
 	}
 
 	static getAugments(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Idol of Grold", 1 / 19),
-			new Name("Zalatl's Soul Core of Insulation", 1 / 18),
-			new Name("Hayoxi's Soul Core of Heatproofing", 1 / 9),
-			new Name("Topotante's Soul Core of Dampening", 1 / 8),
-			new Name("Xipocado's Soul Core of Dominion", 1 / 3),
-			new Name("Cholotl's Soul Core of War", 1 / 3),
-			new Name("Bear Idol", 1 / 2),
-			new Name("Stag Idol", 1 / 2),
+			new Name("Cat Idol", 1.19),
+			new Name("Wolf Idol", 1.68),
+			new Name("Stag Idol", 1.82),
+			new Name("Owl Idol", 2.95),
+			new Name("Snake Idol", 3.11),
+			new Name("Boar Idol", 3.45),
+			new Name("Cholotl's Soul Core of War", 4.97),
+			new Name("Xipocado's Soul Core of Dominion", 5.46),
+			new Name("Bear Idol", 5.94),
+			new Name("Uromoti's Soul Core of Attenuation", 7.1),
+			new Name("Citaqualotl's Soul Core of Foulness", 7.78),
+			new Name("Tacati's Soul Core of Affliction", 8.68),
+			new Name("Topotante's Soul Core of Dampening", 8.81),
+			new Name("Idol of Grold", 9.07),
+			new Name("Atmohua's Soul Core of Retreat", 9.17),
+			new Name("Hayoxi's Soul Core of Heatproofing", 9.37),
 
-			new Name("Guatelitzi's Soul Core of Endurance", 1),
-			new Name("Citaqualotl's Soul Core of Foulness", 1),
-			new Name("Tacati's Soul Core of Affliction", 1),
-			new Name("Uromoti's Soul Core of Attenuation", 1),
-			new Name("Primate Idol", 1),
-			new Name("Boar Idol", 1),
-			new Name("Snake Idol", 1),
-			new Name("Wolf Idol", 1),
-			new Name("Cat Idol", 1),
-			new Name("Owl Idol", 1),
-			new Name("Ox Idol", 1),
-			new Name("Idol of Thruldana", 1),
-			new Name("Idol of Maxarius", 1),
-			new Name("Idol of Egrin", 1),
-			new Name("Idol of Eeshta", 3.5),
-			new Name("Fox Idol", 4),
-			new Name("Opiloti's Soul Core of Assault", 5),
-			new Name("Quipolatl's Soul Core of Flow", 5),
-			new Name("Rabbit Idol", 5),
-			new Name("Xopec's Soul Core of Power", 6),
+			new Name("Ox Idol", 10),
+			new Name("Estazunti's Soul Core of Convalescence", 11.4),
+			new Name("Zalatl's Soul Core of Insulation", 16.8),
+			new Name("Idol of Thruldana", 18.7),
+			new Name("Guatelitzi's Soul Core of Endurance", 21.9),
+			new Name("Soul Core of Opiloti", 24.5),
+			new Name("Soul Core of Tzamoto", 24.6),
+			new Name("Soul Core of Xopec", 25),
+			new Name("Soul Core of Topotante", 25.5),
+			new Name("Soul Core of Cholotl", 25.8),
+			new Name("Idol of Egrin", 26.4),
+			new Name("Soul Core of Zalatl", 27.2),
+			new Name("Soul Core of Puhuarte", 28.6),
+			new Name("Soul Core of Atmohua", 29.4),
+			new Name("Soul Core of Ticaba", 35.3),
+			new Name("Soul Core of Zantipi", 39.4),
+			new Name("Fox Idol", 44.4),
+			new Name("Xopec's Soul Core of Power", 52.7),
+			new Name("Idol of Maxarius", 59.6),
+			new Name("Soul Core of Citaqualotl", 62.5),
+			new Name("Idol of Eeshta", 79.5),
+			new Name("Soul Core of Tacati", 103),
+			new Name("Soul Core of Quipolatl", 107),
+			new Name("Rabbit Idol", 121),
+			new Name("Primate Idol", 195),
+			new Name("Kurgal's Gaze", 234),
+			new Name("Soul Core of Jiquani", 293),
+			new Name("Quipolatl's Soul Core of Flow", 0.987 * PRICE_DIV),
 
-			new Name("Ulaman's Gaze", 17),
-			new Name("Idol of Ralakesh", 18),
-			new Name("Tzamoto's Soul Core of Ferocity", 24),
-			new Name("Atmohua's Soul Core of Retreat", 28),
-			new Name("Soul Core of Zantipi", 40.5),
-			new Name("Soul Core of Ticaba", 45),
-			new Name("Amanamu's Gaze", 49),
-			new Name("Soul Core of Xopec", 50),
-			new Name("Soul Core of Tzamoto", 50),
-			new Name("Soul Core of Cholotl", 53),
-			new Name("Soul Core of Opiloti", 55),
-			new Name("Soul Core of Atmohua", 60),
-			new Name("Soul Core of Zalatl", 70),
-			new Name("Soul Core of Puhuarte", 80),
-			new Name("Tecrod's Gaze", 99),
-			new Name("Soul Core of Topotante", 100),
-			new Name("Soul Core of Quipolatl", 105),
-			new Name("Estazunti's Soul Core of Convalescence", 110),
-			new Name("Soul Core of Tacati", 121),
-			new Name("Soul Core of Citaqualotl", 179),
-			new Name("Kurgal's Gaze", 252),
-			new Name("Soul Core of Azcapa", 275),
-
-			new Name("Idol of Sirrius", 1010),
-			new Name("Soul Core of Jiquani", 6 * PRICE_DIV),
+			new Name("Idol of Sirrius", 1.21 * PRICE_DIV),
+			new Name("Soul Core of Azcapa", 1.42 * PRICE_DIV),
+			new Name("Tzamoto's Soul Core of Ferocity", 3.43 * PRICE_DIV),
+			new Name("Idol of Ralakesh", 6.1 * PRICE_DIV),
+			new Name("Amanamu's Gaze", 6.59 * PRICE_DIV),
+			new Name("Opiloti's Soul Core of Assault", 6.6 * PRICE_DIV),
+			new Name("Ulaman's Gaze", 6.65 * PRICE_DIV),
+			new Name("Tecrod's Gaze", 23.6 * PRICE_DIV),
 		).value(min, max);
 	}
 
