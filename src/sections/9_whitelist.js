@@ -3,7 +3,7 @@ import { Comparison } from "../conditions/comparison.js";
 import { RARITY } from "../conditions/conditionSet.js";
 import { NameManager } from "../conditions/nameManager.js";
 import { OPERATOR } from "../conditions/operator.js";
-import { LEVEL_BIS_LAKE, LEVEL_BIS_VESSEL, LEVEL_HEAVY_BELT, LEVEL_T15, PAIR_GEAR, VALUE_BAD } from "../constants.js";
+import { LEVEL_BIS, LEVEL_BIS_FLASK, LEVEL_BIS_LAKE, LEVEL_BIS_VESSEL, LEVEL_BIS_WAND_STAFF, LEVEL_HEAVY_BELT, LEVEL_T15, PAIR_GEAR, VALUE_BAD } from "../constants.js";
 import { EffectSet } from "../effects/effectSet.js";
 
 // Stop filter here; never hide these. Then need not account for them when hiding
@@ -117,7 +117,23 @@ function outline(filter) {
 		c.isIncursionMod = true;
 	});
 
-	// BiS ilvl works via explicit blacklist in hides section, alongside specific sizing in rarity section
+	filter.comment("Whitelist BiS ilvl");
+	filter.multiWhitelist((c) => {
+		c.categories(CATEGORY.GEAR_COMMON.subtract(CATEGORY.WAND, CATEGORY.STAFF), CATEGORY.JEWELLERY, CATEGORY.BELT);
+		c.names = new Comparison(NameManager.getGear(c, VALUE_BAD));
+		c.rarity = new Comparison(RARITY.UNIQUE, OPERATOR.LT);
+		c.ilvl = new Comparison(LEVEL_BIS, OPERATOR.GTE);
+	}, (c) => {
+		c.categories(CATEGORY.WAND, CATEGORY.STAFF, CATEGORY.CHARM);
+		c.names = new Comparison(NameManager.getGear(c, VALUE_BAD));
+		c.rarity = new Comparison(RARITY.UNIQUE, OPERATOR.LT);
+		c.ilvl = new Comparison(LEVEL_BIS_WAND_STAFF, OPERATOR.GTE);
+	}, (c) => {
+		c.categories(CATEGORY.FLASK);
+		c.names = new Comparison(NameManager.getGear(c, VALUE_BAD));
+		c.rarity = new Comparison(RARITY.UNIQUE, OPERATOR.LT);
+		c.ilvl = new Comparison(LEVEL_BIS_FLASK, OPERATOR.GTE);
+	});
 
 	filter.comment("Whitelist good mods");
 	filter.multiWhitelist((c) => {

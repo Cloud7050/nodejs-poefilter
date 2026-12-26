@@ -4850,6 +4850,35 @@ Show
 
 	#
 
+### Whitelist BiS ilvl
+
+Show
+	Class == Sceptres Daggers "One Hand Maces" "One Hand Swords" Spears Bows Crossbows Quarterstaves Talismans Traps "Two Hand Maces" "Two Hand Swords" Bucklers "Tower Shields" Targes "Crest Shields" Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts
+	BaseType == "Rattling Sceptre" "Azure Amulet" "Distorted Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Twisted Amulet" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Rawhide Belt" "Linen Belt" "Stoic Sceptre" "Fire Quiver" "Amber Amulet" "Jade Amulet" "Lapis Amulet" "Pearlescent Amulet" "Ruby Ring" "Sapphire Ring" "Lunar Amulet" "Omen Sceptre" "Sacral Quiver" "Topaz Ring" "Bloodstone Amulet" "Amethyst Ring" "Long Belt" "Stellar Amulet" "Plate Belt" "Shrine Sceptre" "Solar Amulet" "Ornate Belt" "Pearl Ring" "Blunt Quiver" "Gold Amulet" "Prismatic Ring" "Toxic Quiver" "Breach Ring" "Gold Ring" "Mail Belt" "Unset Ring" "Wrath Sceptre" "Heavy Belt" "Primed Quiver" "Penetrating Quiver" "Utility Belt" "Volant Quiver" "Fine Belt" "Dueling Wand" "Visceral Quiver" "Soldier Cuirass" "Swiftstalker Coat" "Vile Robe" "Wolfskin Mantle" "Sleek Jacket" "Ornate Plate" "Slipstrike Vest" "Flowing Raiment" "Rambler Jacket" "Skullcrusher Quarterstaff" "Alpha Talisman" "Utzaal Cuirass" "Wyrmscale Coat" "Sacramental Robe" "Death Mail" "Falconer's Jacket" "Sacrificial Regalia" "Molten Hammer" "Marauding Mace" "Stalking Spear" "Spiked Spear" "Guardian Bow" "Warmonger Bow" "Flexed Crossbow" "Desolate Crossbow" "Razor Quarterstaff" "Striking Quarterstaff" "Fang Talisman" "Thunder Talisman" "Ironwood Greathammer" "Massive Greathammer" "Akoyan Club" "Strife Pick" "Flying Spear" "Akoyan Spear" "Obliterator Bow" "Gemini Bow" "Elegant Crossbow" "Gemini Crossbow" "Bolting Quarterstaff" "Dreaming Quarterstaff" "Fungal Talisman" "Jade Talisman" "Fanatic Greathammer" "Tawhoan Greatclub" "Fortified Hammer" "Grand Spear" "Fanatic Bow" "Siege Crossbow" "Aegis Quarterstaff" "Maji Talisman" "Ruination Maul" "Desert Buckler" "Tawhoan Tower Shield" "Golden Targe" "Blacksteel Crest Shield" "Tasalian Focus" "Imperial Greathelm" "Freebooter Cap" "Ancestral Tiara" "Cryptic Crown" "Grinning Mask" "Warlord Cuirass" "Corsair Coat" "Feathered Raiment" "Massive Mitts" "Polished Bracers" "Sirenscale Gloves" "Blacksteel Gauntlets" "Adherent Cuffs" "Secured Wraps" "Tasalian Greaves" "Drakeskin Boots" "Sekhema Sandals" "Blacksteel Sabatons" "Cryptic Leggings" "Daggerfoot Shoes"
+	Rarity < Unique
+	ItemLevel >= 82
+	Corrupted False
+
+	#
+
+Show
+	Class == Wands Staves Charms
+	BaseType == "Ashen Staff" "Bone Wand" "Attuned Wand" "Gelid Staff" "Voltaic Staff" "Topaz Charm" "Withered Wand" "Stone Charm" "Silver Charm" "Siphoning Wand" "Thawing Charm" "Volatile Wand" "Pyrophyte Staff" "Staunching Charm" "Antidote Charm" "Galvanic Wand" "Chiming Staff" "Dousing Charm" "Reaping Staff" "Roaring Staff" "Golden Charm" "Paralysing Staff" "Sanctified Staff" "Reflecting Staff"
+	Rarity < Unique
+	ItemLevel >= 81
+	Corrupted False
+
+	#
+
+Show
+	Class == "Life Flasks" "Mana Flasks"
+	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
+	Rarity < Unique
+	ItemLevel >= 83
+	Corrupted False
+
+	#
+
 ### Whitelist good mods
 
 Show
