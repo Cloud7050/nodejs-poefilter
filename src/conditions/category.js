@@ -14,27 +14,34 @@ const STAFF = new StringList("Staves");
 const MAIN_CASTER_TWO = new StringList(STAFF);
 const MAIN_CASTER = new StringList(MAIN_CASTER_ONE, MAIN_CASTER_TWO);
 
+const DAGGER = new StringList("Daggers");
 const ONE_HANDED_MACE = new StringList("One Hand Maces");
+const ONE_HANDED_SWORD = new StringList("One Hand Swords");
 const SPEAR = new StringList("Spears");
-const MAIN_ATTACKER_ONE = new StringList(ONE_HANDED_MACE, SPEAR);
+const MAIN_ATTACKER_ONE = new StringList(DAGGER, ONE_HANDED_MACE, ONE_HANDED_SWORD, SPEAR);
 const BOW = new StringList("Bows");
 const CROSSBOW = new StringList("Crossbows");
 const QUARTERSTAFF = new StringList("Quarterstaves");
 const TALISMAN = new StringList("Talismans");
+const TRAP = new StringList("Traps");
 const TWO_HANDED_MACE = new StringList("Two Hand Maces");
-const MAIN_ATTACKER_TWO = new StringList(BOW, CROSSBOW, QUARTERSTAFF, TALISMAN, TWO_HANDED_MACE);
+const TWO_HANDED_SWORD = new StringList("Two Hand Swords");
+const MAIN_ATTACKER_TWO = new StringList(BOW, CROSSBOW, QUARTERSTAFF, TALISMAN, TRAP, TWO_HANDED_MACE, TWO_HANDED_SWORD);
 const MAIN_ATTACKER = new StringList(MAIN_ATTACKER_ONE, MAIN_ATTACKER_TWO);
 const MAIN = new StringList(MAIN_CASTER, MAIN_ATTACKER);
 
 const BUCKLER = new StringList("Bucklers");
-const SHIELD = new StringList("Shields");
+const SHIELD_AM = new StringList("Tower Shields");
+const SHIELD_AM_EV = new StringList("Targes");
+const SHIELD_AM_ES = new StringList("Crest Shields");
+const SHIELD = new StringList(SHIELD_AM, SHIELD_AM_EV, SHIELD_AM_ES);
 const FOCUS = new StringList("Foci");
 const QUIVER = new StringList("Quivers");
 const OFF = new StringList(BUCKLER, SHIELD, FOCUS, QUIVER);
 const WEAPON = new StringList(MAIN, OFF);
 
-const MAIN_CLASS = new StringList(SPEAR);
-const OFF_CLASS = new StringList(BUCKLER);
+const MAIN_CLASS = new StringList(DAGGER, TRAP);
+const OFF_CLASS = new StringList(); // Shadow has no offhand
 const WEAPON_CLASS =  new StringList(MAIN_CLASS, OFF_CLASS);
 const MAIN_OTHER = MAIN.subtract(MAIN_CLASS);
 const OFF_OTHER = OFF.subtract(OFF_CLASS);
@@ -68,11 +75,6 @@ const RELIC = new StringList("Relics");
 ////
 
 //// Custom
-const SHIELD_AM = new StringList("Shields_TOWER_SHIELD");
-const SHIELD_AM_EV = new StringList("Shields_TARGE");
-const SHIELD_AM_ES = new StringList("Shields_CREST_SHIELD");
-const SHIELD_ALL = new StringList(SHIELD_AM, SHIELD_AM_EV, SHIELD_AM_ES);
-
 const HELMET_AM = new StringList("Helmets_GREATHELM");
 const HELMET_EV = new StringList("Helmets_HOOD_CAP");
 const HELMET_ES = new StringList("Helmets_CIRCLET_TIARA");
@@ -139,7 +141,7 @@ const SEKHEMA = new StringList("Trial Coins");
 const CHAOS = new StringList("Inscribed Ultimatum");
 const MAP = new StringList("Map Fragments");
 const VAULT = new StringList("Vault Keys");
-const LOGBOOK = new StringList("Expedition Logbooks");
+const LOGBOOK = new StringList("Expedition Logbook");
 const PINNACLE = new StringList("Pinnacle Keys");
 ////
 
@@ -151,19 +153,26 @@ export const CATEGORY = {
 	MAIN_CASTER_TWO,
 	MAIN_CASTER,
 
+	DAGGER,
 	ONE_HANDED_MACE,
+	ONE_HANDED_SWORD,
 	SPEAR,
 	MAIN_ATTACKER_ONE,
 	BOW,
 	CROSSBOW,
 	QUARTERSTAFF,
 	TALISMAN,
+	TRAP,
 	TWO_HANDED_MACE,
+	TWO_HANDED_SWORD,
 	MAIN_ATTACKER_TWO,
 	MAIN_ATTACKER,
 	MAIN,
 
 	BUCKLER,
+	SHIELD_AM,
+	SHIELD_AM_EV,
+	SHIELD_AM_ES,
 	SHIELD,
 	FOCUS,
 	QUIVER,
@@ -221,11 +230,6 @@ export const CATEGORY = {
 };
 
 export const CATEGORY_CUSTOM = {
-	SHIELD_AM,
-	SHIELD_AM_EV,
-	SHIELD_AM_ES,
-	SHIELD_ALL,
-
 	HELMET_AM,
 	HELMET_EV,
 	HELMET_ES,
