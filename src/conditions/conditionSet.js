@@ -40,6 +40,7 @@ export class ConditionSet {
 
 	shouldComment() {
 		// Comment out the block if a list is blank once filtered
+		if (this.category !== null && this.category.exportValue() === "") return true;
 		if (this.names !== null && this.names.exportValue() === "") return true;
 		if (this.mods !== null && this.mods.exportValue() === "") return true;
 
