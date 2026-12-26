@@ -1215,10 +1215,12 @@ export class NameManager {
 			new Name("Crimson Amulet", 1, CATEGORY.AMULET, 0), // 2–4 Life Regeneration per second
 
 			new Name("Azure Amulet", 10, CATEGORY.AMULET, 0), // 20–30% increased Mana Regeneration Rate
+			new Name("Distorted Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Suffix Modifier allowed, 2 random instils
 			new Name("Dusk Amulet", 10, CATEGORY.AMULET, 0).special(), // +1 Prefix Modifier allowed, -1 Suffix Modifier allowed
 			new Name("Gloam Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, +1 Suffix Modifier allowed
 			new Name("Penumbra Amulet", 10, CATEGORY.AMULET, 0).special(), // +2 Prefix Modifier allowed, -2 Suffix Modifier allowed
 			new Name("Tenebrous Amulet", 10, CATEGORY.AMULET, 0).special(), // -2 Prefix Modifier allowed, +2 Suffix Modifier allowed
+			new Name("Twisted Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, 2 random instils
 			new Name("Amber Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Strength
 			new Name("Jade Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Dexterity
 			new Name("Lapis Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Intelligence
