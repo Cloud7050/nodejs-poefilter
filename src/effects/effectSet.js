@@ -1,4 +1,4 @@
-import { PRICE_AUGMENT, PRICE_CHANCE, PRICE_EXALT } from "../constants.js";
+import { PRICE_AUGMENT, PRICE_CHANCE, PRICE_DIV, PRICE_EXALT } from "../constants.js";
 
 export class EffectSet {
 	static INDEX_WISDOM = 0;
@@ -248,7 +248,7 @@ export class EffectSet {
 			index = EffectSet.INDEX_AUGMENT;
 		} else if (price < PRICE_CHANCE) {
 			index = EffectSet.INDEX_EXALT;
-		} else if (price < PRICE_DIVINE) {
+		} else if (price < PRICE_DIV) {
 			index = EffectSet.INDEX_CHANCE;
 		}
 
