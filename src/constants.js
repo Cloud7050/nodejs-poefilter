@@ -4,8 +4,8 @@ import { EffectSet } from "./effects/effectSet.js";
 //// Colour pairs
 // ROSE
 export const PAIR_CURRENCY = [Colour.RED, PRESET.RED];
-export const PAIR_MECHANIC2 = [Colour.ORANGE, PRESET.ORANGE]; // Abyssal omens, expedition coinage
-export const PAIR_MECHANIC1 = [Colour.TANGERINE, PRESET.ORANGE]; // Ritual omens, abyssal bones, expedition artifacts, breach catalysts, delirium emotions
+export const PAIR_MECHANIC2 = [Colour.ORANGE, PRESET.ORANGE]; // Abyssal omens
+export const PAIR_MECHANIC1 = [Colour.TANGERINE, PRESET.ORANGE]; // Ritual omens, abyssal bones, breach catalysts, delirium emotions
 // GOLD
 export const PAIR_GOLD = [Colour.YELLOW, PRESET.YELLOW];
 export const PAIR_MAP1 = [Colour.LIME, PRESET.GREEN]; // Waystones, expedition logbooks

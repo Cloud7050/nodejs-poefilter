@@ -233,35 +233,15 @@ export class NameManager {
 		return new NameManager(
 			new Name("Breach Splinter", 1 / 1.02),
 
-			//TODO
-			// new Name("Petition Splinter", 1.29),
-			// new Name("Runic Splinter", 6.7),
-
 			new Name("Simulacrum Splinter", 11.6),
 		).value(min, max);
 	}
 
 	static getExpedition(min = undefined, max = undefined) {
 		return new NameManager(
-			//TODO
 			new Name("Verisium", 1 / 37.3),
 
 			new Name("Runic Alloy", 19.8),
-		).value(min, max);
-	}
-	static getArtifacts(min = undefined, max = undefined) {
-		return new NameManager(
-			//TODO
-			// new Name("Order Artifact", 1 / 40), // Armour
-			// new Name("Broken Circle Artifact", 1 / 38), // Weapons
-			// new Name("Black Scythe Artifact", 1 / 4), // Jewellery/belts
-			// new Name("Sun Artifact", 1 / 4), // Wildcard
-		).value(min, max);
-	}
-	static getCoinage(min = undefined, max = undefined) {
-		return new NameManager(
-			//TODO
-			// new Name("Exotic Coinage", 50),
 		).value(min, max);
 	}
 
