@@ -279,18 +279,15 @@ export class NameManager {
 			new Name("Omen of Dextral Exaltation", 3),
 			new Name("Omen of Resurgence", 4),
 			new Name("Omen of Sinistral Exaltation", 4),
-			new Name("Omen of Chaotic Quantity", 7),
 			new Name("Omen of Bartering", 7.2),
 			new Name("Omen of Answered Prayers", 9),
 
 			new Name("Omen of the Blessed", 10),
 			new Name("Omen of Amelioration", 10),
 			new Name("Omen of Catalysing Exaltation", 11),
-			new Name("Omen of Chaotic Monsters", 13),
 			new Name("Omen of Secret Compartments", 16),
 			new Name("Omen of Dextral Crystallisation", 20),
 			new Name("Omen of the Hunt", 23),
-			new Name("Omen of Chaotic Rarity", 25),
 			new Name("Omen of Reinforcements", 77),
 			new Name("Omen of Sinistral Crystallisation", 101),
 			new Name("Omen of Sanctification", 334),
@@ -390,7 +387,6 @@ export class NameManager {
 			new Name("Kulemak's Dominion", 1),
 			new Name("Einhar's Beastrite", 1),
 			new Name("Atziri's Allure", 1),
-			new Name("Brutus' Brain", 2),
 			new Name("Xoph's Pyre", 2),
 			new Name("Arbiter's Ignition", 2.5),
 			new Name("Dominus' Grasp", 5), //TODO new price unknown
@@ -418,7 +414,6 @@ export class NameManager {
 		return new NameManager(
 			new Name("Lesser Desert Rune", 1 / 4),
 			new Name("Lesser Mind Rune", 1 / 3),
-			new Name("Lesser Vision Rune", 1 / 3),
 			new Name("Lesser Rebirth Rune", 1 / 3),
 			new Name("Lesser Stone Rune", 1 / 3),
 			new Name("Lesser Glacial Rune", 1 / 2),
@@ -438,7 +433,6 @@ export class NameManager {
 			new Name("Resolve Rune", 1 / 5),
 			new Name("Inspiration Rune", 1 / 3),
 			new Name("Mind Rune", 1 / 2),
-			new Name("Vision Rune", 1 / 2),
 			new Name("Stone Rune", 1 / 2),
 			new Name("Robust Rune", 1 / 2),
 
@@ -463,7 +457,6 @@ export class NameManager {
 			new Name("Greater Inspiration Rune", 1 / 10),
 			new Name("Greater Mind Rune", 1 / 5),
 			new Name("Greater Iron Rune", 1 / 5),
-			new Name("Greater Vision Rune", 1 / 3),
 			new Name("Greater Desert Rune", 1 / 3),
 			new Name("Greater Storm Rune", 1 / 3),
 			new Name("Greater Glacial Rune", 1 / 2),
@@ -614,9 +607,6 @@ export class NameManager {
 			new Name("Construct Hammer", 1, CATEGORY.ONE_HANDED_MACE, 36),
 			new Name("Morning Star", 1, CATEGORY.ONE_HANDED_MACE, 45),
 			new Name("Jade Club", 1, CATEGORY.ONE_HANDED_MACE, 49),
-			new Name("Marching Mace", 1, CATEGORY.ONE_HANDED_MACE, 54),
-			new Name("Bandit Mace", 1, CATEGORY.ONE_HANDED_MACE, 59),
-			new Name("Structured Hammer", 1, CATEGORY.ONE_HANDED_MACE, 62),
 			new Name("Flanged Mace", 1, CATEGORY.ONE_HANDED_MACE, 67),
 			new Name("Crown Mace", 1, CATEGORY.ONE_HANDED_MACE, 72),
 			new Name("Molten Hammer", 5, CATEGORY.ONE_HANDED_MACE, 77), // 35.5-59 phys, 35.5-59 fire, 5% cc, x1.45
@@ -636,8 +626,6 @@ export class NameManager {
 			new Name("Broad Spear", 1, CATEGORY.SPEAR, 40),
 			new Name("Crossblade Spear", 1, CATEGORY.SPEAR, 45),
 			new Name("Seaglass Spear", 1, CATEGORY.SPEAR, 51),
-			new Name("Branched Spear", 1, CATEGORY.SPEAR, 54),
-			new Name("Jagged Spear", 1, CATEGORY.SPEAR, 59),
 			new Name("Helix Spear", 1, CATEGORY.SPEAR, 65),
 			new Name("Orichalcum Spear", 1, CATEGORY.SPEAR, 67),
 			new Name("Soaring Spear", 1, CATEGORY.SPEAR, 70), //TODO price unknown
@@ -661,9 +649,6 @@ export class NameManager {
 			new Name("Zealot Bow", 1, CATEGORY.BOW, 39),
 			new Name("Artillery Bow", 1, CATEGORY.BOW, 45),
 			new Name("Tribal Bow", 1, CATEGORY.BOW, 50),
-			new Name("Twin Bow", 1, CATEGORY.BOW, 54),
-			new Name("Adherent Bow", 1, CATEGORY.BOW, 59),
-			new Name("Militant Bow", 1, CATEGORY.BOW, 62),
 			new Name("Ironwood Shortbow", 1, CATEGORY.BOW, 67),
 			new Name("Cavalry Bow", 1, CATEGORY.BOW, 72),
 			new Name("Guardian Bow", 5, CATEGORY.BOW, 77), // 53-80 phys, x1.15, 20–30% chance to Chain an additional time
@@ -684,9 +669,6 @@ export class NameManager {
 			new Name("Construct Crossbow", 1, CATEGORY.CROSSBOW, 38),
 			new Name("Blackfire Crossbow", 1, CATEGORY.CROSSBOW, 45),
 			new Name("Piercing Crossbow", 1, CATEGORY.CROSSBOW, 50),
-			new Name("Twin Crossbow", 1, CATEGORY.CROSSBOW, 54),
-			new Name("Cannonade Crossbow", 1, CATEGORY.CROSSBOW, 59),
-			new Name("Bleak Crossbow", 1, CATEGORY.CROSSBOW, 62),
 			new Name("Stout Crossbow", 1, CATEGORY.CROSSBOW, 67),
 			new Name("Engraved Crossbow", 1, CATEGORY.CROSSBOW, 72),
 			new Name("Flexed Crossbow", 5, CATEGORY.CROSSBOW, 77), // 32-127 phys, 5% cc, x1.6, r0.85, 20–30% increased Bolt Speed
@@ -707,9 +689,6 @@ export class NameManager {
 			new Name("Barrier Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 37),
 			new Name("Hefty Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 45),
 			new Name("Smooth Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 49),
-			new Name("Waxing Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 54),
-			new Name("Bladed Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 59),
-			new Name("Guardian Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 62),
 			new Name("Sinister Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 67),
 			new Name("Lunar Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 72),
 			new Name("Skullcrusher Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 75), // 59-122 phys, 10% cc, x1.3, 20—50% chance to Daze on Hit //TODO price unknown
@@ -732,9 +711,6 @@ export class NameManager {
 			new Name("Vicious Talisman", 1, CATEGORY.TALISMAN, 40),
 			new Name("Voltfang Talisman", 1, CATEGORY.TALISMAN, 46),
 			new Name("Lumbering Talisman", 1, CATEGORY.TALISMAN, 52),
-			new Name("Howling Talisman", 1, CATEGORY.TALISMAN, 55),
-			new Name("Fury Talisman", 1, CATEGORY.TALISMAN, 59),
-			new Name("Cruel Talisman", 1, CATEGORY.TALISMAN, 63),
 			new Name("Spiny Talisman", 1, CATEGORY.TALISMAN, 67),
 			new Name("Wildwood Talisman", 1, CATEGORY.TALISMAN, 70),
 			new Name("Ashbark Talisman", 1, CATEGORY.TALISMAN, 72),
@@ -757,9 +733,6 @@ export class NameManager {
 			new Name("Crumbling Maul", 1, CATEGORY.TWO_HANDED_MACE, 38),
 			new Name("Pointed Maul", 1, CATEGORY.TWO_HANDED_MACE, 45),
 			new Name("Totemic Greatclub", 1, CATEGORY.TWO_HANDED_MACE, 50),
-			new Name("Solemn Maul", 1, CATEGORY.TWO_HANDED_MACE, 54),
-			new Name("Heavy Greathammer", 1, CATEGORY.TWO_HANDED_MACE, 59),
-			new Name("Disintegrating Maul", 1, CATEGORY.TWO_HANDED_MACE, 62),
 			new Name("Anvil Maul", 1, CATEGORY.TWO_HANDED_MACE, 67),
 			new Name("Sacred Maul", 1, CATEGORY.TWO_HANDED_MACE, 72),
 			new Name("Fanatic Greathammer", 5, CATEGORY.TWO_HANDED_MACE, 78), // 101-137 phys, 5% cc, x1.05, Strikes deal Splash Damage
@@ -781,64 +754,52 @@ export class NameManager {
 			new Name("Laminate Buckler", 1, CATEGORY.BUCKLER, 45),
 			new Name("Pearl Buckler", 1, CATEGORY.BUCKLER, 50),
 			new Name("Ornate Buckler", 1, CATEGORY.BUCKLER, 52),
-			new Name("Spikeward Buckler", 1, CATEGORY.BUCKLER, 54),
-			new Name("Jingling Buckler", 1, CATEGORY.BUCKLER, 59),
-			new Name("Bladeguard Buckler", 1, CATEGORY.BUCKLER, 61),
 			new Name("Ornate Buckler", 1, CATEGORY.BUCKLER, 65),
 			new Name("Gutspike Buckler", 1, CATEGORY.BUCKLER, 70),
 			new Name("Ancient Buckler", 1, CATEGORY.BUCKLER, 75),
 			new Name("Desert Buckler", 5, CATEGORY.BUCKLER, 80),
 
 			// https://poe2db.tw/us/Shields#ShieldsItem
-			new Name("Splintered Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 0),
-			new Name("Painted Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 6),
-			new Name("Braced Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 12),
-			new Name("Barricade Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 16),
-			new Name("Effigial Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 21),
-			new Name("Rampart Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 28),
-			new Name("Heraldric Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 33),
-			new Name("Stone Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 36),
-			new Name("Crucible Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 45),
-			new Name("Ancestor Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 50),
-			new Name("Bulwark Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 54),
-			new Name("Noble Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 59),
-			new Name("Goldworked Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 61),
-			new Name("Royal Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 65),
-			new Name("Fortress Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 70),
-			new Name("Vaal Tower Shield", 1, CATEGORY_CUSTOM.SHIELD_AM, 75),
-			new Name("Tawhoan Tower Shield", 5, CATEGORY_CUSTOM.SHIELD_AM, 80),
+			new Name("Splintered Tower Shield", 1, CATEGORY.SHIELD_AM, 0),
+			new Name("Painted Tower Shield", 1, CATEGORY.SHIELD_AM, 6),
+			new Name("Braced Tower Shield", 1, CATEGORY.SHIELD_AM, 12),
+			new Name("Barricade Tower Shield", 1, CATEGORY.SHIELD_AM, 16),
+			new Name("Effigial Tower Shield", 1, CATEGORY.SHIELD_AM, 21),
+			new Name("Rampart Tower Shield", 1, CATEGORY.SHIELD_AM, 28),
+			new Name("Heraldric Tower Shield", 1, CATEGORY.SHIELD_AM, 33),
+			new Name("Stone Tower Shield", 1, CATEGORY.SHIELD_AM, 36),
+			new Name("Crucible Tower Shield", 1, CATEGORY.SHIELD_AM, 45),
+			new Name("Ancestor Tower Shield", 1, CATEGORY.SHIELD_AM, 50),
+			new Name("Royal Tower Shield", 1, CATEGORY.SHIELD_AM, 65),
+			new Name("Fortress Tower Shield", 1, CATEGORY.SHIELD_AM, 70),
+			new Name("Vaal Tower Shield", 1, CATEGORY.SHIELD_AM, 75),
+			new Name("Tawhoan Tower Shield", 5, CATEGORY.SHIELD_AM, 80),
 
-			new Name("Hardwood Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 0),
-			new Name("Pelage Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 8),
-			new Name("Studded Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 16),
-			new Name("Crescent Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 26),
-			new Name("Chiseled Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 33),
-			new Name("Feathered Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 37),
-			new Name("Stratified Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 46),
-			new Name("Carved Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 51),
-			new Name("Polished Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 54),
-			new Name("Stone Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 59),
-			new Name("Avian Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 62),
-			new Name("Mammoth Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 65),
-			new Name("Baroque Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 70),
-			new Name("Soaring Targe", 1, CATEGORY_CUSTOM.SHIELD_AM_EV, 75),
-			new Name("Golden Targe", 5, CATEGORY_CUSTOM.SHIELD_AM_EV, 80),
+			new Name("Hardwood Targe", 1, CATEGORY.SHIELD_AM_EV, 0),
+			new Name("Pelage Targe", 1, CATEGORY.SHIELD_AM_EV, 8),
+			new Name("Studded Targe", 1, CATEGORY.SHIELD_AM_EV, 16),
+			new Name("Crescent Targe", 1, CATEGORY.SHIELD_AM_EV, 26),
+			new Name("Chiseled Targe", 1, CATEGORY.SHIELD_AM_EV, 33),
+			new Name("Feathered Targe", 1, CATEGORY.SHIELD_AM_EV, 37),
+			new Name("Stratified Targe", 1, CATEGORY.SHIELD_AM_EV, 46),
+			new Name("Carved Targe", 1, CATEGORY.SHIELD_AM_EV, 51),
+			new Name("Mammoth Targe", 1, CATEGORY.SHIELD_AM_EV, 65),
+			new Name("Baroque Targe", 1, CATEGORY.SHIELD_AM_EV, 70),
+			new Name("Soaring Targe", 1, CATEGORY.SHIELD_AM_EV, 75),
+			new Name("Golden Targe", 5, CATEGORY.SHIELD_AM_EV, 80),
 
-			new Name("Blazon Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 0),
-			new Name("Sigil Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 7),
-			new Name("Emblem Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 16),
-			new Name("Jingling Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 28),
-			new Name("Sectarian Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 33),
-			new Name("Omen Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 36),
-			new Name("Wayward Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 45),
-			new Name("Seer Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 50),
-			new Name("Dekharan Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 54),
-			new Name("Quartered Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 59),
-			new Name("Glowering Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 62),
-			new Name("Intricate Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 65),
-			new Name("Sekheman Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 70),
-			new Name("Vaal Crest Shield", 1, CATEGORY_CUSTOM.SHIELD_AM_ES, 75),
-			new Name("Blacksteel Crest Shield", 5, CATEGORY_CUSTOM.SHIELD_AM_ES, 80),
+			new Name("Blazon Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 0),
+			new Name("Sigil Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 7),
+			new Name("Emblem Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 16),
+			new Name("Jingling Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 28),
+			new Name("Sectarian Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 33),
+			new Name("Omen Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 36),
+			new Name("Wayward Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 45),
+			new Name("Seer Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 50),
+			new Name("Intricate Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 65),
+			new Name("Sekheman Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 70),
+			new Name("Vaal Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 75),
+			new Name("Blacksteel Crest Shield", 5, CATEGORY.SHIELD_AM_ES, 80),
 
 			// https://poe2db.tw/us/Foci#FociItem
 			new Name("Twig Focus", 1, CATEGORY.FOCUS, 0),
@@ -851,9 +812,6 @@ export class NameManager {
 			new Name("Plumed Focus", 1, CATEGORY.FOCUS, 36),
 			new Name("Runed Focus", 1, CATEGORY.FOCUS, 45),
 			new Name("Whorl Focus", 1, CATEGORY.FOCUS, 51),
-			new Name("Arrayed Focus", 1, CATEGORY.FOCUS, 54),
-			new Name("Cultist Focus", 1, CATEGORY.FOCUS, 59),
-			new Name("Hallowed Focus", 1, CATEGORY.FOCUS, 61),
 			new Name("Druidic Focus", 1, CATEGORY.FOCUS, 65),
 			new Name("Leyline Focus", 1, CATEGORY.FOCUS, 70),
 			new Name("Sacred Focus", 1, CATEGORY.FOCUS, 75),
@@ -883,8 +841,6 @@ export class NameManager {
 			new Name("Warrior Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 36),
 			new Name("Commander Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 45),
 			new Name("Fierce Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 51),
-			new Name("Elegant Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 54),
-			new Name("Noble Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 59),
 			new Name("Warmonger Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 65),
 			new Name("Masked Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 70),
 			new Name("Paragon Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 75),
@@ -898,8 +854,6 @@ export class NameManager {
 			new Name("Viper Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 38),
 			new Name("Corsair Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 45),
 			new Name("Leatherbound Hood", 1, CATEGORY_CUSTOM.HELMET_EV, 50),
-			new Name("Wrapped Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 54),
-			new Name("Deerstalker Hood", 1, CATEGORY_CUSTOM.HELMET_EV, 59),
 			new Name("Woven Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 65),
 			new Name("Desert Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 70),
 			new Name("Trapper Hood", 1, CATEGORY_CUSTOM.HELMET_EV, 75),
@@ -913,8 +867,6 @@ export class NameManager {
 			new Name("Gold Circlet", 1, CATEGORY_CUSTOM.HELMET_ES, 40),
 			new Name("Vermeil Circlet", 1, CATEGORY_CUSTOM.HELMET_ES, 45),
 			new Name("Jade Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 50),
-			new Name("Sandsworn Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 54),
-			new Name("Jungle Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 59),
 			new Name("Skycrown Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 65),
 			new Name("Sorcerous Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 70),
 			new Name("Kamasan Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 75),
@@ -927,11 +879,9 @@ export class NameManager {
 			new Name("Cowled Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 26),
 			new Name("Shielded Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 33),
 			new Name("Closed Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 45),
-			new Name("Cabalist Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 54),
 			new Name("Warded Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 65),
 			new Name("Cryptic Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 70),
 			new Name("Champion Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 75),
-			new Name("Cassis Helm", 5, CATEGORY_CUSTOM.HELMET_AM_EV, 80),
 
 			new Name("Iron Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 5),
 			new Name("Horned Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 10),
@@ -939,8 +889,6 @@ export class NameManager {
 			new Name("Martyr Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 28),
 			new Name("Heavy Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 33),
 			new Name("Spiritbone Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 45),
-			new Name("Hallowed Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 54),
-			new Name("Inquisitor Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 59),
 			new Name("Druidic Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 65),
 			new Name("Saintly Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 70),
 			new Name("Divine Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 75),
@@ -952,8 +900,6 @@ export class NameManager {
 			new Name("Veiled Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 28),
 			new Name("Tribal Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 33),
 			new Name("Solid Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 45),
-			new Name("Pariah Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 54),
-			new Name("Avian Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 59),
 			new Name("Brigand Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 65),
 			new Name("Faridun Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 70),
 			new Name("Soaring Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 75),
@@ -970,9 +916,6 @@ export class NameManager {
 			new Name("Vaal Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 37),
 			new Name("Juggernaut Plate", 1, CATEGORY_CUSTOM.BODY_AM, 45),
 			new Name("Chieftain Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 50),
-			new Name("Elegant Plate", 1, CATEGORY_CUSTOM.BODY_AM, 54),
-			new Name("Heavy Plate", 1, CATEGORY_CUSTOM.BODY_AM, 59),
-			new Name("Stone Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 62),
 			new Name("Ornate Plate", 5, CATEGORY_CUSTOM.BODY_AM, 70), // 445 AM, Regenerate 1.5–2.5% of maximum Life per second
 			new Name("Utzaal Cuirass", 5, CATEGORY_CUSTOM.BODY_AM, 75), // 445 AM, 30–40% increased Stun Threshold
 
@@ -989,9 +932,6 @@ export class NameManager {
 			new Name("Serpentscale Coat", 1, CATEGORY_CUSTOM.BODY_EV, 36),
 			new Name("Corsair Vest", 1, CATEGORY_CUSTOM.BODY_EV, 45),
 			new Name("Smuggler Coat", 1, CATEGORY_CUSTOM.BODY_EV, 51),
-			new Name("Layered Vest", 1, CATEGORY_CUSTOM.BODY_EV, 54),
-			new Name("Runner Vest", 1, CATEGORY_CUSTOM.BODY_EV, 59),
-			new Name("Lizardscale Coat", 1, CATEGORY_CUSTOM.BODY_EV, 62),
 			new Name("Swiftstalker Coat", 5, CATEGORY_CUSTOM.BODY_EV, 65), // 406 EV, 20–30% reduced Slowing Potency of Debuffs on You
 			new Name("Wyrmscale Coat", 5, CATEGORY_CUSTOM.BODY_EV, 75), // 406 EV, 30–40% increased Elemental Ailment Threshold
 
@@ -1008,9 +948,6 @@ export class NameManager {
 			new Name("Altar Robe", 1, CATEGORY_CUSTOM.BODY_ES, 40),
 			new Name("Elementalist Robe", 1, CATEGORY_CUSTOM.BODY_ES, 45),
 			new Name("Mystic Raiment", 1, CATEGORY_CUSTOM.BODY_ES, 49),
-			new Name("River Raiment", 1, CATEGORY_CUSTOM.BODY_ES, 54),
-			new Name("Adherent's Raiment", 1, CATEGORY_CUSTOM.BODY_ES, 59),
-			new Name("Ceremonial Robe", 1, CATEGORY_CUSTOM.BODY_ES, 62),
 			new Name("Sacramental Robe", 5, CATEGORY_CUSTOM.BODY_ES, 75), /// 153 ES, 40–50% faster start of Energy Shield Recharge
 
 			new Name("Flowing Raiment", 10, CATEGORY_CUSTOM.BODY_ES, 70), /// 153 ES, 40–50% increased Mana Regeneration Rate
@@ -1025,11 +962,7 @@ export class NameManager {
 			new Name("Scale Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 37),
 			new Name("Knight Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 45),
 			new Name("Ancestral Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 50),
-			new Name("Mantled Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 54),
-			new Name("Trailblazer Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 59),
-			new Name("Golden Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 62),
 			new Name("Dastard Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 65), // 245 AM, 223 EV, +60–80 to maximum Life
-			new Name("Shrouded Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 70), // 245 AM, 223 EV, +20–25% to Fire/Cold/Lightning Resistance
 			new Name("Thane Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 80), // 245 AM, 223 EV, Hits against you have 15–25% reduced Critical Damage Bonus
 			new Name("Death Mail", 5, CATEGORY_CUSTOM.BODY_AM_EV, 75), // 294 AM, 268 EV
 
@@ -1041,9 +974,6 @@ export class NameManager {
 			new Name("Sacrificial Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 36),
 			new Name("Cleric Vestments", 1, CATEGORY_CUSTOM.BODY_AM_ES, 45),
 			new Name("Tideseer Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 51),
-			new Name("Occultist Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 54),
-			new Name("Plated Vestments", 1, CATEGORY_CUSTOM.BODY_AM_ES, 59),
-			new Name("Heartcarver Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 62),
 			new Name("Conjurer Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 70), // 245 AM, 84 ES, +20–30 to Spirit
 			new Name("Death Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 75), // 245 AM, 84 ES, +1% to all Maximum Elemental Resistances
 			new Name("Seastorm Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 80), // 245 AM, 84 ES, 8–14% of Damage taken Recouped as Life
@@ -1057,9 +987,6 @@ export class NameManager {
 			new Name("Scalper's Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 39),
 			new Name("Scoundrel Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 45),
 			new Name("Ascetic Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 51),
-			new Name("Itinerant Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 54),
-			new Name("Hatungo Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 59),
-			new Name("Hawker's Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 62),
 			new Name("Austere Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 80), // 223 EV, 84 ES, 10–15% reduced Elemental Ailment Duration on you
 			new Name("Rambler Jacket", 5, CATEGORY_CUSTOM.BODY_EV_ES, 70), // 223 EV, 84 ES, +7–13% to Chaos Resistance
 
@@ -1075,8 +1002,6 @@ export class NameManager {
 			new Name("Bolstered Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 27),
 			new Name("Moulded Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 33),
 			new Name("Detailed Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 45),
-			new Name("Ancient Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 54),
-			new Name("Feathered Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 59),
 			new Name("Knightly Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 65),
 			new Name("Ornate Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 70),
 			new Name("Vaal Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 75),
@@ -1088,8 +1013,6 @@ export class NameManager {
 			new Name("Sectioned Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 28),
 			new Name("Spined Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 33),
 			new Name("Fine Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 45),
-			new Name("Refined Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 54),
-			new Name("Spiked Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 59),
 			new Name("Stalking Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 65),
 			new Name("Grand Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 70),
 			new Name("Barbed Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 75),
@@ -1102,8 +1025,6 @@ export class NameManager {
 			new Name("Intricate Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 33),
 			new Name("Pauascale Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 45),
 			new Name("Embroidered Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 52),
-			new Name("Baroque Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 54),
-			new Name("Gold Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 59),
 			new Name("Grim Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 65),
 			new Name("Opulent Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 70),
 			new Name("Vaal Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 75),
@@ -1114,7 +1035,6 @@ export class NameManager {
 			new Name("Layered Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 16),
 			new Name("Doubled Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 33),
 			new Name("Plate Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 45),
-			new Name("Zealot Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 59),
 			new Name("Steelmail Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 65),
 			new Name("Commander Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 70),
 			new Name("Cultist Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 75),
@@ -1124,7 +1044,6 @@ export class NameManager {
 			new Name("Aged Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 16),
 			new Name("Goldcast Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 33),
 			new Name("Kalguuran Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 45),
-			new Name("Ornate Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 59),
 			new Name("Bound Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 65),
 			new Name("Ancient Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 70),
 			new Name("Gleaming Cuffs", 1, CATEGORY_CUSTOM.GLOVES_AM_ES, 75),
@@ -1134,7 +1053,6 @@ export class NameManager {
 			new Name("Linen Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 16),
 			new Name("Spiral Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 33),
 			new Name("Buckled Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 45),
-			new Name("Adorned Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 59),
 			new Name("War Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 65),
 			new Name("Elegant Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 70),
 			new Name("Vaal Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 75),
@@ -1147,8 +1065,6 @@ export class NameManager {
 			new Name("Trimmed Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 27),
 			new Name("Stone Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 33),
 			new Name("Reefsteel Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 45),
-			new Name("Elegant Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 54),
-			new Name("Carved Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 59),
 			new Name("Bulwark Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 65),
 			new Name("Ornate Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 70),
 			new Name("Vaal Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 75),
@@ -1157,11 +1073,9 @@ export class NameManager {
 			new Name("Rawhide Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 0),
 			new Name("Laced Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 11),
 			new Name("Embossed Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 16),
-			new Name("Steeltoe Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 28),
+			new Name("Studded Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 28),
 			new Name("Lizardscale Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 33),
 			new Name("Flared Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 45),
-			new Name("Studded Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 54),
-			new Name("Serpentscale Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 59),
 			new Name("Cinched Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 65),
 			new Name("Cavalry Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 70),
 			new Name("Dragonscale Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 75),
@@ -1173,8 +1087,6 @@ export class NameManager {
 			new Name("Silk Slippers", 1, CATEGORY_CUSTOM.BOOTS_ES, 27),
 			new Name("Feathered Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 33),
 			new Name("Flax Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 45),
-			new Name("Elegant Slippers", 1, CATEGORY_CUSTOM.BOOTS_ES, 54),
-			new Name("Dunerunner Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 59),
 			new Name("Bound Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 65),
 			new Name("Luxurious Slippers", 1, CATEGORY_CUSTOM.BOOTS_ES, 70),
 			new Name("Sandsworn Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 75),
@@ -1185,7 +1097,6 @@ export class NameManager {
 			new Name("Braced Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 16),
 			new Name("Stacked Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 33),
 			new Name("Covered Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 45),
-			new Name("Bastion Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 59),
 			new Name("Veteran Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 65),
 			new Name("Noble Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 70),
 			new Name("Fortress Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 75),
@@ -1195,7 +1106,6 @@ export class NameManager {
 			new Name("Secured Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 16),
 			new Name("Pelt Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 33),
 			new Name("Weaver Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 45),
-			new Name("Shamanistic Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 59),
 			new Name("Faithful Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 65),
 			new Name("Apostle Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 70),
 			new Name("Warlock Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 75),
@@ -1205,7 +1115,6 @@ export class NameManager {
 			new Name("Threaded Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 16),
 			new Name("Hunting Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 33),
 			new Name("Steelpoint Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 45),
-			new Name("Treerunner Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 59),
 			new Name("Wanderer Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 65),
 			new Name("Charmed Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 70),
 			new Name("Quickslip Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 75),
@@ -1380,13 +1289,12 @@ export class NameManager {
 			// new Name("Zealot Bow", ), // Slivertongue
 
 			// Armour
+			new Name("Adorned Coat", 190), // Hyrri's Ire // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPR4GgrrCQ
 			// new Name("Aged Cuffs", ), // Shackles of the Wretched
 			new Name("Altar Robe", 6.5 * PRICE_DIV), // The Covenant // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65Vom5Ocb
 			// new Name("Ancestral Mail", ), // Lightning Coil
 			// new Name("Anchorite Garb", ), // Redflare Conduit
 			// new Name("Antler Focus", ), // Effigy of Cruelty
-			new Name("Armoured Cap", 1.9 * PRICE_DIV), // Alpha's Howl // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/glZy2V95FQ
-			new Name("Armoured Vest", 190), // Hyrri's Ire // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPR4GgrrCQ
 			new Name("Array Buckler", 35), // Sunsplinter // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65R33e9Ib
 			// new Name("Assassin Garb", ), // Cospri's Will
 			// new Name("Barricade Tower Shield", ), // Window to Paradise
@@ -1500,6 +1408,7 @@ export class NameManager {
 			// new Name("Plated Raiment", ), // Vis Mortis
 			// new Name("Plated Vestments", 2), // Voll's Protector // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82nY0nRhJ
 			// new Name("Pilgrim Vestments", ), // Enfolding Dawn
+			new Name("Plumed Cap", 1.9 * PRICE_DIV), // Alpha's Howl // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/glZy2V95FQ
 			// new Name("Quilted Vest", ), // Foxshade
 			// new Name("Raider Plate", ), // The Road Warrior
 			// new Name("Rampart Tower Shield", ), // Lycosidae
