@@ -104,7 +104,7 @@ function misc(filter) {
 	});
 }
 
-//TODO modify all hides as you progress
+//TODO Modify all hides as you progress
 function weapons(filter, minLevel) {
 	// filter.multiHide((c) => { // Too low ilvl (other caster mainhands)
 	// 	c.categories(CATEGORY.WAND, CATEGORY.STAFF);

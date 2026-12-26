@@ -134,20 +134,20 @@ Show
 
 ### General currencies (map)
 
-#Show
-#	Class == "Stackable Currency"
-#	BaseType ==
-#
-#	SetFontSize 27
-#	SetTextColor 255 217 215 255
-#	SetBackgroundColor 35 2 3 255
-#	SetBorderColor 255 217 215 255
-#	CustomAlertSound "None"
-#	MinimapIcon 2 Red Kite
+Show
+	Class == "Stackable Currency"
+	BaseType == "Lesser Jeweller's Orb" "Transmutation Shard"
+
+	SetFontSize 27
+	SetTextColor 255 217 215 255
+	SetBackgroundColor 35 2 3 255
+	SetBorderColor 255 217 215 255
+	CustomAlertSound "None"
+	MinimapIcon 2 Red Kite
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Artificer's Shard" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Orb of Augmentation" "Orb of Transmutation" "Regal Shard" "Transmutation Shard"
+	BaseType == "Artificer's Shard" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Orb of Augmentation" "Orb of Transmutation" "Regal Shard"
 
 	SetFontSize 32
 	SetTextColor 255 187 185 255
@@ -1328,7 +1328,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Battle" "Lesser Essence of Enhancement" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Mind"
+	BaseType == "Lesser Essence of Battle" "Lesser Essence of Enhancement" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Mind"
 
 	SetFontSize 32
 	SetTextColor 228 215 255 255
@@ -1339,7 +1339,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Alacrity" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of the Body" "Lesser Essence of the Infinite"
+	BaseType == "Lesser Essence of Alacrity" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Essence of Seeking" "Lesser Essence of the Body" "Lesser Essence of the Infinite"
 
 	SetFontSize 37
 	SetTextColor 228 215 255 255
@@ -1350,7 +1350,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Lesser Essence of Abrasion" "Lesser Essence of Opulence"
+	BaseType == "Lesser Essence of Abrasion"
 
 	SetFontSize 45
 	SetTextColor 228 215 255 255
@@ -1387,7 +1387,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Essence of Battle" "Essence of Flames" "Essence of Ice"
+	BaseType == "Essence of Battle" "Essence of the Mind"
 
 	SetFontSize 32
 	SetTextColor 205 184 255 255
@@ -1398,7 +1398,7 @@ Show
 
 Show
 	Class == "Stackable Currency"
-	BaseType == "Essence of Alacrity" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Grounding" "Essence of Haste" "Essence of Insulation" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind"
+	BaseType == "Essence of Alacrity" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite"
 
 	SetFontSize 37
 	SetTextColor 205 184 255 255
@@ -1728,27 +1728,27 @@ Show
 
 ### Expedition currencies
 
-#Show
-#	Class == "Stackable Currency"
-#	BaseType ==
-#
-#	SetFontSize 27
-#	SetTextColor 247 214 255 255
-#	SetBackgroundColor 25 2 36 255
-#	SetBorderColor 247 214 255 255
-#	CustomAlertSound "None"
-#	MinimapIcon 2 Purple Kite
-
 Show
 	Class == "Stackable Currency"
 	BaseType == Verisium
 
-	SetFontSize 32
-	SetTextColor 236 183 255 255
-	SetBackgroundColor 52 9 71 255
-	SetBorderColor 236 183 255 255
+	SetFontSize 27
+	SetTextColor 247 214 255 255
+	SetBackgroundColor 25 2 36 255
+	SetBorderColor 247 214 255 255
 	CustomAlertSound "None"
-	MinimapIcon 1 Purple UpsideDownHouse
+	MinimapIcon 2 Purple Kite
+
+#Show
+#	Class == "Stackable Currency"
+#	BaseType ==
+#
+#	SetFontSize 32
+#	SetTextColor 236 183 255 255
+#	SetBackgroundColor 52 9 71 255
+#	SetBorderColor 236 183 255 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Purple UpsideDownHouse
 
 #Show
 #	Class == "Stackable Currency"
@@ -2394,7 +2394,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Lesser Desert Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune"
+	BaseType == "Lesser Desert Rune" "Lesser Mind Rune" "Lesser Rebirth Rune"
 
 	SetFontSize 32
 	SetTextColor 212 235 255 255
@@ -2405,7 +2405,7 @@ Show
 
 Show
 	Class == Augment
-	BaseType == "Lesser Adept Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Storm Rune"
+	BaseType == "Lesser Adept Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Stone Rune" "Lesser Storm Rune"
 
 	SetFontSize 37
 	SetTextColor 212 235 255 255
@@ -3084,7 +3084,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves Daggers "One Hand Maces" "One Hand Swords" Spears Bows Crossbows Quarterstaves Talismans Traps "Two Hand Maces" "Two Hand Swords" Bucklers "Tower Shields" Targes "Crest Shields" Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Hardwood Spear" "Woven Focus"
+	BaseType == "Aged Cuffs" "Artillery Bow" "Blazon Crest Shield" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Tower Shield" "Chain Mail" "Covered Sabatons" "Cowled Helm" "Crescent Targe" "Crystal Focus" "Cultist Greathammer" "Dyad Crossbow" "Elementalist Robe" "Elite Greathelm" "Embossed Boots" "Feathered Robe" "Felled Greatclub" "Fire Quiver" "Forge Maul" "Full Plate" "Galvanic Wand" "Gladiator Armour" "Hewn Mask" "Horned Crown" "Intricate Gloves" "Keth Raiment" "Laminate Buckler" "Leather Buckler" "Mail Sabatons" "Makeshift Crossbow" "Maraketh Cuirass" "Omen Sceptre" "Painted Tower Shield" "Plated Buckler" "Reefsteel Greaves" "Rhoahide Coat" "Ridged Buckler" "Rogue Armour" "Rusted Cuirass" "Sacrificial Mantle" "Scout's Vest" "Sectioned Bracers" "Shabby Hood" "Shielded Helm" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Straw Sandals" "Studded Vest" "Sturdy Crossbow" "Tempered Mitts" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Torn Gloves" "Twig Circlet" "Twig Focus" "Veiled Mask" "Volatile Wand" "War Spear" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Greathelm" "Wrapped Quarterstaff"
 	Rarity == Unique
 
 	SetFontSize 32
@@ -3098,7 +3098,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves Daggers "One Hand Maces" "One Hand Swords" Spears Bows Crossbows Quarterstaves Talismans Traps "Two Hand Maces" "Two Hand Swords" Bucklers "Tower Shields" Targes "Crest Shields" Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Face Mask" "Rawhide Belt"
+	BaseType == "Acrid Wand" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Antidote Charm" "Antler Focus" "Arcane Raiment" "Arced Blade" "Ascetic Garb" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Azure Amulet" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Bloodletting Dagger" "Bold Sabatons" "Bolstered Mitts" "Braced Sabatons" "Bronze Greaves" "Buckled Wraps" "Champion Cuirass" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Cinched Boots" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Construct Hammer" "Corsair Cap" "Corvus Mantle" "Covert Hood" "Crescent Quarterstaff" "Crimson Amulet" "Crone Knife" "Crude Bow" "Crumbling Maul" "Cultist Crown" "Death Mask" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Doubled Gauntlets" "Dousing Charm" "Druidic Staff" "Dualstring Bow" "Emblem Crest Shield" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Explorer Armour" "Exquisite Vest" "Face Mask" "Familial Talisman" "Fanatic Bow" "Feathered Tiara" "Fine Belt" "Firm Bracers" "Flanged Mace" "Forked Spear" "Frayed Shoes" "Frigid Wand" "Gargantuan Life Flask" "Gauze Wraps" "Gelid Staff" "Gilded Vestments" "Gold Amulet" "Gold Circlet" "Goldcast Cuffs" "Gothic Quarterstaff" "Grand Visage" "Grounding Charm" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hexer's Robe" "Hooded Mask" "Hunting Shoes" "Hunting Spear" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironhead Spear" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Lace Hood" "Laced Boots" "Lapis Amulet" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Leatherbound Hood" "Linen Belt" "Lizardscale Boots" "Loaded Belt" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lunar Amulet" "Magus Tiara" "Mail Vestments" "Marabout Garb" "Marching Mace" "Martyr Crown" "Monument Greaves" "Nettle Talisman" "Oak Greathammer" "Omen Crest Shield" "Ornate Belt" "Ornate Buckler" "Pathfinder Coat" "Pauascale Gloves" "Pearl Ring" "Penetrating Quiver" "Piercing Crossbow" "Pilgrim Vestments" "Plate Gauntlets" "Plated Vestments" "Pointed Maul" "Primal Markings" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Recurve Bow" "Reflecting Staff" "Revered Vestments" "Ringmail Gauntlets" "Roaring Staff" "Rope Cuffs" "Rotwood Oar" "Rough Greaves" "Ruby Charm" "Ruby Ring" "Rusted Greathelm" "Sacral Quiver" "Sapphire Charm" "Scale Mail" "Scarlet Pendant" "Scholar's Raiment" "Seaglass Spear" "Secured Leggings" "Serpentscale Coat" "Shaded Mask" Shortbow Shortsword "Shrouded Vest" "Sickle Sword" "Smuggler Coat" "Spiked Club" "Spined Bracers" "Spiritbone Crown" "Staunching Charm" "Stone Greaves" "Strider Vest" "Studded Greatclub" "Suede Bracers" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes" "Topaz Charm" "Topaz Ring" "Toxic Quiver" "Twisted Wand" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Velvet Cap" "Venerable Defender" "Vicious Talisman" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Voltaic Staff" "Voodoo Focus" "Votive Raiment" "Warden Bow" "Warding Quarterstaff" Warpick "Winged Spear" "Wrapped Sandals" "Zealot Bow"
 	Rarity == Unique
 
 	SetFontSize 37
@@ -3112,7 +3112,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves Daggers "One Hand Maces" "One Hand Swords" Spears Bows Crossbows Quarterstaves Talismans Traps "Two Hand Maces" "Two Hand Swords" Bucklers "Tower Shields" Targes "Crest Shields" Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Adorned Coat" "Amethyst Ring" "Array Buckler" "Ashbark Talisman" "Bloodstone Amulet" "Chain Tiara" "Conqueror Plate" "Corvus Mantle" "Desolate Crossbow" "Fine Belt" "Fine Bracers" "Furtive Wraps" "Gargantuan Mana Flask" Garment "Gauze Wraps" "Giant Maul" "Gold Ring" "Jade Amulet" "Lattice Sandals" "Lazuli Ring" "Martyr Crown" "Pearl Ring" "Permafrost Staff" "Plate Belt" "Primed Quiver" "Pronged Spear" Ring "Rope Cuffs" "Sapphire Ring" "Silver Charm" "Solar Amulet" "Stellar Amulet" "Stone Charm" "Thawing Charm" "Ultimate Life Flask" "Ultimate Mana Flask" "Utility Belt" "Vermeil Circlet" "Viper Cap" "Winged Spear"
+	BaseType == "Abyssal Signet" "Adorned Coat" "Aeonic Quarterstaff" "Amber Amulet" "Amethyst Charm" "Amethyst Ring" "Ancient Leggings" "Ancient Visor" "Array Buckler" "Ashbark Talisman" "Blacksteel Tower Shield" "Bloodstone Amulet" "Brimmed Helm" "Broadhead Quiver" "Burnished Gauntlets" "Chronal Sceptre" "Composite Bow" "Condemned Talisman" "Conqueror Plate" "Conscripted Instrument" "Covetous Blade" "Crucible Tower Shield" "Decorated Helm" "Deified Crest Shield" "Embroidered Gloves" "Engraved Bracers" "Feathered Sandals" "Featherweight Boots" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Fur Plate" "Furtive Wraps" "Gargantuan Mana Flask" Garment "Giant Maul" "Glacial Fortress" "Glass Shank" "Gold Ring" "Goliath Greathelm" "Grand Cuisses" "Grand Spear" Greatbow "Hardwood Spear" "Heartwood Shortbow" "Heavy Crown" "Hunter Hood" "Intricate Crest Shield" "Jade Amulet" "Knight Armour" "Lattice Sandals" "Mail Belt" "Morning Star" "Ornate Ringmail" "Perching Staff" "Permafrost Staff" "Plate Belt" "Plumed Cap" "Primed Quiver" "Pronged Spear" "Pyrophyte Staff" "Reckoner Jacket" "Riveted Mitts" "Sacrificial Regalia" "Sanctuary Sword" "Sapphire Ring" "Searing Wand" "Shaman Mantle" "Shrine Sceptre" "Siphoning Wand" "Solar Amulet" "Sombre Gloves" "Spiral Wraps" "Spired Greathelm" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Studded Boots" "Tattered Robe" "Thawing Charm" "Torment Club" "Totemic Greatclub" "Transcendent Mana Flask" "Trarthan Cannon" "Tribal Bow" "Trimmed Greaves" "Twilight Longsword" "Two-Stone Ring" "Ultimate Life Flask" "Ultimate Mana Flask" "Veridical Chain" "Vermeil Circlet" "Viper Cap"
 	Rarity == Unique
 
 	SetFontSize 45
@@ -3127,7 +3127,7 @@ Show
 
 Show
 	Class == Sceptres Wands Staves Daggers "One Hand Maces" "One Hand Swords" Spears Bows Crossbows Quarterstaves Talismans Traps "Two Hand Maces" "Two Hand Swords" Bucklers "Tower Shields" Targes "Crest Shields" Foci Quivers Helmets "Body Armours" Gloves Boots Amulets Rings Belts "Life Flasks" "Mana Flasks" Charms
-	BaseType == "Altar Robe" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Heavy Belt" "Ornate Gauntlets" "Plumed Cap" "Sacred Focus" "Sacrificial Regalia" "Shrine Sceptre" "Silk Robe" "Siphoning Wand" "Tribal Mask" "Unset Ring" "Wide Belt"
+	BaseType == "Aberrant Sledge" "Anemic Flask" "Chain Tiara" "Commander Sword" "Cursed Blade" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Heavy Belt" "Lamellar Mail" "Lavish Crown" "Leather Vest" "Maji Platemail" "Moulded Mitts" "Ornate Gauntlets" "Prismatic Ring" Ring "Runic Fork" "Sacred Focus" "Silk Robe" "Silver Charm" "Stellar Amulet" "Tethering Bands" "Tribal Mask" "Unset Ring" "Utility Belt" "Vampiric Longsword" "Wide Belt" "Winged Dagger"
 	Rarity == Unique
 
 	SetFontSize 45
@@ -3721,24 +3721,24 @@ Show
 #
 #	Continue
 
+#Show
+#	Class == Jewels
+#	BaseType ==
+#	Rarity == Unique
+#
+#	SetFontSize 45
+#	SetTextColor 0 33 68 255
+#	SetBackgroundColor 120 175 255 255
+#	SetBorderColor 0 33 68 255
+#	PlayEffect Blue
+#	CustomAlertSound "WAH.mp3"
+#	MinimapIcon 0 Blue Star
+#
+#	Continue
+
 Show
 	Class == Jewels
-	BaseType == Ruby
-	Rarity == Unique
-
-	SetFontSize 45
-	SetTextColor 0 33 68 255
-	SetBackgroundColor 120 175 255 255
-	SetBorderColor 0 33 68 255
-	PlayEffect Blue
-	CustomAlertSound "WAH.mp3"
-	MinimapIcon 0 Blue Star
-
-	Continue
-
-Show
-	Class == Jewels
-	BaseType == Diamond Emerald Sapphire "Time-Lost Diamond" "Timeless Jewel"
+	BaseType == Diamond Emerald Ruby Sapphire "Time-Lost Diamond" "Timeless Jewel"
 	Rarity == Unique
 
 	SetFontSize 45
@@ -3850,23 +3850,23 @@ Show
 #
 #	Continue
 
+#Show
+#	Class == Tablet
+#	BaseType ==
+#	Rarity == Unique
+#
+#	SetFontSize 32
+#	SetTextColor 0 46 25 255
+#	SetBackgroundColor 0 237 150 255
+#	SetBorderColor 0 46 25 255
+#	CustomAlertSound "None"
+#	MinimapIcon 1 Brown Star
+#
+#	Continue
+
 Show
 	Class == Tablet
 	BaseType == "Breach Tablet" "Delirium Tablet"
-	Rarity == Unique
-
-	SetFontSize 32
-	SetTextColor 0 46 25 255
-	SetBackgroundColor 0 237 150 255
-	SetBorderColor 0 46 25 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Brown Star
-
-	Continue
-
-Show
-	Class == Tablet
-	BaseType == "Ritual Tablet"
 	Rarity == Unique
 
 	SetFontSize 37
@@ -3880,7 +3880,7 @@ Show
 
 Show
 	Class == Tablet
-	BaseType == "Abyss Tablet" "Expedition Tablet" "Irradiated Tablet" "Overseer Tablet" "Temple Tablet"
+	BaseType == "Abyss Tablet" "Overseer Tablet" "Ritual Tablet"
 	Rarity == Unique
 
 	SetFontSize 45
@@ -3893,20 +3893,20 @@ Show
 
 	Continue
 
-#Show
-#	Class == Tablet
-#	BaseType ==
-#	Rarity == Unique
-#
-#	SetFontSize 45
-#	SetTextColor 0 199 125 255
-#	SetBackgroundColor 232 255 236 255
-#	SetBorderColor 0 199 125 255
-#	PlayEffect Brown
-#	CustomAlertSound "renoir.wav" 250
-#	MinimapIcon 0 Brown Diamond
-#
-#	Continue
+Show
+	Class == Tablet
+	BaseType == "Irradiated Tablet"
+	Rarity == Unique
+
+	SetFontSize 45
+	SetTextColor 0 199 125 255
+	SetBackgroundColor 232 255 236 255
+	SetBorderColor 0 199 125 255
+	PlayEffect Brown
+	CustomAlertSound "renoir.wav" 250
+	MinimapIcon 0 Brown Diamond
+
+	Continue
 
 ### Relics
 
@@ -3952,33 +3952,33 @@ Show
 #
 #	Continue
 
-Show
-	Class == Relics
-	BaseType == "Amphora Relic" "Seal Relic" "Tapestry Relic"
-	Rarity == Unique
-
-	SetFontSize 32
-	SetTextColor 0 46 25 255
-	SetBackgroundColor 0 237 150 255
-	SetBorderColor 0 46 25 255
-	CustomAlertSound "None"
-	MinimapIcon 1 Brown Star
-
-	Continue
-
 #Show
 #	Class == Relics
 #	BaseType ==
 #	Rarity == Unique
 #
-#	SetFontSize 37
+#	SetFontSize 32
 #	SetTextColor 0 46 25 255
 #	SetBackgroundColor 0 237 150 255
 #	SetBorderColor 0 46 25 255
 #	CustomAlertSound "None"
-#	MinimapIcon 0 Brown Star
+#	MinimapIcon 1 Brown Star
 #
 #	Continue
+
+Show
+	Class == Relics
+	BaseType == "Amphora Relic" "Seal Relic" "Tapestry Relic"
+	Rarity == Unique
+
+	SetFontSize 37
+	SetTextColor 0 46 25 255
+	SetBackgroundColor 0 237 150 255
+	SetBorderColor 0 46 25 255
+	CustomAlertSound "None"
+	MinimapIcon 0 Brown Star
+
+	Continue
 
 #Show
 #	Class == Relics
@@ -4747,30 +4747,30 @@ Show
 #	CustomAlertSound "None"
 #	MinimapIcon 1 Blue Kite
 
-Show
-	BaseType == "Heavy Belt"
-	Rarity == Normal
-	Corrupted False
+#Show
+#	BaseType ==
+#	Rarity == Normal
+#	Corrupted False
+#
+#	SetFontSize 37
+#	SetTextColor 215 218 255 255
+#	SetBackgroundColor 3 7 44 255
+#	SetBorderColor 215 218 255 255
+#	CustomAlertSound "None"
+#	MinimapIcon 0 Blue Kite
 
-	SetFontSize 37
-	SetTextColor 215 218 255 255
-	SetBackgroundColor 3 7 44 255
-	SetBorderColor 215 218 255 255
-	CustomAlertSound "None"
-	MinimapIcon 0 Blue Kite
-
-Show
-	BaseType == "Tribal Mask"
-	Rarity == Normal
-	Corrupted False
-
-	SetFontSize 45
-	SetTextColor 215 218 255 255
-	SetBackgroundColor 3 7 44 255
-	SetBorderColor 215 218 255 255
-	PlayEffect Blue
-	CustomAlertSound "WAH.mp3"
-	MinimapIcon 0 Blue Kite
+#Show
+#	BaseType ==
+#	Rarity == Normal
+#	Corrupted False
+#
+#	SetFontSize 45
+#	SetTextColor 215 218 255 255
+#	SetBackgroundColor 3 7 44 255
+#	SetBorderColor 215 218 255 255
+#	PlayEffect Blue
+#	CustomAlertSound "WAH.mp3"
+#	MinimapIcon 0 Blue Kite
 
 #Show
 #	BaseType ==
@@ -4795,11 +4795,11 @@ Show
 
 	#
 
-#Show
-#	BaseType ==
-#	ItemLevel >= 80
-#
-#	#
+Show
+	BaseType == "Abyssal Signet"
+	ItemLevel >= 80
+
+	#
 
 ### Whitelist high tier
 

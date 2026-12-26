@@ -60,7 +60,7 @@ function ancients(filter) {
 	if (price < VALUE_BAD) return;
 
 	// Resize & whitelist
-	filter.multiBlock((c) => { // Omen of the Ancients → Heavy Belt // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/D6QzEE7dH5
+	filter.multiBlock((c) => { // Omen of the Ancients → Heavy Belt
 		c.categories(CATEGORY.BELT);
 		c.rarity = new Comparison(RARITY.NORMAL);
 		c.ilvl = new Comparison(LEVEL_HEAVY_BELT, OPERATOR.GTE);

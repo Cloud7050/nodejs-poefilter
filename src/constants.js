@@ -82,7 +82,7 @@ export const SIZE_JEWEL_RARE = EffectSet.INDEX_EXALT;
 ////
 
 //// Minimum price breakpoints to style as a certain size
-export const PRICE_AUGMENT = 1 / 100;
+export const PRICE_AUGMENT = 1 / 10;
 export const PRICE_EXALT = 1;
 export const PRICE_CHANCE = 10;
 export const PRICE_DIV = 366; // Exalts per divine

@@ -1,5 +1,4 @@
-import { LEVEL_HEAVY_BELT, LEVEL_ULTIMATE_FLASK, PRICE_CHANCE, PRICE_DIV } from "../constants.js";
-import { average } from "../utils.js";
+import { LEVEL_HEAVY_BELT, LEVEL_ULTIMATE_FLASK, PRICE_DIV } from "../constants.js";
 import { CATEGORY, CATEGORY_CUSTOM } from "./category.js";
 import { ConditionSet } from "./conditionSet.js";
 import { Name } from "./name.js";
@@ -19,12 +18,12 @@ export class NameManager {
 
 	static getCurrencies(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Scroll of Wisdom", 1 / 120).noMap(),
-
+			new Name("Scroll of Wisdom", 1 / 80).noMap(),
 			new Name("Transmutation Shard", 1 / 37),
 			new Name("Lesser Jeweller's Orb", 1 / 24),
-			new Name("Regal Shard", 1 / 10),
-			new Name("Artificer's Shard", 1 / 9),
+
+			new Name("Regal Shard", 1 / 9.9),
+			new Name("Artificer's Shard", 1 / 9.17),
 			new Name("Orb of Augmentation", 1 / 3.86),
 			new Name("Orb of Transmutation", 1 / 3.7),
 			new Name("Greater Orb of Augmentation", 1 / 2.2),
@@ -33,7 +32,7 @@ export class NameManager {
 			new Name("Exalted Orb", 1),
 			new Name("Regal Orb", 1.01),
 			new Name("Artificer's Orb", 1.09),
-			new Name("Chance Shard", 1.24),
+			new Name("Chance Shard", 1.33),
 			new Name("Orb of Alchemy", 1.34),
 			new Name("Arcanist's Etcher", 1.8),
 			new Name("Greater Jeweller's Orb", 1.85),
@@ -65,41 +64,40 @@ export class NameManager {
 
 	static getEssences1(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Lesser Essence of Battle", 1 / 5),
-			new Name("Lesser Essence of Ice", 1 / 2),
-			new Name("Lesser Essence of Ruin", 1 / 2),
-			new Name("Lesser Essence of Seeking", 1 / 2),
-			new Name("Lesser Essence of the Mind", 1 / 2),
+			new Name("Lesser Essence of the Mind", 1 / 4.33), // Unreliable price, only 2 sold recently
+			new Name("Lesser Essence of Ruin", 1 / 2), // Unreliable price, kept old one as poe.ninja's 18 comes from less than 1 sale
 			new Name("Lesser Essence of Enhancement", 1 / 1.6),
+			new Name("Lesser Essence of Ice", 1 / 1.3), // Unreliable price, only 2 sold recently
 			new Name("Lesser Essence of Insulation", 1 / 1.26),
+			new Name("Lesser Essence of Battle", 1 / 1.25), // Unreliable price, only 1 sold recently
 			new Name("Lesser Essence of Thawing", 1 / 1.1),
 			new Name("Lesser Essence of Sorcery", 1 / 1.07),
 
-			new Name("Lesser Essence of Alacrity", 1),
-			new Name("Lesser Essence of Flames", 1),
+			new Name("Lesser Essence of Flames", 1), // Unreliable price, only 1 sold recently
 			new Name("Lesser Essence of the Infinite", 1.42),
 			new Name("Lesser Essence of the Body", 1.51),
 			new Name("Lesser Essence of Grounding", 1.62),
-			new Name("Lesser Essence of Command", 2),
+			new Name("Lesser Essence of Command", 1.74), // Unreliable price, only 6 sold recently
+			new Name("Lesser Essence of Alacrity", 2.54), // Unreliable price, only 2 sold recently
+			new Name("Lesser Essence of Seeking", 3.47), // Unreliable price, only 8 sold recently
 			new Name("Lesser Essence of Haste", 4.7),
 			new Name("Lesser Essence of Electricity", 4.97),
+			new Name("Lesser Essence of Opulence", 6.57), // Unreliable price, only 7 sold recently
 
-			new Name("Lesser Essence of Opulence", 10),
 			new Name("Lesser Essence of Abrasion", 13.2),
 		).value(min, max);
 	}
 
 	static getEssences2(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Essence of Battle", 1 / 5),
-			new Name("Essence of Flames", 1 / 2),
-			new Name("Essence of Ice", 1 / 2),
+			new Name("Essence of the Mind", 1 / 2), // Unreliable price, only 2 sold recently
+			new Name("Essence of Battle", 1 / 1.89), // Unreliable price, only 3 sold recently
 
-			new Name("Essence of Seeking", 1),
-			new Name("Essence of the Infinite", 1),
-			new Name("Essence of the Mind", 1),
-			new Name("Essence of Alacrity", 2),
-			new Name("Essence of Command", 2),
+			new Name("Essence of Ice", 1), // Unreliable price, only 6 sold recently
+			new Name("Essence of Alacrity", 1.04), // Unreliable price, only 4 sold recently
+			new Name("Essence of Flames", 1.68), // Unreliable price, only 8 sold recently
+			new Name("Essence of Seeking", 1.86), // Unreliable price, only 6 sold recently
+			new Name("Essence of the Infinite", 1.92), // Unreliable price, only 4 sold recently
 			new Name("Essence of Grounding", 2.43),
 			new Name("Essence of Insulation", 2.74),
 			new Name("Essence of Enhancement", 3.26),
@@ -108,6 +106,7 @@ export class NameManager {
 			new Name("Essence of Electricity", 4.27),
 			new Name("Essence of Sorcery", 5.69),
 			new Name("Essence of Haste", 6.52),
+			new Name("Essence of Command", 6.75), // Unreliable price, only 7 sold recently
 			new Name("Essence of the Body", 8.5),
 
 			new Name("Essence of Abrasion", 25),
@@ -273,8 +272,8 @@ export class NameManager {
 
 			new Name("Omen of Resurgence", 3.78),
 			new Name("Omen of Greater Exaltation", 4.18),
+			new Name("Omen of Answered Prayers", 5.42), // Unreliable price, only 4 sold recently
 			new Name("Omen of the Ancients", 6.23),
-			new Name("Omen of Answered Prayers", 9),
 			new Name("Omen of Dextral Exaltation", 9.03),
 
 			new Name("Omen of Bartering", 10.8),
@@ -364,10 +363,10 @@ export class NameManager {
 	}
 	static getLineage(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Varashta's Blessing", 1 / 2),
 			new Name("Arjun's Medal", 1 / 1.06),
+			new Name("Varashta's Blessing", 1 / 1.04), // Unreliable price, only 4 sold recently
 
-			new Name("Kulemak's Dominion", 1),
+			new Name("Kulemak's Dominion", 1), // Unreliable price, only 2 sold recently
 			new Name("Tawhoa's Tending", 1),
 			new Name("Kurgal's Leash", 1.54),
 			new Name("Tacati's Ire", 1.59),
@@ -410,16 +409,16 @@ export class NameManager {
 
 	static getRunes1(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Lesser Rebirth Rune", 1 / 3),
-			new Name("Lesser Stone Rune", 1 / 3),
 			new Name("Lesser Mind Rune", 1 / 2.45),
+			new Name("Lesser Rebirth Rune", 1 / 1.43), // Unreliable price, only 7 sold recently
 			new Name("Lesser Desert Rune", 1 / 1.07),
 
-			new Name("Lesser Inspiration Rune", 1),
 			new Name("Lesser Storm Rune", 2.32),
+			new Name("Lesser Inspiration Rune", 2.88), // Unreliable price, only 7 sold recently
 			new Name("Lesser Glacial Rune", 2.98),
 			new Name("Lesser Resolve Rune", 4.28),
 			new Name("Lesser Adept Rune", 5.21),
+			new Name("Lesser Stone Rune", 7.13), // Unreliable price, only 4 sold recently
 			new Name("Lesser Iron Rune", 7.88),
 			new Name("Lesser Robust Rune", 8.31),
 
@@ -431,8 +430,8 @@ export class NameManager {
 			new Name("Stone Rune", 1 / 1.13),
 			new Name("Mind Rune", 1 / 1.09),
 
-			new Name("Rebirth Rune", 1),
 			new Name("Inspiration Rune", 1.75),
+			new Name("Rebirth Rune", 1.96), // Unreliable price, only 8 sold recently
 			new Name("Desert Rune", 1.96),
 			new Name("Resolve Rune", 3.89),
 			new Name("Adept Rune", 4.57),
@@ -560,7 +559,7 @@ export class NameManager {
 		}
 
 		let nameManager = new NameManager(
-			//TODO prices are not entirely accurate
+			//TODO All prices here are still old, some are estimates or defaults
 
 			// https://poe2db.tw/us/Sceptres#SceptresItem
 			new Name("Omen Sceptre", 5, CATEGORY.SCEPTRE, 16), // Malice
@@ -591,7 +590,7 @@ export class NameManager {
 
 			new Name("Ashen Staff", 10, CATEGORY.STAFF, 0), // Firebolt
 			new Name("Chiming Staff", 10, CATEGORY.STAFF, 25), // Sigil of Power
-			new Name("Reflecting Staff", 10, CATEGORY.STAFF, 70), // Mirror of Refraction  //TODO price unknown
+			new Name("Reflecting Staff", 10, CATEGORY.STAFF, 70), // Mirror of Refraction //TODO Price unknown
 
 			// https://poe2db.tw/us/One_Hand_Maces#OneHandMacesItem
 			new Name("Wooden Club", 1, CATEGORY.ONE_HANDED_MACE, 0),
@@ -625,9 +624,9 @@ export class NameManager {
 			new Name("Seaglass Spear", 1, CATEGORY.SPEAR, 51),
 			new Name("Helix Spear", 1, CATEGORY.SPEAR, 65),
 			new Name("Orichalcum Spear", 1, CATEGORY.SPEAR, 67),
-			new Name("Soaring Spear", 1, CATEGORY.SPEAR, 70), //TODO price unknown
+			new Name("Soaring Spear", 1, CATEGORY.SPEAR, 70), //TODO Price unknown
 			new Name("Pronged Spear", 1, CATEGORY.SPEAR, 72),
-			new Name("Guardian Spear", 1, CATEGORY.SPEAR, 75), // 38-79 phys, 5% cc, x1.55, Prevent +3—7% of Damage from Deflected Hits //TODO price unknown
+			new Name("Guardian Spear", 1, CATEGORY.SPEAR, 75), // 38-79 phys, 5% cc, x1.55, Prevent +3—7% of Damage from Deflected Hits //TODO Price unknown
 			new Name("Stalking Spear", 5, CATEGORY.SPEAR, 77), // 47-79 phys, 5% cc, x1.55, 15–25% chance to Maim on Hit
 			new Name("Flying Spear", 5, CATEGORY.SPEAR, 78), // 46-77 phys, 5% cc, x1.6, 25–35% increased Projectile Speed with this Weapon
 			new Name("Akoyan Spear", 5, CATEGORY.SPEAR, 78), // 39-72 phys, 7% cc, x1.6
@@ -688,7 +687,7 @@ export class NameManager {
 			new Name("Smooth Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 49),
 			new Name("Sinister Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 67),
 			new Name("Lunar Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 72),
-			new Name("Skullcrusher Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 75), // 59-122 phys, 10% cc, x1.3, 20—50% chance to Daze on Hit //TODO price unknown
+			new Name("Skullcrusher Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 75), // 59-122 phys, 10% cc, x1.3, 20—50% chance to Daze on Hit //TODO Price unknown
 			new Name("Razor Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 77), // 65-108 phys, 10% cc, x1.4
 			new Name("Bolting Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 78), // 24-97 phys, 1-100 lightning, 10% cc, x1.4
 			new Name("Dreaming Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 78), // 99-133 phys, 0% cc, x1.5
@@ -697,7 +696,7 @@ export class NameManager {
 			new Name("Striking Quarterstaff", 10, CATEGORY.QUARTERSTAFF, 77), // 53-111 phys, 10% cc, x1.4, 16% increased Melee Strike Range with this weapon
 
 			// https://poe2db.tw/us/Talismans#TalismansItem
-			//TODO prices unknown
+			//TODO Prices unknown
 			new Name("Changeling Talisman", 1, CATEGORY.TALISMAN, 0),
 			new Name("Nettle Talisman", 1, CATEGORY.TALISMAN, 5),
 			new Name("Cinderbark Talisman", 1, CATEGORY.TALISMAN, 10),
@@ -990,7 +989,7 @@ export class NameManager {
 			new Name("Sleek Jacket", 10, CATEGORY_CUSTOM.BODY_EV_ES, 65), // 268 EV, 101 ES
 			new Name("Falconer's Jacket", 10, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 223 EV, 84 ES, 5% increased Movement Speed
 
-			new Name("Sacrificial Regalia", 10, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 269 AM, 245 EV, 93 ES, +1 to Level of all Corrupted Skill Gems //TODO price unknown
+			new Name("Sacrificial Regalia", 10, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 269 AM, 245 EV, 93 ES, +1 to Level of all Corrupted Skill Gems //TODO Price unknown
 
 			// https://poe2db.tw/us/Gloves
 			new Name("Stocky Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 0),
@@ -1217,384 +1216,467 @@ export class NameManager {
 		return new NameManager(
 			// https://poe2db.tw/us/Unique_item
 			// Weapons
-			// new Name("Acrid Wand", ), // Cursecarver
-			// new Name("Artillery Bow", ), // Fairgraves' Curse
-			new Name("Ashbark Talisman", 140), // Fury of the King // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/PPbXoMvZsL
-			// new Name("Ashen Staff", ), // Dusk Vigil
-			// new Name("Attuned Wand", ), // Lifesprig
-			// new Name("Barbed Spear", TIER.OTHER), // Saitha's Spear
-			// new Name("Bone Wand", ), // Sanguine Diviner
-			// new Name("Changeling Talisman", 0.5), // Amor Mandragora
-			// new Name("Chiming Staff", ), // Sire of Shards, The Burden of Shadows
-			// new Name("Composite Bow", ), // Doomfletch
-			// new Name("Crescent Quarterstaff", ), // Matsya
-			// new Name("Crude Bow", 1), // Widowhail
-			// new Name("Crumbling Maul", ), // Quecholli
-			// new Name("Cultist Greathammer", 0.5), // The Empty Roar // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYzKnC5
-			new Name("Desolate Crossbow", 90), // The Last Lament // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbWQVyrRi4
-			// new Name("Dualstring Bow", ), // Death's Harp
-			// new Name("Dyad Crossbow", ), // Double Vision
-			// new Name("Execratus Hammer", ), // Nebuloch
-			// new Name("Familial Talisman", ), // Hysseg's Claw
-			// new Name("Fanatic Bow", ), // Voltaxic Rift
-			// new Name("Felled Greatclub", ), // Hoghunt
-			// new Name("Forge Maul", ), // Trephina
-			// new Name("Forked Spear", ), // Tangletongue
-			// new Name("Gelid Staff", ), // Taryn's Shiver
-			new Name("Giant Maul", 45), // The Hammer of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/YpZlBb2OiY
-			// new Name("Gothic Quarterstaff", ), // The Sentry
-			new Name("Hardwood Spear", 0.5), // Splinter of Lorrata
-			// new Name("Heavy Bow", ), // Lioneye's Glare
-			// new Name("Helix Spear", TIER.OTHER), // Spire of Ire
-			// new Name("Hunting Spear", ), // Chainsting
-			// new Name("Ironhead Spear", ), // Tyranny's Grip
-			// new Name("Leaden Greathammer", ), // Chober Chaber
-			// new Name("Long Quarterstaff", ), // Pillar of the Caged God
-			// new Name("Makeshift Crossbow", ), // Mist Whisper
-			// new Name("Marching Mace", ), // Seeing Stars
-			// new Name("Oak Greathammer", ), // Hrimnor's Hymn
-			// new Name("Omen Sceptre", ), // Font of Power
-			new Name("Permafrost Staff", 0.9 * PRICE_DIV), // The Whispering Ice // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Klr4nObPU5
-			// new Name("Pointed Maul", ), // Tidebreaker
-			new Name("Pronged Spear", 0.8 * PRICE_DIV), // Atziri's Contempt // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/4mEYDodgU9
-			// new Name("Pyrophyte Staff", ), // The Searing Touch
-			// new Name("Rattling Sceptre", ), // The Dark Defiler
-			// new Name("Ravenous Staff", ), // The Unborn Lich
-			// new Name("Recurve Bow", ), // Splinterheart
-			// new Name("Reflecting Staff", ), // Atziri's Rule
-			// new Name("Shortbow", ), // Quill Rain
-			new Name("Shrine Sceptre", average(900 * PRICE_DIV, 1.8 * PRICE_DIV, 430, 370, 360)), // Palm of the Dreamer > Sacred Flame, Guiding Palm of the Mind, Guiding Palm of the Heart, Guiding Palm of the Eye // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65V5dM9hb https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/nrRVRDlzT0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/02EopoRpIg https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/5nL9MJ8oCa https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EBrW9MnKS5
-			new Name("Siphoning Wand", 2 * PRICE_DIV), // Adonia's Ego // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/ky9g72dwu5
-			// new Name("Slim Mace", ), // Frostbreath
-			// new Name("Spiked Club", ), // Trenchtimbre
-			// new Name("Steelpoint Quarterstaff", ), // Nazir's Judgement
-			// new Name("Studded Greatclub", ), // Brain Rattler
-			// new Name("Temple Maul", ), // Shyaba
-			// new Name("Tense Crossbow", 0.5), // Rampart Raptor
-			// new Name("Torment Club", ), // Mjölner, Olrovasara
-			// new Name("Totemic Greatclub", ), // Marohi Erqi
-			// new Name("Vicious Talisman", ), // The Flesh Poppet
-			// new Name("Volatile Wand", ), // Enezun's Charge
-			// new Name("Voltaic Staff", ), // Earthbound
-			// new Name("War Spear", ), // Daevata's Wind
-			// new Name("Warpick", ), // Sculpted Suffering
-			new Name("Winged Spear", 10), // Skysliver // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Z6gPagw7tQ
-			// new Name("Withered Wand", ), // The Wicked Quill
-			// new Name("Wooden Club", ), // Brynhand's Mark
-			// new Name("Wrapped Quarterstaff", ), // The Blood Thorn
-			// new Name("Wyrm Quarterstaff", ), // Collapsing Horizon/
-			// new Name("Zealot Bow", ), // Slivertongue
+			new Name("Aberrant Sledge", 5 * PRICE_DIV), // Twisted Empyrean
+			new Name("Acrid Wand", 1), // Cursecarver
+			new Name("Aeonic Quarterstaff", 28.7), // Collapsing Horizon
+			new Name("Arced Blade", 1), // Edge of Confluence, Hiltless (1)
+			new Name("Artillery Bow", 0.27), // Fairgraves' Curse
+			new Name("Ashbark Talisman", 28.7), // Fury of the King
+			new Name("Ashen Staff", 1), // Dusk Vigil
+			new Name("Attuned Wand", 1), // Lifesprig
+			new Name("Barbed Spear", 4.9), // Saitha's Spear
+			new Name("Barrier Quarterstaff", 1), // Ako's Answer
+			new Name("Bastard Sword", 1), // Shiversting
+			new Name("Bloodletting Dagger", 7), // Viper's Pledge
+			new Name("Bone Wand", 0.27), // Sanguine Diviner
+			new Name("Changeling Talisman", 1), // Amor Mandragora
+			new Name("Chiming Staff", 1), // The Burden of Shadows, Sire of Shards (0.27)
+			new Name("Chronal Sceptre", 14.3), // The Sands of Time
+			new Name("Clasped Sceptre", 1), // Death's Hand
+			new Name("Commander Sword", 1.52 * PRICE_DIV), // Benevolence
+			new Name("Composite Bow", 86), // Doomfletch
+			new Name("Condemned Talisman", 28.7), // Zalatl's Ire
+			new Name("Conscripted Instrument", 10), // Penance
+			new Name("Construct Hammer", 2), // Goldshaper
+			new Name("Covetous Blade", 143), // Sable Edge
+			new Name("Crescent Quarterstaff", 1), // Matsya
+			new Name("Crone Knife", 1), // Seske's Spoon
+			new Name("Crude Bow", 1), // Widowhail
+			new Name("Crumbling Maul", 1), // Quecholli
+			new Name("Cultist Greathammer", 0.27), // The Empty Roar
+			new Name("Cursed Blade", 4 * PRICE_DIV), // Makoto
+			new Name("Desolate Crossbow", 3), // The Last Lament
+			new Name("Druidic Staff", 1), // Ervig's Cane
+			new Name("Dualstring Bow", 1), // Death's Harp
+			new Name("Dyad Crossbow", 0.27), // Double Vision
+			new Name("Execratus Hammer", 1), // Nebuloch
+			new Name("Familial Talisman", 1), // Hysseg's Claw
+			new Name("Fanatic Bow", 8.9), // Voltaxic Rift
+			new Name("Felled Greatclub", 0.27), // Hoghunt
+			new Name("Flanged Mace", 3), // Sadist's Mercy
+			new Name("Forge Maul", 0.27), // Trephina
+			new Name("Forked Spear", 1), // Tangletongue
+			new Name("Frigid Wand", 1), // Shattered Moon
+			new Name("Galvanic Wand", 0.27), // Grasp of Undeath
+			new Name("Gelid Staff", 1), // Taryn's Shiver
+			new Name("Giant Maul", 100), // The Hammer of Faith
+			new Name("Glass Shank", 28.7), // Winter's Bite
+			new Name("Gothic Quarterstaff", 1), // The Sentry
+			new Name("Grand Spear", 14.3), // The Ordained
+			new Name("Greatbow", 14.3), // Windripper
+			new Name("Hardwood Spear", 10), // Splinter of Lorrata
+			new Name("Heartwood Shortbow", 70.6), // Periphery
+			new Name("Heavy Bow", 3), // Lioneye's Glare
+			new Name("Helix Spear", 3), // Spire of Ire
+			new Name("Hunting Spear", 1), // Chainsting
+			new Name("Ironhead Spear", 1), // Tyranny's Grip
+			new Name("Kalguuran Forgehammer", 1), // Serle's Grit
+			new Name("Leaden Greathammer", 1), // Chober Chaber
+			new Name("Long Quarterstaff", 5), // Pillar of the Caged God
+			new Name("Lumbering Talisman", 1), // Surge of the Tide
+			new Name("Makeshift Crossbow", 0.27), // Mist Whisper
+			new Name("Marching Mace", 1), // Seeing Stars
+			new Name("Morning Star", 143), // Brutus' Lead Sprinkler
+			new Name("Nettle Talisman", 1), // Spiteful Floret
+			new Name("Oak Greathammer", 4), // Hrimnor's Hymn
+			new Name("Omen Sceptre", 0.27), // Font of Power
+			new Name("Perching Staff", 14.3), // The Raven's Flock
+			new Name("Permafrost Staff", 14.3), // The Whispering Ice
+			new Name("Piercing Crossbow", 3), // Ancestral Arbalest
+			new Name("Pointed Maul", 4), // Tidebreaker
+			new Name("Pronged Spear", 14.3), // Atziri's Contempt
+			new Name("Pyrophyte Staff", 14.3), // The Searing Touch
+			new Name("Rattling Sceptre", 3), // Hand of Weeping Black, The Dark Defiler (0.27)
+			new Name("Ravenous Staff", 3), // The Unborn Lich
+			new Name("Recurve Bow", 1), // Splinterheart
+			new Name("Reflecting Staff", 1), // Atziri's Rule
+			new Name("Roaring Staff", 1), // Screamcatcher
+			new Name("Rotwood Oar", 3), // The Watcher in the Dark
+			new Name("Runic Fork", 300 * PRICE_DIV), // Runeseeker's Call
+			new Name("Sanctuary Sword", 14.3), // Greentusk
+			new Name("Seaglass Spear", 3), // Riptide
+			new Name("Searing Wand", 14.3), // Ashcaller
+			new Name("Shortbow", 6), // Quill Rain
+			new Name("Shortsword", 1), // Bluetongue, Redbeak (1)
+			new Name("Shrine Sceptre", 100), // Guiding Palm of the Mind, Guiding Palm of the Eye (98.9), Guiding Palm of the Heart (86), Sacred Flame (84.6)
+			new Name("Sickle Sword", 1), // Elysium
+			new Name("Siphoning Wand", 14.3), // Adonia's Ego
+			new Name("Slim Mace", 0.27), // Frostbreath
+			// new Name("Smithing Hammer", ), // Wylund's Stake // Doesn't drop
+			new Name("Spiked Club", 7), // Trenchtimbre
+			new Name("Steelpoint Quarterstaff", 0.27), // Nazir's Judgement
+			new Name("Stoic Sceptre", 10), // Sylvan's Effigy
+			new Name("Studded Greatclub", 1), // Brain Rattler
+			new Name("Sturdy Crossbow", 0.27), // Gatecrasher
+			new Name("Temple Maul", 1), // Shyaba
+			new Name("Tense Crossbow", 1), // Rampart Raptor
+			new Name("Torment Club", 57.3), // Mjölner, Olrovasara (1)
+			new Name("Totemic Greatclub", 14.3), // Marohi Erqi
+			new Name("Trarthan Cannon", 27.6), // Redemption
+			new Name("Tribal Bow", 14.3), // The Flame of Hope
+			new Name("Twilight Longsword", 14.3), // Oro's Sacrifice
+			new Name("Twisted Wand", 9.8), // Liminal Coil
+			new Name("Vampiric Longsword", 3 * PRICE_DIV), // Agnar
+			new Name("Vicious Talisman", 1), // The Flesh Poppet
+			new Name("Volatile Wand", 0.27), // Enezun's Charge
+			new Name("Voltaic Staff", 1), // Earthbound
+			new Name("War Spear", 0.27), // Daevata's Wind
+			new Name("Warden Bow", 3), // Ironbound
+			new Name("Warding Quarterstaff", 5), // Duality
+			new Name("Warpick", 1), // Sculpted Suffering
+			new Name("Winged Dagger", 4 * PRICE_DIV), // Belmund's Bane
+			new Name("Winged Spear", 2.9), // Skysliver
+			new Name("Withered Wand", 0.27), // The Wicked Quill
+			new Name("Wooden Club", 0.27), // Brynhand's Mark
+			new Name("Wrapped Quarterstaff", 0.27), // The Blood Thorn
+			new Name("Zealot Bow", 1), // Slivertongue
 
 			// Armour
-			new Name("Adorned Coat", 190), // Hyrri's Ire // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPR4GgrrCQ
-			// new Name("Aged Cuffs", ), // Shackles of the Wretched
-			new Name("Altar Robe", 6.5 * PRICE_DIV), // The Covenant // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65Vom5Ocb
-			// new Name("Ancestral Mail", ), // Lightning Coil
-			// new Name("Anchorite Garb", ), // Redflare Conduit
-			// new Name("Antler Focus", ), // Effigy of Cruelty
-			new Name("Array Buckler", 35), // Sunsplinter // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65R33e9Ib
-			// new Name("Assassin Garb", ), // Cospri's Will
-			// new Name("Barricade Tower Shield", ), // Window to Paradise
-			// new Name("Beaded Circlet", ), // Visage of Ayah
-			// new Name("Blacksteel Tower Shield", ), // Chernobog's Pillar
-			// new Name("Blazon Crest Shield", ), // Alkem Eira
-			// new Name("Bolstered Mitts", 0.5), // Dreadfist
-			// new Name("Bone Raiment", 0.5), // Necromantle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJoG0XmqU7
-			// new Name("Braced Sabatons", ), // Darkray Vectors
-			// new Name("Braced Tower Shield", 0.5), // Doomgate
-			// new Name("Brimmed Helm", 2), // Greymake
-			// new Name("Bronze Greaves", ), // The Infinite Pursuit
-			// new Name("Burnished Gauntlets", ), // Aerisvane's Wings
-			// new Name("Chain Mail", ), // Coat of Red
-			new Name("Chain Tiara", 120), // Sandstorm Visage // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og3BKDaaUE
-			// new Name("Champion Cuirass", ), // The Brass Dome
-			// new Name("Cinched Boots", 2), // Atziri's Step // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/veXnRQoLIE
-			// new Name("Cleric Vestments", ), // The Mutable Star
-			// new Name("Cloaked Mail", ), // Pariah's Embrace
-			// new Name("Closed Helm", ), // Assailum
-			new Name("Conqueror Plate", 17), // Kaom's Heart // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJJ3rvEbt0
-			// new Name("Corsair Cap", ), // The Black Insignia
-			new Name("Corvus Mantle", 45), // Sacrosanctum // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/KlraZRd6I5
-			// new Name("Covered Sabatons", ), // Shankgonne
-			// new Name("Covert Hood", ), // Myris Uxor
-			// new Name("Cowled Helm", ), // The Smiling Knight
-			// new Name("Crescent Targe", ), // Feathered Fortress
-			// new Name("Crucible Tower Shield", ), // Svalinn
-			// new Name("Crystal Focus", ), // The Eternal Spark
-			// new Name("Cultist Crown", ), // Crown of the Pale King
-			// new Name("Death Mask", ), // Mind of the Council
-			// new Name("Decorated Helm", ), // The Bringer of Rain
-			// new Name("Doubled Gauntlets", ), // Deathblow
-			// new Name("Elementalist Robe", ), // Gloamgown
-			// new Name("Elite Greathelm", ), // Deidbell
-			// new Name("Emblem Crest Shield", ), // Saffell's Frame
-			// new Name("Embossed Boots", ), // Gamblesprint
-			// new Name("Embroidered Gloves", ), // Leopold's Applause
-			// new Name("Engraved Focus", 0.5), // Carrion Call
-			// new Name("Enlightened Robe", ), // Silks of Veneration
-			// new Name("Explorer Armour", ), // Belly of the Beast, Pragmatism
-			new Name("Face Mask", 7), //  // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/9znegoZRuK
-			// new Name("Feathered Robe", ), // Bitterbloom
-			// new Name("Feathered Sandals", ), // Windscream
-			// new Name("Feathered Tiara", ), // Mask of the Stitched Demon
-			// new Name("Felt Cap", ), // Goldrim
-			// new Name("Fierce Greathelm", ), // Blood Price
-			new Name("Fine Bracers", 50), // Maligaro's Virtuosity // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/aLpK6Eapue
-			// new Name("Firm Bracers", ), // Grip of Winter
-			// new Name("Full Plate", 0.5), // Kingsguard // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/mkGmLZoBF6
-			// new Name("Fur Plate", ), // Blackbraid
-			new Name("Furtive Wraps", 125), // Essentia Sanguis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/ky98XrYWC5
-			new Name("Garment", 29), // Tabula Rasa >>> Skin of the Loyal // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d83oQXQpIJ https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82n9Wp3sJ
-			new Name("Gauze Wraps", 45), // Plaguefinger // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/D6YL0Jyvf5
-			// new Name("Gilded Vestments", ), // Couture of Crimson
-			// new Name("Gold Circlet", ), // Atziri's Disdain
-			// new Name("Goldcast Cuffs", ), // Blueflame Bracers
-			// new Name("Golden Visage", ), // Demigod's Virtue //NOTE doesn't drop
-			// new Name("Grand Cuisses", 0.5), // Ab Aeterno // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/8rLvGz0VcV
-			new Name("Grand Manchettes", 6.9 * PRICE_DIV), // Sine Aequo // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPRnDEl4TQ
-			new Name("Grand Regalia", 690), // Morior Invictus // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/2KKGo77VIk
-			// new Name("Grand Visage", 1), // Solus Ipse // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/bGmnazkdtL
-			// new Name("Guarded Helm", ), // Erian's Cobble
-			// new Name("Hardwood Targe", 0.5), // Arvil's Wheel
-			// new Name("Havoc Raiment", ), // Cloak of Defiance
-			// new Name("Heavy Crown", ), // Cornathaum
-			// new Name("Heraldric Tower Shield", ), // Redblade Banner
-			// new Name("Hermit Garb", ), // Apron of Emiran
-			// new Name("Heroic Armour", 0.5), // The Coming Calamity
-			// new Name("Hewn Mask", ), // The Hollow Mask
-			// new Name("Hexer's Robe", 0.5), // The Black Doubt
-			// new Name("Hooded Mask", 0.5), // Leer Cast
-			// new Name("Horned Crown", ), // Bronzebeard
-			// new Name("Hunter Hood", ), // Elevore
-			// new Name("Hunting Shoes", ), // Powertread
-			// new Name("Intricate Crest Shield", 9), // Prism Guardian // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbWn6QqgF4
-			// new Name("Intricate Gloves", 0.5), // Demon Stitcher // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7nD3MgkBf5
-			// new Name("Iron Buckler", ), // Bloodbarrier
-			// new Name("Iron Crown", ), // Crown of the Victor
-			// new Name("Iron Cuirass", 0.5), // Edyrn's Tusks
-			// new Name("Iron Greaves", ), // Corpsewade
-			// new Name("Jade Tiara", ), // Scold's Bridle
-			// new Name("Jewelled Gloves", 0.5), // Kitoko's Current
-			// new Name("Jingling Crest Shield", ), // Crest of Ardura
-			// new Name("Keth Raiment", 0.5), // Prayers for Rain
-			// new Name("Knight Armour", ), // Perfidy, Widow's Reign
-			// new Name("Lace Hood", ), // Radiant Grief
-			// new Name("Laced Boots", ), // Briarpatch
-			new Name("Lattice Sandals", 35), // Bones of Ullr // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/veXnP72zTE
-			// new Name("Layered Gauntlets", ), // Aurseize
-			// new Name("Leather Buckler", ), // Dunkelhalt
-			// new Name("Leatherbound Hood", ), // Starkonja's Head
-			// new Name("Leather Vest", ), // Bristleboar
-			// new Name("Linen Wraps", ), // Blessed Bonds, Killjoy
-			// new Name("Lizardscale Boots", ), // Bushwhack
-			// new Name("Magus Tiara", ), // Indigon
-			// new Name("Mail Sabatons", ), // The Knight-errant
-			// new Name("Mail Vestments", ), // Icetomb
-			// new Name("Marabout Garb", ), // Sierran Inheritance
-			// new Name("Maraketh Cuirass", ), // Titanrot Cataphract
-			new Name("Martyr Crown", 10), // Veil of the Night // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgvaoXWwiV
-			// new Name("Moulded Mitts", ), // Atziri's Acuity, Hateforge
-			// new Name("Omen Crest Shield", ), // Mahuxotl's Machination, Rise of the Phoenix
-			// new Name("Ornate Buckler", ), // Calgyra's Arc
-			new Name("Ornate Gauntlets", 5 * PRICE_DIV), // Death Articulated // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82EZ6kRFJ
-			// new Name("Painted Tower Shield", ), // Wulfsbane
-			// new Name("Pathfinder Coat", ), // Ashrend
-			// new Name("Pauascale Gloves", ), // Nightscale
-			// new Name("Plate Gauntlets", ), // Valako's Vice
-			// new Name("Plated Buckler", ), // Rondel de Ezo
-			// new Name("Plated Raiment", ), // Vis Mortis
-			// new Name("Plated Vestments", 2), // Voll's Protector // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82nY0nRhJ
-			// new Name("Pilgrim Vestments", ), // Enfolding Dawn
-			new Name("Plumed Cap", 1.9 * PRICE_DIV), // Alpha's Howl // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/glZy2V95FQ
-			// new Name("Quilted Vest", ), // Foxshade
-			// new Name("Raider Plate", ), // The Road Warrior
-			// new Name("Rampart Tower Shield", ), // Lycosidae
-			// new Name("Rhoahide Coat", ), // Briskwrap
-			// new Name("Ridged Buckler", 0.5), // Kaltenhalt // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7ngKYPDRu5
-			// new Name("Ringmail Gauntlets", ), // Jarngreipr
-			// new Name("Riveted Mitts", ), // Treefingers
-			// new Name("Rogue Armour", ), // The Barrow Dweller
-			new Name("Rope Cuffs", 20), // Gravebind // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/2KmjGRe5Tk
-			// new Name("Rough Greaves", 0.5), // Legionstride
-			// new Name("Rusted Cuirass", ), // Bramblejack
-			// new Name("Rusted Greathelm", ), // Horns of Bynden, Wings of Caelyn
-			new Name("Sacred Focus", 13 * PRICE_DIV), // Rathpith Globe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og3Pv3RrcE
-			// new Name("Sacrificial Mantle", ), // Soul Mantle
-			new Name("Sacrificial Regalia", 99 * PRICE_DIV), // Atziri's Splendour // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/WvOLvPDVTm
-			// new Name("Scale Mail", ), // Doryani's Prototype
-			// new Name("Scalper's Jacket", ), // Zerphi's Serape
-			// new Name("Scout's Vest", ), // The Rat Cage
-			// new Name("Sectioned Bracers", ), // Idle Hands
-			// new Name("Secured Leggings", 1), // Wake of Destruction // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rP0YvmerHQ
-			// new Name("Serpentscale Coat", ), // Quatl's Molt
-			// new Name("Shabby Hood", ), // Innsmouth
-			// new Name("Shaman Mantle", ), // Husk of Dreams
-			// new Name("Shielded Helm", ), // The Vile Knight
-			// new Name("Shrouded Vest", ), // Sands of Silk
-			// new Name("Sigil Crest Shield", ), // Oaksworn
-			new Name("Silk Robe", 6000 * PRICE_DIV), // Temporalis >>> Cloak of Flame // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/jzJK09rSX
-			// new Name("Silk Slippers", 0.5), // Wondertrap
-			// new Name("Smuggler Coat", ), // Queen of the Forest
-			// new Name("Soldier Greathelm", ), // Ezomyte Peak
-			// new Name("Solid Mask", ), // The Three Dragons
-			// new Name("Sombre Gloves", ), // Candlemaker
-			// new Name("Spiked Buckler", ), // Silverthorne
-			// new Name("Spined Bracers", ), // Snakebite
-			// new Name("Spiral Wraps", 5), // Hand of Wisdom and Action // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/aLLVdmpKTe
-			// new Name("Spired Greathelm", ), // Thrillsteel
-			// new Name("Spiritbone Crown", ), // Keeper of the Arc
-			// new Name("Splintered Tower Shield", 0.5), // Dionadair
-			// new Name("Stacked Sabatons", ), // Obern's Bastion
-			// new Name("Steel Plate", 0.5), // Wandering Reliquary // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EBaEaMjKS5
-			// new Name("Stitched Gloves", ), // Doedre's Tenure
-			// new Name("Stone Greaves", ), // Birth of Fury
-			// new Name("Straw Sandals", ), // Luminous Pace
-			// new Name("Strider Vest", ), // Yriel's Fostering
-			// new Name("Studded Vest", ), // Dustbloom
-			// new Name("Suede Bracers", ), // Northpaw
-			// new Name("Tattered Robe", 8), // Ghostwrithe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Bg4jKppQt8
-			// new Name("Tempered Mitts", ), // Lochtonial Caress
-			// new Name("Threaded Shoes", ), // Ghostmarch
-			// new Name("Tideseer Mantle", ), // Waveshaper
-			// new Name("Titan Mitts", ), // Empire's Grasp
-			// new Name("Tonal Focus", ), // Serpent's Lesson
-			// new Name("Torn Gloves", ), // Painter's Servant
-			new Name("Tribal Mask", 34 * PRICE_DIV), // The Vertex >>> Glimpse of Chaos // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/ky9zpPB6C5 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Md39bG86iJ
-			// new Name("Trimmed Greaves", 7), // Trampletoe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/eRpnEnvgsL
-			// new Name("Twig Circlet", ), // Crown of Thorns
-			// new Name("Twig Focus", ), // Deathrattle
-			// new Name("Utility Wraps", ), // Thunderfist
-			// new Name("Vaal Cuirass", ), // Greed's Embrace
-			// new Name("Vaal Tower Shield", 0.5), // The Surrender // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/glZnv3j5UQ
-			// new Name("Vagabond Armour", ), // Irongrasp
-			// new Name("Velour Shoes", ), // Beetlebite
-			// new Name("Velvet Cap", ), // Heatshiver
-			// new Name("Veiled Mask", ), // Atsak's Sight
-			// new Name("Kalguuran Cuffs", ), // The Prisoner's Manacles
-			new Name("Vermeil Circlet", 35), // Crown of Eyes // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/JB363e5RFl
-			new Name("Viper Cap", 29), // Constricting Command // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/02Erldw7Fg
-			// new Name("Visored Helm", ), // Ironride
-			// new Name("Voodoo Focus", ), // Apep's Supremacy
-			// new Name("Votive Raiment", 1), // Tetzlapokal's Desire // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgG0YyknCV
-			// new Name("Warrior Greathelm", ), // Corona of the Red Sun
-			// new Name("Waxed Jacket", ), // Gloomform
-			// new Name("Wayfarer Jacket", ), // The Dancing Mirage
-			// new Name("Wicker Tiara", 0.5), // The Devouring Diadem
-			// new Name("Wooden Buckler", ), // Nocturne
-			new Name("Woven Focus", 0.5), // Threaded Light
-			// new Name("Wrapped Greathelm", ), // Black Sun Crest
-			// new Name("Wrapped Sandals", 5), // Wanderlust // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/jWYmbm3LtX
+			new Name("Adorned Coat", 14.7), // Hyrri's Ire
+			new Name("Aged Cuffs", 0.26), // Shackles of the Wretched
+			new Name("Altar Robe", 2), // The Covenant
+			new Name("Ancestral Mail", 1), // Lightning Coil
+			new Name("Anchorite Garb", 1), // Redflare Conduit
+			new Name("Ancient Leggings", 10), // Decree of Flight
+			new Name("Ancient Mail", 1), // Decree of Loyalty
+			new Name("Ancient Visor", 11.8), // Decree of Acuity
+			new Name("Antler Focus", 1), // Effigy of Cruelty
+			new Name("Arcane Raiment", 4), // Silks of Veneration
+			new Name("Array Buckler", 73.4), // Sunsplinter
+			new Name("Ascetic Garb", 2), // Sorrowshroud
+			new Name("Assassin Garb", 3), // Cospri's Will
+			new Name("Barricade Tower Shield", 1), // Window to Paradise
+			new Name("Beaded Circlet", 1), // Visage of Ayah
+			new Name("Blacksteel Tower Shield", 44), // Chernobog's Pillar
+			new Name("Blazon Crest Shield", 0.27), // Alkem Eira
+			new Name("Bold Sabatons", 1), // Duskblight
+			new Name("Bolstered Mitts", 1), // Dreadfist
+			new Name("Bone Raiment", 0.94), // Necromantle
+			new Name("Braced Sabatons", 1), // Darkray Vectors
+			new Name("Braced Tower Shield", 0.27), // Doomgate
+			new Name("Brimmed Helm", 73.4), // Greymake
+			new Name("Bronze Greaves", 1), // The Infinite Pursuit
+			new Name("Buckled Wraps", 1), // Killjoy
+			new Name("Burnished Gauntlets", 14.7), // Pledge of Absolution
+			new Name("Chain Mail", 0.26), // Coat of Red
+			new Name("Chain Tiara", 3 * PRICE_DIV), // Sandstorm Visage
+			new Name("Champion Cuirass", 4), // The Brass Dome
+			new Name("Chieftain Cuirass", 1), // The Leviathan
+			new Name("Cinched Boots", 2), // Atziri's Step
+			new Name("Cleric Vestments", 1), // The Mutable Star
+			new Name("Cloaked Mail", 1), // Pariah's Embrace
+			new Name("Closed Helm", 4), // Assailum, The Honoured Dead (2)
+			new Name("Conqueror Plate", 147), // Kaom's Heart
+			new Name("Corsair Cap", 1), // The Black Insignia
+			new Name("Corvus Mantle", 2), // Sacrosanctum
+			new Name("Covered Sabatons", 0.27), // Shankgonne
+			new Name("Covert Hood", 5), // Myris Uxor
+			new Name("Cowled Helm", 0.27), // The Smiling Knight
+			new Name("Crescent Targe", 0.26), // Feathered Fortress
+			new Name("Crucible Tower Shield", 308), // Svalinn
+			new Name("Crystal Focus", 0.26), // The Eternal Spark
+			new Name("Cultist Crown", 1), // Crown of the Pale King
+			new Name("Death Mask", 7.9), // Mind of the Council
+			new Name("Decorated Helm", 73.4), // The Bringer of Rain
+			new Name("Deified Crest Shield", 14.7), // Aegis Aurora
+			new Name("Destroyer Mitts", 2), // The Celestial Brace
+			new Name("Doubled Gauntlets", 3), // Deathblow
+			// new Name("Effigial Tower Shield", ), // The Wailing Wall // Doesn't drop
+			new Name("Elementalist Robe", 0.27), // Gloamgown
+			new Name("Elite Greathelm", 0.27), // Deidbell
+			new Name("Emblem Crest Shield", 1), // Saffell's Frame
+			new Name("Embossed Boots", 0.27), // Gamblesprint
+			new Name("Embroidered Gloves", 58.7), // Leopold's Applause
+			new Name("Engraved Bracers", 29.4), // Horror's Flight
+			new Name("Engraved Focus", 1), // Carrion Call
+			new Name("Explorer Armour", 3), // Belly of the Beast
+			new Name("Exquisite Vest", 1), // The Auspex
+			new Name("Face Mask", 1), // Mask of the Sanguimancer
+			new Name("Feathered Robe", 0.27), // Bitterbloom
+			new Name("Feathered Sandals", 10), // Windscream
+			new Name("Feathered Tiara", 1), // Mask of the Stitched Demon
+			new Name("Featherweight Boots", 294), // Seven-League Step
+			new Name("Felt Cap", 14), // Goldrim
+			new Name("Fierce Greathelm", 12), // Blood Price
+			new Name("Fine Bracers", 29.4), // Maligaro's Virtuosity
+			new Name("Firm Bracers", 1), // Grip of Winter
+			new Name("Frayed Shoes", 1), // Nightwalker
+			new Name("Full Plate", 0.26), // The Biting Gale
+			new Name("Fur Plate", 14.7), // Blackbraid
+			new Name("Furtive Wraps", 14.7), // Essentia Sanguis
+			new Name("Garment", 117), // Tabula Rasa, Skin of the Loyal (14.7)
+			new Name("Gauze Wraps", 5.9), // Plaguefinger
+			new Name("Gilded Vestments", 1), // Couture of Crimson
+			new Name("Glacial Fortress", 14.7), // Nightfall
+			new Name("Gladiator Armour", 0.27), // Daresso's Defiance
+			new Name("Gold Circlet", 1), // Atziri's Disdain
+			new Name("Goldcast Cuffs", 1), // Blueflame Bracers
+			// new Name("Golden Visage", ), // Demigod's Virtue // Doesn't drop
+			new Name("Goliath Greathelm", 10), // Abyssus
+			new Name("Grand Cuisses", 14.7), // Ab Aeterno
+			new Name("Grand Manchettes", PRICE_DIV), // Sine Aequo
+			new Name("Grand Regalia", 4 * PRICE_DIV), // Morior Invictus
+			new Name("Grand Visage", 4), // Solus Ipse
+			new Name("Guarded Helm", 1), // Erian's Cobble
+			new Name("Hardwood Targe", 1), // Arvil's Wheel
+			new Name("Havoc Raiment", 3), // Cloak of Defiance
+			new Name("Heavy Crown", 14.7), // Cornathaum
+			new Name("Heraldric Tower Shield", 7), // Redblade Banner
+			new Name("Hermit Garb", 1), // Apron of Emiran
+			new Name("Heroic Armour", 2), // The Coming Calamity
+			new Name("Hewn Mask", 0.27), // The Hollow Mask
+			new Name("Hexer's Robe", 1), // The Black Doubt
+			new Name("Hooded Mask", 1), // Leer Cast
+			new Name("Horned Crown", 0.27), // Bronzebeard
+			new Name("Hunter Hood", 14.7), // Elevore
+			new Name("Hunting Shoes", 1), // Powertread
+			new Name("Intricate Crest Shield", 88.1), // Prism Guardian
+			new Name("Intricate Gloves", 0.27), // Demon Stitcher
+			new Name("Iron Buckler", 1), // Bloodbarrier
+			new Name("Iron Crown", 9.9), // Crown of the Victor
+			new Name("Iron Cuirass", 1), // Edyrn's Tusks
+			new Name("Iron Greaves", 1), // Corpsewade
+			new Name("Jade Tiara", 2), // Scold's Bridle
+			new Name("Jewelled Gloves", 1), // Kitoko's Current
+			new Name("Jingling Crest Shield", 3), // Crest of Ardura
+			new Name("Kalguuran Cuffs", 1), // The Prisoner's Manacles
+			new Name("Keth Raiment", 0.27), // Prayers for Rain
+			new Name("Knight Armour", 117), // Irongrasp, Perfidy (10), Widow's Reign (1), The Sunken Vessel (0.26)
+			new Name("Lace Hood", 1), // Radiant Grief
+			new Name("Laced Boots", 1), // Briarpatch
+			new Name("Lamellar Mail", 26 * PRICE_DIV), // The Fallen Formation
+			new Name("Laminate Buckler", 0.26), // Stalwart Ode
+			new Name("Lattice Sandals", 14.7), // Bones of Ullr
+			new Name("Lavish Crown", 1.44 * PRICE_DIV), // The Hallowed Monarch
+			new Name("Layered Gauntlets", 2), // Aurseize
+			new Name("Leather Buckler", 0.27), // Dunkelhalt
+			new Name("Leatherbound Hood", 1), // Starkonja's Head
+			new Name("Leather Vest", 7 * PRICE_DIV), // The Wanderer, Bristleboar (0.27)
+			// new Name("Linen Wraps", ), // Blessed Bonds // Doesn't drop
+			new Name("Lizardscale Boots", 1), // Bushwhack
+			new Name("Magus Tiara", 3), // Indigon
+			new Name("Mail Sabatons", 0.27), // The Knight-errant
+			new Name("Mail Vestments", 1), // Icetomb
+			new Name("Maji Platemail", 3.37 * PRICE_DIV), // Pragmatism
+			new Name("Marabout Garb", 1), // Sierran Inheritance
+			new Name("Maraketh Cuirass", 0.27), // Titanrot Cataphract
+			new Name("Martyr Crown", 1), // Veil of the Night
+			new Name("Monument Greaves", 4), // Kaom's Roots
+			new Name("Moulded Mitts", 2 * PRICE_DIV), // Hateforge, Atziri's Acuity (8)
+			new Name("Omen Crest Shield", 1), // Rise of the Phoenix, Mahuxotl's Machination (1)
+			new Name("Ornate Buckler", 1), // Calgyra's Arc
+			new Name("Ornate Gauntlets", 2 * PRICE_DIV), // Death Articulated
+			new Name("Ornate Ringmail", 248), // Loreweave
+			new Name("Painted Tower Shield", 0.26), // Wulfsbane
+			new Name("Pathfinder Coat", 1), // Ashrend
+			new Name("Pauascale Gloves", 1), // Nightscale
+			// new Name("Pelage Targe", ), // Merit of Service // Doesn't drop
+			new Name("Plate Gauntlets", 1), // Valako's Vice
+			new Name("Plated Buckler", 0.26), // Rondel de Ezo
+			new Name("Plated Vestments", 1), // Voll's Protector
+			new Name("Pilgrim Vestments", 1), // Enfolding Dawn
+			new Name("Plumed Cap", 58.7), // Alpha's Howl
+			new Name("Primal Markings", 1.9), // Forgotten Warden
+			new Name("Quilted Vest", 1), // Foxshade
+			// new Name("Raider Plate", ), // The Road Warrior // Doesn't drop
+			new Name("Rampart Tower Shield", 1), // Lycosidae
+			new Name("Reckoner Jacket", 14.7), // Zerphi's Serape
+			new Name("Reefsteel Greaves", 0.27), // Torchoak Step
+			new Name("Revered Vestments", 1), // Geofri's Sanctuary, The Unleashed (1)
+			new Name("Rhoahide Coat", 0.27), // Briskwrap
+			new Name("Ridged Buckler", 0.26), // Kaltenhalt
+			new Name("Ringmail Gauntlets", 2), // Jarngreipr
+			new Name("Riveted Mitts", 29.4), // Treefingers
+			new Name("Rogue Armour", 0.27), // The Barrow Dweller
+			new Name("Rope Cuffs", 1.9), // Gravebind
+			new Name("Rough Greaves", 1), // Legionstride
+			new Name("Rusted Cuirass", 0.28), // Bramblejack
+			new Name("Rusted Greathelm", 1.1), // Horns of Brynden, Wings of Caelyn (1.1)
+			new Name("Sacred Focus", 1.5 * PRICE_DIV), // Rathpith Globe
+			new Name("Sacrificial Mantle", 0.94), // Soul Mantle
+			new Name("Sacrificial Regalia", 10.5), // Atziri's Splendour
+			new Name("Scale Mail", 2.1), // Doryani's Prototype
+			new Name("Scholar's Raiment", 1.1), // Vis Mortis
+			new Name("Scout's Vest", 0.94), // The Rat Cage
+			new Name("Sectioned Bracers", 0.94), // Idle Hands
+			new Name("Secured Leggings", 3.2), // Wake of Destruction
+			new Name("Serpentscale Coat", 1.1), // Quatl's Molt
+			new Name("Shabby Hood", 0.28), // Innsmouth
+			new Name("Shaded Mask", 4.2), // Fidelio
+			new Name("Shaman Mantle", 28.9), // Reverie
+			new Name("Shielded Helm", 0.88), // The Vile Knight
+			new Name("Shrouded Vest", 2.1), // Sands of Silk
+			new Name("Sigil Crest Shield", 0.28), // Oaksworn
+			new Name("Silk Robe", 2700 * PRICE_DIV), // Temporalis, Cloak of Flame (14.5)
+			new Name("Silk Slippers", 0.94), // Wondertrap
+			new Name("Smuggler Coat", 3.2), // Queen of the Forest
+			new Name("Soldier Greathelm", 0.28), // Ezomyte Peak
+			new Name("Solid Mask", 0.94), // The Three Dragons
+			new Name("Sombre Gloves", 14.5), // Candlemaker
+			new Name("Spiked Buckler", 0.28), // Silverthorne
+			new Name("Spined Bracers", 3.2), // Snakebite
+			new Name("Spiral Wraps", 28.9), // Hand of Wisdom and Action, Dreamer's Benediction (1.1)
+			new Name("Spired Greathelm", 43.3), // Thrillsteel
+			new Name("Spiritbone Crown", 3.2), // Keeper of the Arc
+			new Name("Splintered Tower Shield", 0.28), // Dionadair
+			new Name("Stacked Sabatons", 0.94), // Obern's Bastion
+			new Name("Steel Plate", 0.28), // Wandering Reliquary
+			new Name("Stitched Gloves", 0.94), // Doedre's Tenure
+			new Name("Stocky Mitts", 14.5), // Facebreaker
+			new Name("Stone Greaves", 1), // Birth of Fury
+			new Name("Straw Sandals", 0.94), // Luminous Pace
+			new Name("Strider Vest", 1.1), // Yriel's Fostering
+			new Name("Studded Boots", 14.5), // Thunderstep
+			new Name("Studded Vest", 0.28), // Dustbloom
+			new Name("Suede Bracers", 1.1), // Northpaw
+			new Name("Tattered Robe", 10.5), // Ghostwrithe
+			new Name("Tempered Mitts", 0.94), // Lochtonial Caress
+			new Name("Tenebrous Crown", 2.1), // Vestige of Darkness
+			new Name("Tethering Bands", 43 * PRICE_DIV), // The Master's Reach
+			new Name("Threaded Shoes", 1.1), // Beetlebite, Ghostmarch (1.1)
+			new Name("Tideseer Mantle", 0.94), // Waveshaper
+			new Name("Titan Mitts", 0.94), // Caged Mammoth, Empire's Grasp (0.94)
+			new Name("Tonal Focus", 0.94), // Serpent's Lesson
+			new Name("Torn Gloves", 0.94), // Painter's Servant
+			new Name("Tribal Mask", 9.19 * PRICE_DIV), // The Vertex, Glimpse of Chaos (1.1)
+			new Name("Trimmed Greaves", 28.9), // Trampletoe
+			new Name("Twig Circlet", 0.28), // Crown of Thorns
+			new Name("Twig Focus", 0.94), // Deathrattle
+			new Name("Utility Wraps", 3.2), // Thunderfist
+			new Name("Vaal Cuirass", 1.1), // Greed's Embrace
+			new Name("Vaal Tower Shield", 3.2), // The Surrender
+			new Name("Velvet Cap", 2.1), // Heatshiver
+			new Name("Veiled Mask", 0.94), // Atsak's Sight
+			new Name("Venerable Defender", 1.1), // Eyes of the Runefather
+			new Name("Vermeil Circlet", 72.3), // Crown of Eyes
+			new Name("Viper Cap", 26.2), // Constricting Command
+			new Name("Visored Helm", 1.1), // Ironride
+			new Name("Voodoo Focus", 1.1), // Apep's Supremacy
+			new Name("Votive Raiment", 1.1), // Tetzlapokal's Desire
+			new Name("Warrior Greathelm", 0.94), // Corona of the Red Sun
+			new Name("Waxed Jacket", 0.94), // Gloomform
+			new Name("Wayfarer Jacket", 0.94), // Vow of Naoma
+			new Name("Wicker Tiara", 0.28), // The Devouring Diadem
+			new Name("Wooden Buckler", 0.28), // Nocturne
+			new Name("Woven Focus", 0.94), // Threaded Light
+			new Name("Wrapped Greathelm", 0.94), // Black Sun Crest
+			new Name("Wrapped Sandals", 2.1), // Wanderlust
 
 			// Other
-			// new Name("Abyssal Signet", 0.5).special(), // Grip of Kulemak
-			// new Name("Amber Amulet", ), // Carnage Heart, Revered Resin, Xoph's Blood
-			// new Name("Amethyst Charm", 9), // Forsaken Bangle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/022Xl4gpFg
-			new Name("Amethyst Ring", 35), // Original Sin >>> Blackflame, Ming's Heart // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/8rnMPnLqcV
-			// new Name("Antidote Charm", ), // Arakaali's Gift
-			// new Name("Azure Amulet", ), // The Everlasting Gaze, Ungil's Harmony
-			new Name("Bloodstone Amulet", 70), // Yoke of Suffering >>> The Anvil // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/opRyVOQKil
-			// new Name("Blunt Quiver", ), // Rearguard
-			// new Name("Broadhead Quiver", ), // Asphyxia's Wrath
-			// new Name("Crimson Amulet", average(4, 0.5)), // Idol of Uldurn, Igniferis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJGkEwPWS0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/bGEYpyBKTL
-			// new Name("Double Belt", ), // Bijouborne
-			// new Name("Dousing Charm", ), // Beira's Anguish
-			// new Name("Emerald Ring", ), // Death Rush, Thief's Torment, Vigilant View
-			new Name("Fine Belt", average(100, 39)), // Darkness Enthroned > Shavronne's Satchel // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYM6P3QlcR https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeEMkr2HV
-			// new Name("Fire Quiver", 0.5), // Blackgleam
-			// new Name("Gargantuan Life Flask", ), // Blood of the Warrior
-			new Name("Gargantuan Mana Flask", 38), // Lavianga's Spirits // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgRneYdrSV
-			// new Name("Gold Amulet", ), // Eye of Chayula, Serpent's Egg
-			new Name("Gold Ring", average(0.95 * PRICE_DIV, 295)), // Ventor's Gamble > Andvarius >>> Perandus Seal // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og30dBXKHE https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EBr0d7kRS5
-			new Name("Golden Charm", 100 * PRICE_DIV), // Rite of Passage // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7JoJ8Prf5
-			// new Name("Grounding Charm", 1), // The Black Cat // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/8rL4pDJnIV
-			new Name("Heavy Belt", 50 * PRICE_DIV), // Headhunter >>> Waistgate, Zerphi's Genesis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/YpZdJDOOcY
-			// new Name("Iron Ring", ), // Blackheart, Icefang Orbit, Prized Pain, Venopuncture
-			new Name("Jade Amulet", average(PRICE_DIV, 250)), // Defiance of Destiny > Choir of the Storm >>> Surefooted Sigil // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/4mEV49rZI9 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Md3PE5QRiJ
-			// new Name("Lapis Amulet", ), // Ligurium Talisman, Stone of Lazhwar, The Pandemonius
-			new Name("Lazuli Ring", 180), // Seed of Cataclysm >>> Doedre's Damning, Glowswarm // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/opRyPbwqcl
-			// new Name("Linen Belt", ), // Keelhaul, Umbilicus Immortalis
-			// new Name("Long Belt", ), // Soul Tether
-			// new Name("Lunar Amulet", ), // Rondel of Fragility
-			// new Name("Mail Belt", ), // Coward's Legacy
-			// new Name("Ornate Belt", ), // Ryslatha's Coil
-			new Name("Pearl Ring", 45), // Snakepit >>> Evergrasping Ring, Heartbound Loop // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9RkG7vpFg
-			// new Name("Penetrating Quiver", ), // Drillneck
-			new Name("Plate Belt", 19), // Goregirdle // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/JB30qgYJhl
-			new Name("Primed Quiver", 299), // Cadiro's Gambit // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPeXJzXgfQ
-			// new Name("Prismatic Ring", ), // Gifts from Above
-			new Name("Rawhide Belt", 7), // Meginord's Girdle >>> Midnight Braid // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/X3QVd2gKsP
-			new Name("Ring", average(400, 95)), // Kalandra's Touch > Sekhema's Resolve // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/3wWVvDkf5 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Kll7zLMni5
-			// new Name("Ruby Charm", 0.5), // Ngamahu's Chosen
-			// new Name("Ruby Ring", ), // Blistering Bond, Cracklecreep
-			// new Name("Sacral Quiver", ), // The Lethal Draw
-			// new Name("Sapphire Charm", 0.5), // Breath of the Mountains
-			new Name("Sapphire Ring", 80), // Dream Fragments >>> Polcirkeln, Whisper of the Brotherhood // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/3qLR2MEdI5
-			new Name("Silver Charm", 150), // The Fall of the Axe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/7nLVBp8yC5
-			new Name("Solar Amulet", 200), // Fireflower >>> Beacon of Azis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/G65QoLe9cb
-			// new Name("Staunching Charm", 3), // Sanguis Heroum // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/V5P0d3YoTp
-			new Name("Stellar Amulet", average(125, 29)), // Astramentis > Strugglescream >>> Fixation of Yix, Hinekora's Sight // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/mkw8WVBBt6 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/6zzWMqGMIG
-			new Name("Stone Charm", 69), // For Utopia // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/V5eZr9D2hp
-			new Name("Thawing Charm", 32), // Nascent Hope // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9RkQRLWug
-			// new Name("Topaz Charm", 0.5), // Valako's Roar
-			// new Name("Topaz Ring", ), // Call of the Brotherhood, Levinstone, The Burrower
-			// new Name("Toxic Quiver", 0.5), // Murkshaft
-			new Name("Ultimate Life Flask", 68), // Olroth's Resolve // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbW4RVwas4
-			new Name("Ultimate Mana Flask", 29), // Melting Maelstrom // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbW4YkRKU4
-			new Name("Unset Ring", 530), // Bursting Decay // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ60wOEas7
-			new Name("Utility Belt", 95), // Ingenuity // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/rPRD9OmgHQ
-			// new Name("Visceral Quiver", ), // Beyond Reach
-			new Name("Wide Belt", 120 * PRICE_DIV), // The Gnashing Sash >>> Birthright Buckle, Byrnabas // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Klr09KoDc5
+			new Name("Abyssal Signet", 14.2).special(), // Grip of Kulemak
+			new Name("Amber Amulet", 56.8), // Xoph's Blood, Carnage Heart (5), Revered Resin (1)
+			new Name("Amethyst Charm", 13.9), // Forsaken Bangle
+			new Name("Amethyst Ring", 142), // Original Sin, Blackflame (28.4), Veilpiercer (2), Ming's Heart (1)
+			new Name("Anemic Flask", 1.74 * PRICE_DIV), // Cradle of Blood
+			new Name("Antidote Charm", 1), // Arakaali's Gift
+			new Name("Azure Amulet", 1), // The Everlasting Gaze, Ungil's Harmony (0.26)
+			new Name("Bloodstone Amulet", 28.4), // Yoke of Suffering, Dreadroar (1), The Anvil (1)
+			new Name("Blunt Quiver", 0.26), // Rearguard
+			new Name("Broadhead Quiver", 14.7), // Asphyxia's Wrath
+			new Name("Crimson Amulet", 1), // Idol of Uldurn, Igniferis (1)
+			new Name("Double Belt", 1), // Bijouborne
+			new Name("Dousing Charm", 5), // Beira's Anguish
+			new Name("Emerald Ring", 3), // Thief's Torment, Death Rush (1), Vigilant View (1)
+			new Name("Fine Belt", 3.9), // Shavronne's Satchel, Darkness Enthroned (1)
+			new Name("Fire Quiver", 0.26), // Blackgleam
+			new Name("Gargantuan Life Flask", 2), // Blood of the Warrior
+			new Name("Gargantuan Mana Flask", 319), // Lavianga's Spirits
+			new Name("Gold Amulet", 3.9), // Serpent's Egg, Bonemeld (1), Eye of Chayula (1)
+			new Name("Gold Ring", 59.5), // Ventor's Gamble, Andvarius (56.8), Perandus Seal (1)
+			new Name("Golden Charm", 163 * PRICE_DIV), // Rite of Passage
+			new Name("Grounding Charm", 5), // The Black Cat
+			new Name("Heavy Belt", 288 * PRICE_DIV), // Headhunter, Waistgate (1), Zerphi's Genesis (1)
+			new Name("Iron Ring", 3), // Blackheart, Prized Pain (2), Icefang Orbit (1), Venopuncture (1)
+			new Name("Jade Amulet", 85.1), // Defiance of Destiny, Surefooted Sigil (14.2), Choir of the Storm (3)
+			new Name("Lapis Amulet", 8.9), // The Pandemonius, Vile Communion (1), Ligurium Talisman (1), Stone of Lazhwar (1)
+			new Name("Lazuli Ring", 3), // Doedre's Damning, Seed of Cataclysm (2), Glowswarm (1)
+			new Name("Linen Belt", 1), // Keelhaul, Midnight Braid (1)
+			new Name("Loaded Belt", 3), // Belmund's Bandolier
+			new Name("Long Belt", 1), // Soul Tether
+			new Name("Lunar Amulet", 2), // Nighthowl, Rondel of Fragility (1)
+			new Name("Mail Belt", 14.2), // Coward's Legacy
+			new Name("Ornate Belt", 3), // Ryslatha's Coil, Siegebreaker (1)
+			new Name("Pearl Ring", 5), // Snakepit, Evergrasping Ring (1), Heartbound Loop (1)
+			new Name("Penetrating Quiver", 2), // Spinehail, Drillneck (1)
+			new Name("Plate Belt", 14.2), // Solerai's Radiance, Molten Tenet (5), Goregirdle (1)
+			new Name("Primed Quiver", 73.4), // Cadiro's Gambit
+			new Name("Prismatic Ring", 2.81 * PRICE_DIV), // The Taming, Gifts from Above (1)
+			new Name("Rawhide Belt", 1), // Meginord's Girdle, Umbilicus Immortalis (0.26)
+			new Name("Ring", 48.1 * PRICE_DIV), // Kalandra's Touch, Eshtera's Path (5 div), Safrin's Resolve (5 div), Zaida's Longevity (1 div)
+			new Name("Ruby Charm", 2), // Ngamahu's Chosen
+			new Name("Ruby Ring", 1), // Blistering Bond, Cracklecreep (1)
+			new Name("Sacral Quiver", 8.4), // The Lethal Draw
+			new Name("Sapphire Charm", 1), // Breath of the Mountains
+			new Name("Sapphire Ring", 141), // Dream Fragments, Polcirkeln (1), Whisper of the Brotherhood (1)
+			new Name("Scarlet Pendant", 3), // Reins of the Lord
+			new Name("Silver Charm", 1.58 * PRICE_DIV), // The Fall of the Axe
+			new Name("Solar Amulet", 56.8), // Fireflower, Immaculate Adherence (7.8), Beacon of Azis (1)
+			new Name("Staunching Charm", 3.9), // Sanguis Heroum
+			new Name("Stellar Amulet", 1.05 * PRICE_DIV), // Astramentis, Hinekora's Will (56.8), Fellflight (9), Strugglescream (8.8), Hinekora's Sight (5), Fixation of Yix (2)
+			new Name("Stone Charm", 171), // For Utopia
+			new Name("Thawing Charm", 41.8), // Nascent Hope
+			new Name("Topaz Charm", 1), // Valako's Roar
+			new Name("Topaz Ring", 2), // Levinstone, Call of the Brotherhood (1), The Burrower (1)
+			new Name("Toxic Quiver", 1.1), // Murkshaft
+			new Name("Transcendent Mana Flask", 83.7), // Uhtred's Chalice
+			new Name("Two-Stone Ring", 99.3), // Berek's Grip, Berek's Pass (28.4), Berek's Respite (28.4)
+			new Name("Ultimate Life Flask", 13.9), // Olroth's Resolve, Opportunity (9)
+			new Name("Ultimate Mana Flask", 27.9), // Melting Maelstrom
+			new Name("Unset Ring", 10 * PRICE_DIV), // Bursting Decay
+			new Name("Utility Belt", 454 * PRICE_DIV), // Mageblood, Ingenuity (2), Cat O' Nine Tails (1)
+			new Name("Veridical Chain", 14.2), // Eventide Petals
+			new Name("Visceral Quiver", 1.1), // Beyond Reach
+			new Name("Volant Quiver", 3.2), // The Thaumic Draw
+			new Name("Wide Belt", 274 * PRICE_DIV), // The Gnashing Sash, Byrnabas (28.4), Birthright Buckle (1)
 		).value(min, max);
 	}
 	static getChanceBases(min = undefined, max = undefined) {
 		return new NameManager(
-			new Name("Martyr Crown", 0.5), // Veil of the Night // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/YppKb6zbiY
-			new Name("Silver Charm", 0.5), // The Fall of the Axe // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/aLEkmEwBue
-			new Name("Viper Cap", 0.5), // Constricting Command // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/vW3XqKMfE
-			new Name("Wide Belt", 0.5), // The Gnashing Sash // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/EB3ebnXRT5 // NOTE may not be chanceable but people buy anyway
+			new Name("Tribal Mask", 0.26), // The Vertex // Trade site price for uncorrupted, not on poe.ninja
+			new Name("Wide Belt", 0.26), // The Gnashing Sash //NOTE May not be chanceable but people buy anyway // Trade site price for uncorrupted, not on poe.ninja
 
-			new Name("Heavy Belt", 6), // Headhunter // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82eQO8ZcJ
-			new Name("Tribal Mask", 19), // The Vertex // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJoO8KJJt0
+			new Name("Heavy Belt", 1), // Headhunter // Trade site price for uncorrupted, not on poe.ninja
+			new Name("Martyr Crown", 1), // Veil of the Night // Trade site price for uncorrupted, not on poe.ninja
+			new Name("Silver Charm", 1), // The Fall of the Axe // Trade site price for uncorrupted, not on poe.ninja
+			new Name("Viper Cap", 1), // Constricting Command // Trade site price for uncorrupted, not on poe.ninja
 		).value(min, max);
 	}
-	// Price of using Omen of the Ancients on normal belts to get Headhunter Heavy Belts
+	// Price of normal belts, for using Omen of the Ancients to get Headhunter
 	static getAncientsPrice() {
-		return 0.5;
+		return 1;
 	}
 	static getUniqueJewels(min = undefined, max = undefined) {
 		return new NameManager(
 			// https://poe2db.tw/Jewels#JewelsUnique
-			new Name("Diamond", average(800 * PRICE_DIV, 75 * PRICE_DIV, 55 * PRICE_DIV, 1650, 1.9 * PRICE_DIV, PRICE_DIV, 540)), // The Adorned, Flesh Crucible, Prism of Belief, Heart of the Well, From Nothing, Megalomaniac > Controlled Metamorphosis // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/XOn0XvWfP https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/bG2l9zbGcL https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/5gZY0LeUa https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/4nRMZwYC9 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/jz9Z63kHX https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/9GzvM5QIK https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/WXlMW2Dfm
-			new Name("Emerald", 6 * PRICE_DIV), // Grand Spectrum // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/5g4pVBeHa
-			new Name("Ruby", 290), // Grand Spectrum // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/XO04jD4sP
-			new Name("Sapphire", 11.5 * PRICE_DIV), // Grand Spectrum // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/E8YPeq0H5
-			new Name("Time-Lost Diamond", 95 * PRICE_DIV), // Against the Darkness // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/5zYWlwVta
-			new Name("Timeless Jewel", average(9 * PRICE_DIV, 390)), // Undying Hate > Heroic Tragery // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/vmmylRJFE https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/y4ja28qUR
+			new Name("Diamond", 29 * PRICE_DIV), // Pale Sovereign's Demand, Controlled Metamorphosis (1 div), Megalomaniac (1 div), The Adorned (290), Heart of the Well (287), Flesh Crucible (72.5), From Nothing (14.5), Prism of Belief (1)
+			new Name("Emerald", 4.59 * PRICE_DIV), // Grand Spectrum
+			new Name("Ruby", 38 * PRICE_DIV), // Grand Spectrum, Split Personality (6 div)
+			new Name("Sapphire", 439 * PRICE_DIV), // Voices, Grand Spectrum (13 div)
+			new Name("Time-Lost Diamond", 3.55 * PRICE_DIV), // Against the Darkness
+			new Name("Timeless Jewel", PRICE_DIV), // Undying Hate, Heroic Tragedy (145)
 		).value(min, max);
 	}
 	static getUniqueTablets(min = undefined, max = undefined) {
 		return new NameManager(
 			// https://poe2db.tw/us/Tablet#TabletUnique
-			new Name("Breach Tablet", 0.5), // Wraeclast Besieged // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/d82Eq8JoiJ
-			new Name("Delirium Tablet", 0.5), // Clear Skies // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ60oa6Bc7
-			new Name("Ritual Tablet", 9), // Freedom of Faith // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Og358r60tE
-			new Name("Irradiated Tablet", average(480, 59)), // Visions of Paradise > The Grand Project // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/pJVLnWjwH0 https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/yYjaDzorCR
-			new Name("Overseer Tablet", 10), // Season of the Hunt >>> Cruel Hegemony // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/q9b4ZrMltg https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/RJ6XBJMRI7
-			new Name("Abyss Tablet", 200), // Unforeseen Consequences // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/zbMajqnaI4
-
-			//TODO prices unknown
-			new Name("Expedition Tablet", PRICE_CHANCE), // Forgotten By Time // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/lgeWGJDpsV
-			new Name("Temple Tablet", PRICE_CHANCE),
+			new Name("Breach Tablet", 2), // Wraeclast Besieged
+			new Name("Delirium Tablet", 9.9), // Clear Skies
+			new Name("Ritual Tablet", 58.7), // Freedom of Faith
+			new Name("Irradiated Tablet", 6.22 * PRICE_DIV), // The Grand Project, Visions of Paradise (3 div), Anoint in Blood (147), Mastered Domain (4)
+			new Name("Overseer Tablet", 29.4), // Season of the Hunt, Cruel Hegemony (2)
+			new Name("Abyss Tablet", 279), // Unforeseen Consequences
+			// new Name("Expedition Tablet", ), // Forgotten By Time // Doesn't drop
 		).value(min, max);
 	}
 	static getUniqueRelics(min = undefined, max = undefined) {
 		return new NameManager(
 			// https://poe2db.tw/us/Relics#RelicsUnique_Unique
-			new Name("Amphora Relic", 0.5), // The Peacemaker's Draught
-			new Name("Vase Relic", 998), // The Desperate Alliance // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/Z6eZ7n5bHQ
-			new Name("Seal Relic", 0.5), // The Changing Seasons
-			new Name("Tapestry Relic", 0.5), // The Burden of Leadership
-			new Name("Incense Relic", 5800 * PRICE_DIV), // The Last Flame // https://www.pathofexile.com/trade2/search/poe2/Fate%20of%20the%20Vaal/dGjnwQPfJ
+			new Name("Amphora Relic", 1), // The Peacemaker's Draught
+			new Name("Vase Relic", 3 * PRICE_DIV), // The Desperate Alliance
+			new Name("Seal Relic", 2.9), // The Changing Seasons
+			new Name("Tapestry Relic", 1), // The Burden of Leadership
+			new Name("Incense Relic", 2440 * PRICE_DIV), // The Last Flame
+			// new Name("Coffer Relic", ), // The Remembered Tales // Doesn't drop
 		).value(min, max);
 	}
 

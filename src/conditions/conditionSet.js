@@ -237,7 +237,7 @@ export class ConditionSet {
 			// "Persuasive", // 65-74, IL46
 			// "Motivating", // 75-84, IL60
 			// "Inspirational", // 90-104, IL70
-			"Empowering", // 105-119, IL82 //NOTE is also T4 ele damage on quarterstaves
+			"Empowering", // 105-119, IL82 //NOTE Is also T4 ele damage on quarterstaves
 			////
 
 			//// x% increased Spirit
@@ -383,7 +383,7 @@ export class ConditionSet {
 			// "of Anarchy", // 2, IL2
 			// "of Turmoil", // 3, IL18
 			// "of Ruin", // 4, IL36
-			// "of Havoc", // 5-6, IL55 //NOTE is also T5 crit chance on bows
+			// "of Havoc", // 5-6, IL55 //NOTE Is also T5 crit chance on bows
 			"of Armageddon", // 7, IL81
 			////
 

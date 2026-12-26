@@ -279,7 +279,7 @@ function otherArmour(filter) {
 	});
 }
 
-//TODO mark specific uncommons as class() once decided
+//TODO Mark specific uncommons as class() once decided
 function classUncommon(filter) {
 	filter.comment("Normal class uncommons");
 	filter.multiBlock((c) => {
