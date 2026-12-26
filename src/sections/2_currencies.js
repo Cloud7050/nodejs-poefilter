@@ -102,7 +102,7 @@ function gold(filter) {
 		});
 	}
 
-	for (let level = LEVEL_ENDGAME; level >= LEVEL_MAP; level -= LEVEL_GOLD_HOP) {
+	for (let level = LEVEL_ENDGAME; level > LEVEL_MAP; level -= LEVEL_GOLD_HOP) {
 		perLevel(
 			level,
 			range(LEVEL_MAP, LEVEL_ENDGAME, MAP_1, ENDGAME_1, level),
