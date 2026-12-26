@@ -8,6 +8,8 @@ import { EffectSet } from "../effects/effectSet.js";
 
 // Stop filter here; never hide these. Then need not account for them when hiding
 export function sectionWhitelist(filter, isGoldRares) {
+	filter.header(9, "WHITELIST");
+
 	leveling(filter);
 
 	chance(filter);
@@ -22,7 +24,7 @@ export function sectionWhitelist(filter, isGoldRares) {
 }
 
 function leveling(filter) {
-	// Fodder for salvage/disenchant
+	filter.comment("Leveling: Whitelist fodder for salvage/disenchant");
 	filter.multiWhitelist((c) => { // Sockets
 		c.areaLevel = new Comparison(LEVEL_T15, OPERATOR.LT);
 		c.hasSockets(1);
@@ -34,7 +36,7 @@ function leveling(filter) {
 		c.rarity = new Comparison(RARITY.UNIQUE);
 	});
 
-	// Allow any corrupts
+	filter.comment("Leveling: Whitelist any corrupted");
 	filter.multiWhitelist((c) => {
 		c.areaLevel = new Comparison(LEVEL_T15, OPERATOR.LT);
 		c.isCorrupted = true;
@@ -43,6 +45,7 @@ function leveling(filter) {
 
 // Chance bases
 function chance(filter) {
+	filter.comment("Whitelist chance bases");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.names = new Comparison(NameManager.getChanceBases(VALUE_BAD).value(min, max));
 		c.rarity = new Comparison(RARITY.NORMAL);
@@ -52,6 +55,7 @@ function chance(filter) {
 	});
 }
 function ancients(filter) {
+	filter.comment("Whitelist Omen of the Ancients bases");
 	let price = NameManager.getAncientsPrice();
 	if (price < VALUE_BAD) return;
 
@@ -66,8 +70,8 @@ function ancients(filter) {
 	});
 }
 
-// Drops from specific content
 function special(filter) {
+	filter.comment("Whitelist drops from specific content");
 	filter.multiWhitelist((c) => {
 		c.names = new Comparison(NameManager.getGear().isSpecial());
 		c.ilvl = new Comparison(LEVEL_BIS_LAKE, OPERATOR.GTE);
@@ -78,7 +82,7 @@ function special(filter) {
 }
 
 function other(filter) {
-	// High tier
+	filter.comment("Whitelist high tier");
 	filter.multiWhitelist((c) => {
 		c.names = new Comparison(NameManager.getGear(null, VALUE_BAD));
 		c.isMaxTier();
@@ -87,34 +91,26 @@ function other(filter) {
 
 // Whitelist logic for items from outline section
 function outline(filter) {
-	// Corrupted (or possibly exceptional)
-	filter.multiWhitelist((c) => { // Quality charm
-		c.categories(CATEGORY.CHARM);
-		c.hasQuality();
-	}, (c) => { // Excess quality
-		c.hasQuality(21);
-	}, (c) => { // Extra sockets
-		c.categories(CATEGORY.SOCKET_ONE);
-		c.hasSockets(2);
-	}, (c) => { // Extra sockets
-		c.categories(CATEGORY.SOCKET_TWO);
-		c.hasSockets(3);
-	});
-
-	// Corrupted
-	filter.multiWhitelist((c) => { // Enchanted rare with at least 4 mods
-		c.rarity = new Comparison(RARITY.RARE);
-		c.hasEnchant();
-		c.hasModCount(4, OPERATOR.GTE);
-	}, (c) => { // Enchanted unique
-		c.rarity = new Comparison(RARITY.UNIQUE);
-		c.hasEnchant();
-	}, (c) => { // Corrupted unique (potentially sanctified)
+	filter.comment("Whitelist corrupted");
+	filter.multiWhitelist((c) => { // Unique potentially sanctified by corruption
 		c.rarity = new Comparison(RARITY.UNIQUE);
 		c.isCorrupted = true;
 	});
 
-	// Incursion
+	filter.comment("Whitelist enchanted");
+	filter.multiWhitelist((c) => { // Potentially instilled amulet
+		c.categories(CATEGORY.AMULET);
+		c.isEnchanted = true;
+	}, (c) => { // Corruption enchanted rare with at least 4 mods
+		c.rarity = new Comparison(RARITY.RARE);
+		c.isEnchanted = true;
+		c.hasModCount(4, OPERATOR.GTE);
+	}, (c) => { // Corruption enchanted unique
+		c.rarity = new Comparison(RARITY.UNIQUE);
+		c.isEnchanted = true;
+	});
+
+	filter.comment("Whitelist incursion corruptions");
 	filter.multiWhitelist((c) => {
 		c.isCorruptedTwice = true;
 	}, (c) => {
@@ -123,7 +119,7 @@ function outline(filter) {
 
 	// BiS ilvl works via explicit blacklist in hides section, alongside specific sizing in rarity section
 
-	// Good mods
+	filter.comment("Whitelist good mods");
 	filter.multiWhitelist((c) => {
 		c.categories(CATEGORY.MAIN);
 		c.names = new Comparison(NameManager.getGear(c, VALUE_BAD));
@@ -141,9 +137,27 @@ function outline(filter) {
 		c.names = new Comparison(NameManager.getGear(c, VALUE_BAD));
 		c.goodModUncommon(true);
 	});
+
+	filter.comment("Whitelist any exceptional-like, charm with quality");
+	filter.multiWhitelist((c) => { // Charm with quality
+		c.categories(CATEGORY.CHARM);
+		c.hasQuality();
+	}, (c) => { // Excess quality
+		c.hasQuality(21);
+	}, (c) => { // Extra sockets
+		c.categories(CATEGORY.GEAR_UNCOMMON);
+		c.hasSockets(1);
+	}, (c) => { // Extra sockets
+		c.categories(CATEGORY.SOCKET_ONE);
+		c.hasSockets(2);
+	}, (c) => { // Extra sockets
+		c.categories(CATEGORY.SOCKET_TWO);
+		c.hasSockets(3);
+	});
 }
 
 function goldRares(filter) {
+	filter.comment("Whitelist gold rares");
 	filter.multiWhitelist((c) => {
 		c.rarity = new Comparison(RARITY.RARE);
 		c.categories(

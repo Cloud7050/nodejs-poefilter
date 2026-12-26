@@ -118,12 +118,6 @@ export class ConditionSet {
 		return this;
 	}
 
-	hasEnchant() {
-		this.isCorrupted = true;
-		this.isEnchanted = true;
-		return this;
-	}
-
 	// onlyEnergyShield() {
 	// 	this.energyShield = new Comparison(0, OPERATOR.GT);
 	// 	this.armour = new Comparison(0);

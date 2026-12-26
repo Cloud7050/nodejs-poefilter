@@ -4,14 +4,16 @@ import { NameManager } from "../conditions/nameManager.js";
 import { PAIR_GEM } from "../constants.js";
 import { EffectSet } from "../effects/effectSet.js";
 
-//TODO continue comments for sections
 export function sectionGems(filter) {
+	filter.header(4, "GEMS");
+
 	uncut(filter);
 	lineage(filter);
 	cut(filter);
 }
 
 function uncut(filter) {
+	filter.comment("Uncut gems");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.UNCUT);
 		c.names = new Comparison(NameManager.getUncut(min, max));
@@ -21,6 +23,7 @@ function uncut(filter) {
 }
 
 function lineage(filter) {
+	filter.comment("Lineage gems");
 	filter.priceBlocks((c, e, min, max, effect) => {
 		c.categories(CATEGORY.GEM);
 		c.names = new Comparison(NameManager.getLineage(min, max));
@@ -30,7 +33,7 @@ function lineage(filter) {
 }
 
 function cut(filter) {
-	// BASE
+	filter.comment("Base gem style");
 	filter.block((c, e) => {
 		c.categories(CATEGORY.GEM);
 

@@ -6,13 +6,18 @@ import { OPERATOR } from "../conditions/operator.js";
 import { LEVEL_MAP, LEVEL_NEW, LEVEL_OK, VALUE_BAD } from "../constants.js";
 
 export function sectionHides(filter) {
-	leveling(filter);
+	filter.header(10, "HIDES");
 
-	other(filter);
-	belts(filter);
+	// leveling(filter);
+
+	// other(filter);
+	// belts(filter);
+	// misc(filter);
 }
 
 function leveling(filter) {
+	filter.comment(`Hide leveling`);
+
 	// All gear
 	let gearNames = NameManager.getGear(CATEGORY.GEAR.subtract(CATEGORY.FLASK));
 	let gearLevels = gearNames.getLevelBreakpoints();
@@ -46,7 +51,8 @@ function leveling(filter) {
 }
 
 function other(filter) {
-	// Other common gear
+	filter.comment("Hide some other gear");
+
 	filter.multiHide((c) => { // Low ilvl normal/magic other weapons
 		c.categories(CATEGORY.WEAPON_OTHER);
 		c.rarity = new Comparison([RARITY.NORMAL, RARITY.MAGIC]);
@@ -69,30 +75,32 @@ function other(filter) {
 		c.rarity = new Comparison(RARITY.RARE);
 		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
 	});
+}
 
-	// Remaining corrupts
+function belts(filter) {
+	filter.comment("Hide some belts");
+	filter.multiHide((c) => { // Lower ilvl belts
+		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
+		c.categories(CATEGORY.BELT);
+		c.rarity = new Comparison(RARITY.RARE);
+		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
+	});
+}
+
+function misc(filter) {
+	filter.comment("Hide remaining corrupts");
 	filter.multiHide((c) => {
 		c.rarity = new Comparison(RARITY.UNIQUE, OPERATOR.LT);
 		c.isCorrupted = true;
 	});
 
-	// Trash uniques
+	filter.comment("Hide trash uniques");
 	filter.multiHide((c) => {
 		c.names = new Comparison(new NameManager(
 			NameManager.getUniques(null, VALUE_BAD),
 			NameManager.getUniqueRelics(null, VALUE_BAD)
 		));
 		c.rarity = new Comparison(RARITY.UNIQUE);
-	});
-}
-
-function belts(filter) {
-	// Other common gear
-	filter.multiHide((c) => { // Lower ilvl belts
-		c.areaLevel = new Comparison(LEVEL_MAP, OPERATOR.GTE); // Start hiding fodder rares in maps
-		c.categories(CATEGORY.BELT);
-		c.rarity = new Comparison(RARITY.RARE);
-		c.ilvl = new Comparison(LEVEL_OK, OPERATOR.LT);
 	});
 }
 

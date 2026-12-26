@@ -7,6 +7,8 @@ import { LEVEL_BIS_FLASK, PAIR_GEAR, PAIR_JEWEL, PAIR_MAP1, PAIR_MAPLIKE, SIZE_J
 import { EffectSet } from "../effects/effectSet.js";
 
 export function sectionRarity(filter) {
+	filter.header(7, "RARITY");
+
 	reset(filter);
 
 	classWeapons(filter);
@@ -23,7 +25,7 @@ export function sectionRarity(filter) {
 }
 
 function reset(filter) {
-	// Normal
+	filter.comment("Base normal gear style");
 	filter.block((c, e) => {
 		c.continue();
 		c.categories(CATEGORY.GEAR);
@@ -32,7 +34,7 @@ function reset(filter) {
 		e.colourWisdom(PAIR_GEAR).size(SIZE_NORMAL);
 	});
 
-	// Magic
+	filter.comment("Base magic gear style");
 	filter.block((c, e) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.GEAR);
@@ -50,7 +52,7 @@ function reset(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 1);
 	});
 
-	// Rare
+	filter.comment("Base rare gear style");
 	filter.block((c, e) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.GEAR);
@@ -68,7 +70,7 @@ function reset(filter) {
 		e.colourExalt(PAIR_GEAR).sizeCapped(SIZE_RARE + 1);
 	});
 
-	// Unique
+	filter.comment("Base unique gear style");
 	filter.block((c, e) => {
 		c.continue();
 		c.categories(CATEGORY.GEAR);
@@ -87,7 +89,7 @@ function reset(filter) {
 }
 
 function classWeapons(filter) {
-	// Normal
+	filter.comment("Normal class weapons");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.WEAPON_CLASS);
@@ -96,7 +98,7 @@ function classWeapons(filter) {
 		e.colourWisdom(PAIR_GEAR).sizeCapped(SIZE_NORMAL + 1);
 	});
 
-	// Magic
+	filter.comment("Magic class weapons");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.WEAPON_CLASS);
@@ -125,7 +127,7 @@ function classWeapons(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 2);
 	});
 
-	// Rare
+	filter.comment("Rare class weapons");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.WEAPON_CLASS);
@@ -156,7 +158,7 @@ function classWeapons(filter) {
 }
 
 function otherWeapons(filter) {
-	// Magic
+	filter.comment("Magic other weapons");
 	filter.multiBlock((c) => { // Good mod (other mainhand)
 		c.continue();
 		c.categories(CATEGORY.MAIN_OTHER);
@@ -171,7 +173,7 @@ function otherWeapons(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 1);
 	});
 
-	// Rare
+	filter.comment("Rare other weapons");
 	filter.multiBlock((c) => { // Good mod (other mainhand)
 		c.continue();
 		c.categories(CATEGORY.MAIN_OTHER);
@@ -188,7 +190,7 @@ function otherWeapons(filter) {
 }
 
 function classArmour(filter) {
-	// Normal
+	filter.comment("Normal class armour");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.ARMOUR);
@@ -198,7 +200,7 @@ function classArmour(filter) {
 		e.colourWisdom(PAIR_GEAR).sizeCapped(SIZE_NORMAL + 1);
 	});
 
-	// Magic
+	filter.comment("Magic class armour");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.ARMOUR);
@@ -225,7 +227,7 @@ function classArmour(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 2);
 	});
 
-	// Rare
+	filter.comment("Rare class armour");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.ARMOUR);
@@ -254,7 +256,7 @@ function classArmour(filter) {
 }
 
 function otherArmour(filter) {
-	// Magic
+	filter.comment("Magic other armour");
 	filter.multiBlock((c) => { // Good mod (other)
 		c.continue();
 		c.categories(CATEGORY.ARMOUR);
@@ -265,7 +267,7 @@ function otherArmour(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 1);
 	});
 
-	// Rare
+	filter.comment("Rare other armour");
 	filter.multiBlock((c) => { // Good mod (other)
 		c.continue();
 		c.categories(CATEGORY.ARMOUR);
@@ -279,7 +281,7 @@ function otherArmour(filter) {
 
 //TODO mark specific uncommons as class() once decided
 function classUncommon(filter) {
-	// Normal
+	filter.comment("Normal class uncommons");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.GEAR_UNCOMMON);
@@ -299,7 +301,7 @@ function classUncommon(filter) {
 		e.colourWisdom(PAIR_GEAR).sizeChance();
 	});
 
-	// Magic
+	filter.comment("Magic class uncommons");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.GEAR_UNCOMMON);
@@ -336,7 +338,7 @@ function classUncommon(filter) {
 		e.colourAugment(PAIR_GEAR).sizeChance();
 	});
 
-	// Rare
+	filter.comment("Rare class uncommons");
 	filter.multiBlock((c) => { // Low tier
 		c.continue();
 		c.categories(CATEGORY.GEAR_UNCOMMON);
@@ -365,7 +367,7 @@ function classUncommon(filter) {
 }
 
 function otherUncommon(filter) {
-	// Magic
+	filter.comment("Magic other uncommons");
 	filter.multiBlock((c) => { // Good mod (other)
 		c.continue();
 		c.categories(CATEGORY.GEAR_UNCOMMON);
@@ -376,7 +378,7 @@ function otherUncommon(filter) {
 		e.colourAugment(PAIR_GEAR).sizeCapped(SIZE_MAGIC + 1);
 	});
 
-	// Rare
+	filter.comment("Rare other uncommons");
 	filter.multiBlock((c) => { // Good mod (other)
 		c.continue();
 		c.categories(CATEGORY.GEAR_UNCOMMON);
@@ -389,6 +391,8 @@ function otherUncommon(filter) {
 }
 
 function jewels(filter) {
+	filter.comment("Jewels");
+
 	filter.block((c, e) => {
 		c.continue();
 		c.categories(CATEGORY.JEWEL);
@@ -416,6 +420,8 @@ function jewels(filter) {
 }
 
 function waystones(filter) {
+	filter.comment("Waystones");
+
 	filter.block((c, e) => {
 		c.continue();
 		c.categories(CATEGORY.WAYSTONE);
@@ -442,6 +448,8 @@ function waystones(filter) {
 }
 
 function tablets(filter) {
+	filter.comment("Tablets");
+
 	filter.block((c, e) => {
 		c.continue();
 		c.categories(CATEGORY.TABLET);
@@ -477,6 +485,8 @@ function tablets(filter) {
 }
 
 function relics(filter) {
+	filter.comment("Relics");
+
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.RELIC);

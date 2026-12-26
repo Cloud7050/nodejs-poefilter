@@ -8,8 +8,11 @@ import { EffectSet } from "../effects/effectSet.js";
 
 // Overwrite outlines. Lowest priority first as they can get overwritten below
 export function sectionOutlines(filter) {
+	filter.header(8, "OUTLINES");
+
 	quality(filter);
 	corrupted(filter);
+	enchanted(filter);
 	incursion(filter);
 	bis(filter);
 	goodMods(filter);
@@ -17,6 +20,7 @@ export function sectionOutlines(filter) {
 }
 
 function quality(filter) {
+	filter.comment("Outline quality");
 	filter.block((c, e) => {
 		c.continue();
 		c.hasQuality();
@@ -26,21 +30,28 @@ function quality(filter) {
 }
 
 function corrupted(filter) {
+	filter.comment("Outline corrupted");
 	filter.block((c, e) => {
 		c.continue();
 		c.isCorrupted = true;
 
 		e.outlineColour = Colour.CORRUPTED;
 	});
+}
+
+// Corruption enchants, instils
+function enchanted(filter) {
+	filter.comment("Outline enchanted");
 	filter.block((c, e) => {
 		c.continue();
-		c.hasEnchant();
+		c.isEnchanted = true;
 
 		e.outlineColour = Colour.CHAOS;
 	});
 }
 
 function incursion(filter) {
+	filter.comment("Outline incursion corruptions");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.isCorruptedTwice = true;
@@ -52,8 +63,8 @@ function incursion(filter) {
 	});
 }
 
-// BiS ilvl
 function bis(filter) {
+	filter.comment("Outline BiS ilvl");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.GEAR_COMMON.subtract(CATEGORY.WAND, CATEGORY.STAFF), CATEGORY.JEWELLERY, CATEGORY.BELT);
@@ -75,8 +86,8 @@ function bis(filter) {
 	});
 }
 
-// Good mods
 function goodMods(filter) {
+	filter.comment("Outline good mods");
 	filter.multiBlock((c) => {
 		c.continue();
 		c.categories(CATEGORY.MAIN);
@@ -98,12 +109,13 @@ function goodMods(filter) {
 	});
 }
 
-// Exceptional, or quality charm
 function exceptional(filter) {
-	// When both exceptional and corrupted, only outlines when sure it has exceptional-only stats,
-	// else it retains the corrupted outline from above
+	// When exceptional-like and corrupted, only outlines when pretty sure it is actually
+	// exceptional and not just caused by corruption. If unsure, retains the corrupted outline from
+	// above.
 
 	function perRarity(rarity, colourIndex) {
+		filter.comment(`Outline exceptional, charm with quality (${rarity.toLowerCase()})`);
 		filter.multiBlock((c) => {
 			c.continue();
 			c.categories(CATEGORY.CHARM);
@@ -119,7 +131,8 @@ function exceptional(filter) {
 			c.continue();
 			c.rarity = new Comparison(rarity);
 			c.hasQuality(21);
-			c.hasEnchant();
+			c.isCorrupted = true;
+			c.isEnchanted = true;
 		}, (c) => {
 			c.continue();
 			c.rarity = new Comparison(rarity);
@@ -135,7 +148,8 @@ function exceptional(filter) {
 			c.categories(CATEGORY.GEAR_UNCOMMON);
 			c.rarity = new Comparison(rarity);
 			c.hasSockets(1);
-			c.hasEnchant();
+			c.isCorrupted = true;
+			c.isEnchanted = true;
 		}, (c) => {
 			c.continue();
 			c.categories(CATEGORY.SOCKET_ONE);
@@ -147,7 +161,8 @@ function exceptional(filter) {
 			c.categories(CATEGORY.SOCKET_ONE);
 			c.rarity = new Comparison(rarity);
 			c.hasSockets(2);
-			c.hasEnchant();
+			c.isCorrupted = true;
+			c.isEnchanted = true;
 		}, (c) => {
 			c.continue();
 			c.categories(CATEGORY.SOCKET_TWO);
@@ -159,7 +174,8 @@ function exceptional(filter) {
 			c.categories(CATEGORY.SOCKET_TWO);
 			c.rarity = new Comparison(rarity);
 			c.hasSockets(3);
-			c.hasEnchant();
+			c.isCorrupted = true;
+			c.isEnchanted = true;
 		}, (e) => {
 			e.colour(colourIndex, PAIR_GEAR, true);
 			e.sizeChance();
