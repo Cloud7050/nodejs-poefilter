@@ -538,39 +538,36 @@ export class NameManager {
 			else categories = cOrStringList.category.value;
 		}
 
+		// BiS ilvl base prices
 		let nameManager = new NameManager(
-			//TODO All prices here are still old, some are estimates or defaults
-
 			// https://poe2db.tw/us/Sceptres#SceptresItem
-			new Name("Omen Sceptre", 5, CATEGORY.SCEPTRE, 16), // Malice
-			new Name("Wrath Sceptre", 5, CATEGORY.SCEPTRE, 49), // Fulmination
+			new Name("Stoic Sceptre", 9, CATEGORY.SCEPTRE, 6), // Discipline
+			new Name("Shrine Sceptre", 9, CATEGORY.SCEPTRE, 26), // Purity of Fire/Ice/Lightning
 
-			new Name("Stoic Sceptre", 10, CATEGORY.SCEPTRE, 6), // Discipline
-			new Name("Shrine Sceptre", 10, CATEGORY.SCEPTRE, 26), // Purity of Fire/Ice/Lightning
-			new Name("Rattling Sceptre", 20, CATEGORY.SCEPTRE, 0), // Skeletal Warrior
+			new Name("Rattling Sceptre", 10, CATEGORY.SCEPTRE, 0), // Skeletal Warrior
+			new Name("Wrath Sceptre", 10, CATEGORY.SCEPTRE, 49), // Fulmination
+			new Name("Omen Sceptre", 14.7, CATEGORY.SCEPTRE, 16), // Malice
 
 			// https://poe2db.tw/us/Wands#WandsItem
-			new Name("Bone Wand", 5, CATEGORY.WAND, 2), // Bone Blast
-			new Name("Attuned Wand", 5, CATEGORY.WAND, 2), // Mana Drain
-			new Name("Withered Wand", 5, CATEGORY.WAND, 6), // Chaos Bolt
-			new Name("Siphoning Wand", 5, CATEGORY.WAND, 11), // Power Siphon
-			new Name("Volatile Wand", 5, CATEGORY.WAND, 16), // Volatile Dead
-			new Name("Galvanic Wand", 5, CATEGORY.WAND, 25), // Galvanic Field
-
-			new Name("Dueling Wand", 10, CATEGORY.SCEPTRE, 65), // Spellslinger
+			new Name("Withered Wand", 1, CATEGORY.WAND, 6), // Chaos Bolt
+			new Name("Galvanic Wand", 1, CATEGORY.WAND, 25), // Galvanic Field
+			new Name("Bone Wand", 2, CATEGORY.WAND, 2), // Bone Blast
+			new Name("Siphoning Wand", 2, CATEGORY.WAND, 11), // Power Siphon
+			new Name("Volatile Wand", 2, CATEGORY.WAND, 16), // Volatile Dead
+			new Name("Attuned Wand", 2.5, CATEGORY.WAND, 2), // Mana Drain
+			new Name("Dueling Wand", 9, CATEGORY.SCEPTRE, 65), // Spellslinger
 
 			// https://poe2db.tw/us/Staves#StavesItem
-			new Name("Gelid Staff", 5, CATEGORY.STAFF, 2), // Freezing Shards
-			new Name("Voltaic Staff", 5, CATEGORY.STAFF, 2), // Lightning Bolt
-			new Name("Pyrophyte Staff", 5, CATEGORY.STAFF, 16), // Solar Orb
-			new Name("Reaping Staff", 5, CATEGORY.STAFF, 38), // Reap
-			new Name("Roaring Staff", 5, CATEGORY.STAFF, 49), // Unleash
-			new Name("Paralysing Staff", 5, CATEGORY.STAFF, 52), // Enervating Nova
-			new Name("Sanctified Staff", 5, CATEGORY.STAFF, 56), // Consecrate
-
-			new Name("Ashen Staff", 10, CATEGORY.STAFF, 0), // Firebolt
-			new Name("Chiming Staff", 10, CATEGORY.STAFF, 25), // Sigil of Power
-			new Name("Reflecting Staff", 10, CATEGORY.STAFF, 70), // Mirror of Refraction //TODO Price unknown
+			new Name("Reflecting Staff", 1, CATEGORY.STAFF, 70), // Mirror of Refraction, only exists as a unique
+			new Name("Reaping Staff", 2, CATEGORY.STAFF, 38), // Reap
+			new Name("Roaring Staff", 2, CATEGORY.STAFF, 49), // Unleash
+			new Name("Sanctified Staff", 2, CATEGORY.STAFF, 56), // Consecrate
+			new Name("Pyrophyte Staff", 2.5, CATEGORY.STAFF, 16), // Solar Orb
+			new Name("Paralysing Staff", 2.5, CATEGORY.STAFF, 52), // Enervating Nova
+			new Name("Ashen Staff", 3, CATEGORY.STAFF, 0), // Firebolt
+			new Name("Gelid Staff", 3, CATEGORY.STAFF, 2), // Freezing Shards
+			new Name("Voltaic Staff", 3, CATEGORY.STAFF, 2), // Lightning Bolt
+			new Name("Chiming Staff", 3, CATEGORY.STAFF, 25), // Sigil of Power
 
 			// https://poe2db.tw/us/One_Hand_Maces#OneHandMacesItem
 			new Name("Wooden Club", 1, CATEGORY.ONE_HANDED_MACE, 0),
@@ -585,11 +582,12 @@ export class NameManager {
 			new Name("Jade Club", 1, CATEGORY.ONE_HANDED_MACE, 49),
 			new Name("Flanged Mace", 1, CATEGORY.ONE_HANDED_MACE, 67),
 			new Name("Crown Mace", 1, CATEGORY.ONE_HANDED_MACE, 72),
-			new Name("Molten Hammer", 5, CATEGORY.ONE_HANDED_MACE, 77), // 35.5-59 phys, 35.5-59 fire, 5% cc, x1.45
-			new Name("Akoyan Club", 5, CATEGORY.ONE_HANDED_MACE, 78), // 46-76 phys, 5% cc, x1.45, Always Hits
-			new Name("Strife Pick", 5, CATEGORY.ONE_HANDED_MACE, 78), // 49-66 phys, 7% cc, x1.45, +5–10% to Critical Damage Bonus
 			new Name("Marauding Mace", 5, CATEGORY.ONE_HANDED_MACE, 77), // 51-84 phys, 5% cc, x1.45
-			new Name("Fortified Hammer", 5, CATEGORY.ONE_HANDED_MACE, 79), // 60-73 phys, 5% cc, x1.4, 40% chance to Daze on Hit
+
+			new Name("Molten Hammer", 14.7, CATEGORY.ONE_HANDED_MACE, 77), // 35.5-59 phys, 35.5-59 fire, 5% cc, x1.45
+			new Name("Akoyan Club", 14.7, CATEGORY.ONE_HANDED_MACE, 78), // 46-76 phys, 5% cc, x1.45, Always Hits
+			new Name("Strife Pick", 14.7, CATEGORY.ONE_HANDED_MACE, 78), // 49-66 phys, 7% cc, x1.45, +5–10% to Critical Damage Bonus
+			new Name("Fortified Hammer", 14.7, CATEGORY.ONE_HANDED_MACE, 79), // 60-73 phys, 5% cc, x1.4, 40% chance to Daze on Hit
 
 			// https://poe2db.tw/us/Spears#SpearsItem
 			new Name("Hardwood Spear", 1, CATEGORY.SPEAR, 0),
@@ -604,15 +602,15 @@ export class NameManager {
 			new Name("Seaglass Spear", 1, CATEGORY.SPEAR, 51),
 			new Name("Helix Spear", 1, CATEGORY.SPEAR, 65),
 			new Name("Orichalcum Spear", 1, CATEGORY.SPEAR, 67),
-			new Name("Soaring Spear", 1, CATEGORY.SPEAR, 70), //TODO Price unknown
 			new Name("Pronged Spear", 1, CATEGORY.SPEAR, 72),
-			new Name("Guardian Spear", 1, CATEGORY.SPEAR, 75), // 38-79 phys, 5% cc, x1.55, Prevent +3—7% of Damage from Deflected Hits //TODO Price unknown
-			new Name("Stalking Spear", 5, CATEGORY.SPEAR, 77), // 47-79 phys, 5% cc, x1.55, 15–25% chance to Maim on Hit
-			new Name("Flying Spear", 5, CATEGORY.SPEAR, 78), // 46-77 phys, 5% cc, x1.6, 25–35% increased Projectile Speed with this Weapon
-			new Name("Akoyan Spear", 5, CATEGORY.SPEAR, 78), // 39-72 phys, 7% cc, x1.6
-			new Name("Grand Spear", 5, CATEGORY.SPEAR, 79), // 56-84 phys, 5% cc, x1.4, 25% increased Melee Strike Range with this weapon
+			new Name("Soaring Spear", 2, CATEGORY.SPEAR, 70),
+			new Name("Spiked Spear", 2, CATEGORY.SPEAR, 77), // 41-76 phys, 6% cc, x1.5, Bleeding you inflict deals Damage 10—20% faster
+			new Name("Flying Spear", 2, CATEGORY.SPEAR, 78), // 46-77 phys, 5% cc, x1.6, 25–35% increased Projectile Speed with this Weapon
+			new Name("Grand Spear", 2.5, CATEGORY.SPEAR, 79), // 56-84 phys, 5% cc, x1.4, 25% increased Melee Strike Range with this weapon
+			new Name("Guardian Spear", 3, CATEGORY.SPEAR, 75), // 38-79 phys, 5% cc, x1.55, Prevent +3—7% of Damage from Deflected Hits
+			new Name("Stalking Spear", 3, CATEGORY.SPEAR, 77), // 47-79 phys, 5% cc, x1.55, 15–25% chance to Maim on Hit
 
-			new Name("Spiked Spear", 10, CATEGORY.SPEAR, 77), // 41-76 phys, 6% cc, x1.5, Bleeding you inflict deals Damage 10—20% faster
+			new Name("Akoyan Spear", 12.4, CATEGORY.SPEAR, 78), // 39-72 phys, 7% cc, x1.6
 
 			// https://poe2db.tw/us/Bows#BowsItem
 			new Name("Crude Bow", 1, CATEGORY.BOW, 0),
@@ -627,12 +625,12 @@ export class NameManager {
 			new Name("Tribal Bow", 1, CATEGORY.BOW, 50),
 			new Name("Ironwood Shortbow", 1, CATEGORY.BOW, 67),
 			new Name("Cavalry Bow", 1, CATEGORY.BOW, 72),
-			new Name("Guardian Bow", 5, CATEGORY.BOW, 77), // 53-80 phys, x1.15, 20–30% chance to Chain an additional time
-			new Name("Fanatic Bow", 5, CATEGORY.BOW, 79), // 47-79 phys, 28-64 chaos, x1.2
+			new Name("Obliterator Bow", 3, CATEGORY.BOW, 78), // 62-115 phys, x1.15, 50% reduced Projectile Range
+			new Name("Gemini Bow", 4, CATEGORY.BOW, 78), // 39-72 phys, x1.15, +50% Surpassing chance to fire an additional Arrow
 
-			new Name("Warmonger Bow", 10, CATEGORY.BOW, 77), // 56-84 phys, x1.2
-			new Name("Obliterator Bow", 10, CATEGORY.BOW, 78), // 62-115 phys, x1.15, 50% reduced Projectile Range
-			new Name("Gemini Bow", 10, CATEGORY.BOW, 78), // 39-72 phys, x1.15, +50% Surpassing chance to fire an additional Arrow
+			new Name("Guardian Bow", 10, CATEGORY.BOW, 77), // 53-80 phys, x1.15, 20–30% chance to Chain an additional time
+			new Name("Fanatic Bow", 14.7, CATEGORY.BOW, 79), // 47-79 phys, 28-64 chaos, x1.2
+			new Name("Warmonger Bow", 27.2, CATEGORY.BOW, 77), // 56-84 phys, x1.2
 
 			// https://poe2db.tw/us/Crossbows#CrossbowsItem
 			new Name("Makeshift Crossbow", 1, CATEGORY.CROSSBOW, 0),
@@ -647,12 +645,12 @@ export class NameManager {
 			new Name("Piercing Crossbow", 1, CATEGORY.CROSSBOW, 50),
 			new Name("Stout Crossbow", 1, CATEGORY.CROSSBOW, 67),
 			new Name("Engraved Crossbow", 1, CATEGORY.CROSSBOW, 72),
-			new Name("Flexed Crossbow", 5, CATEGORY.CROSSBOW, 77), // 32-127 phys, 5% cc, x1.6, r0.85, 20–30% increased Bolt Speed
-			new Name("Elegant Crossbow", 5, CATEGORY.CROSSBOW, 78), // 31-123 phys, 5% cc, x1.65, r0.85, 20–30% chance to Pierce an Enemy
+			new Name("Gemini Crossbow", 3, CATEGORY.CROSSBOW, 78), // 28-112 phys, 5% cc, x1.6, r1.1, Loads an additional bolt
+			new Name("Flexed Crossbow", 4, CATEGORY.CROSSBOW, 77), // 32-127 phys, 5% cc, x1.6, r0.85, 20–30% increased Bolt Speed
 			new Name("Siege Crossbow", 5, CATEGORY.CROSSBOW, 79), // 29-115 phys, 5% cc, x1.65, r0.75, Grenade Skills Fire an additional Projectile
 
-			new Name("Desolate Crossbow", 10, CATEGORY.CROSSBOW, 77), // 33-132 phys, 5% cc, x1.6, r0.8
-			new Name("Gemini Crossbow", 10, CATEGORY.CROSSBOW, 78), // 28-112 phys, 5% cc, x1.6, r1.1, Loads an additional bolt
+			new Name("Elegant Crossbow", 12.4, CATEGORY.CROSSBOW, 78), // 31-123 phys, 5% cc, x1.65, r0.85, 20–30% chance to Pierce an Enemy
+			new Name("Desolate Crossbow", 13.4, CATEGORY.CROSSBOW, 77), // 33-132 phys, 5% cc, x1.6, r0.8
 
 			// https://poe2db.tw/us/Quarterstaves#QuarterstavesItem
 			new Name("Wrapped Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 0),
@@ -667,16 +665,15 @@ export class NameManager {
 			new Name("Smooth Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 49),
 			new Name("Sinister Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 67),
 			new Name("Lunar Quarterstaff", 1, CATEGORY.QUARTERSTAFF, 72),
-			new Name("Skullcrusher Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 75), // 59-122 phys, 10% cc, x1.3, 20—50% chance to Daze on Hit //TODO Price unknown
-			new Name("Razor Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 77), // 65-108 phys, 10% cc, x1.4
-			new Name("Bolting Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 78), // 24-97 phys, 1-100 lightning, 10% cc, x1.4
-			new Name("Dreaming Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 78), // 99-133 phys, 0% cc, x1.5
-			new Name("Aegis Quarterstaff", 5, CATEGORY.QUARTERSTAFF, 79), // 58-97 phys, 10% cc, x1.4, +12–18% to Block chance
+			new Name("Razor Quarterstaff", 2.5, CATEGORY.QUARTERSTAFF, 77), // 65-108 phys, 10% cc, x1.4
+			new Name("Aegis Quarterstaff", 3, CATEGORY.QUARTERSTAFF, 79), // 58-97 phys, 10% cc, x1.4, +12–18% to Block chance
+			new Name("Skullcrusher Quarterstaff", 4, CATEGORY.QUARTERSTAFF, 75), // 59-122 phys, 10% cc, x1.3, 20—50% chance to Daze on Hit
+			new Name("Striking Quarterstaff", 7, CATEGORY.QUARTERSTAFF, 77), // 53-111 phys, 10% cc, x1.4, 16% increased Melee Strike Range with this weapon
 
-			new Name("Striking Quarterstaff", 10, CATEGORY.QUARTERSTAFF, 77), // 53-111 phys, 10% cc, x1.4, 16% increased Melee Strike Range with this weapon
+			new Name("Dreaming Quarterstaff", 14.7, CATEGORY.QUARTERSTAFF, 78), // 99-133 phys, 0% cc, x1.5
+			new Name("Bolting Quarterstaff", 45.9, CATEGORY.QUARTERSTAFF, 78), // 24-97 phys, 1-100 lightning, 10% cc, x1.4
 
 			// https://poe2db.tw/us/Talismans#TalismansItem
-			//TODO Prices unknown
 			new Name("Changeling Talisman", 1, CATEGORY.TALISMAN, 0),
 			new Name("Nettle Talisman", 1, CATEGORY.TALISMAN, 5),
 			new Name("Cinderbark Talisman", 1, CATEGORY.TALISMAN, 10),
@@ -690,13 +687,12 @@ export class NameManager {
 			new Name("Spiny Talisman", 1, CATEGORY.TALISMAN, 67),
 			new Name("Wildwood Talisman", 1, CATEGORY.TALISMAN, 70),
 			new Name("Ashbark Talisman", 1, CATEGORY.TALISMAN, 72),
-
-			new Name("Alpha Talisman", 10, CATEGORY.TALISMAN, 75), // 63-94 phys, 9% cc, x1.3, +10—15% to Block chance
-			new Name("Fang Talisman", 10, CATEGORY.TALISMAN, 77), // 70-116 phys, 8% cc, x1.25, Minions deal 30—50% increased Damage
-			new Name("Thunder Talisman", 10, CATEGORY.TALISMAN, 77), // 23.1-130.9 phys, 9.9-56.1 lightning, 8% cc, x1.3, 15—25% increased Magnitude of Shock you inflict
-			new Name("Fungal Talisman", 10, CATEGORY.TALISMAN, 78), // 59-98 phys, 8% cc, x1.4
-			new Name("Jade Talisman", 10, CATEGORY.TALISMAN, 78), // 101-151 phys, 5% cc, x1.1
-			new Name("Maji Talisman", 10, CATEGORY.TALISMAN, 79), // 61-114 ogts, 8% cc, x.1.25, +8—12 to Maximum Rage
+			new Name("Alpha Talisman", 2, CATEGORY.TALISMAN, 75), // 63-94 phys, 9% cc, x1.3, +10—15% to Block chance
+			new Name("Fang Talisman", 3, CATEGORY.TALISMAN, 77), // 70-116 phys, 8% cc, x1.25, Minions deal 30—50% increased Damage
+			new Name("Maji Talisman", 3, CATEGORY.TALISMAN, 79), // 61-114 ogts, 8% cc, x.1.25, +8—12 to Maximum Rage
+			new Name("Thunder Talisman", 3.5, CATEGORY.TALISMAN, 77), // 23.1-130.9 phys, 9.9-56.1 lightning, 8% cc, x1.3, 15—25% increased Magnitude of Shock you inflict
+			new Name("Jade Talisman", 4, CATEGORY.TALISMAN, 78), // 101-151 phys, 5% cc, x1.1
+			new Name("Fungal Talisman", 5, CATEGORY.TALISMAN, 78), // 59-98 phys, 8% cc, x1.4
 
 			// https://poe2db.tw/us/Two_Hand_Maces#TwoHandMacesItem
 			new Name("Felled Greatclub", 1, CATEGORY.TWO_HANDED_MACE, 0),
@@ -711,12 +707,12 @@ export class NameManager {
 			new Name("Totemic Greatclub", 1, CATEGORY.TWO_HANDED_MACE, 50),
 			new Name("Anvil Maul", 1, CATEGORY.TWO_HANDED_MACE, 67),
 			new Name("Sacred Maul", 1, CATEGORY.TWO_HANDED_MACE, 72),
-			new Name("Fanatic Greathammer", 5, CATEGORY.TWO_HANDED_MACE, 78), // 101-137 phys, 5% cc, x1.05, Strikes deal Splash Damage
 			new Name("Ruination Maul", 5, CATEGORY.TWO_HANDED_MACE, 79), // 104-127 phys, 8% cc, x1.1, Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage
+			new Name("Fanatic Greathammer", 8, CATEGORY.TWO_HANDED_MACE, 78), // 101-137 phys, 5% cc, x1.05, Strikes deal Splash Damage
 
-			new Name("Ironwood Greathammer", 10, CATEGORY.TWO_HANDED_MACE, 77), // 105-196 phys, 5% cc, x1, Causes 30–50% increased Stun Buildup
 			new Name("Massive Greathammer", 10, CATEGORY.TWO_HANDED_MACE, 77), // 119-161 phys, 5% cc, x1.1
 			new Name("Tawhoan Greatclub", 10, CATEGORY.TWO_HANDED_MACE, 78), // 113-153 phys, 5% cc, x1.1, Warcries Empower an additional Attack
+			new Name("Ironwood Greathammer", 36.8, CATEGORY.TWO_HANDED_MACE, 77), // 105-196 phys, 5% cc, x1, Causes 30–50% increased Stun Buildup
 
 			// https://poe2db.tw/us/Bucklers#BucklersItem
 			new Name("Leather Buckler", 1, CATEGORY.BUCKLER, 0),
@@ -733,7 +729,7 @@ export class NameManager {
 			new Name("Ornate Buckler", 1, CATEGORY.BUCKLER, 65),
 			new Name("Gutspike Buckler", 1, CATEGORY.BUCKLER, 70),
 			new Name("Ancient Buckler", 1, CATEGORY.BUCKLER, 75),
-			new Name("Desert Buckler", 5, CATEGORY.BUCKLER, 80),
+			new Name("Desert Buckler", 1, CATEGORY.BUCKLER, 80),
 
 			// https://poe2db.tw/us/Shields#ShieldsItem
 			new Name("Splintered Tower Shield", 1, CATEGORY.SHIELD_AM, 0),
@@ -762,7 +758,7 @@ export class NameManager {
 			new Name("Mammoth Targe", 1, CATEGORY.SHIELD_AM_EV, 65),
 			new Name("Baroque Targe", 1, CATEGORY.SHIELD_AM_EV, 70),
 			new Name("Soaring Targe", 1, CATEGORY.SHIELD_AM_EV, 75),
-			new Name("Golden Targe", 5, CATEGORY.SHIELD_AM_EV, 80),
+			new Name("Golden Targe", 3, CATEGORY.SHIELD_AM_EV, 80),
 
 			new Name("Blazon Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 0),
 			new Name("Sigil Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 7),
@@ -775,7 +771,7 @@ export class NameManager {
 			new Name("Intricate Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 65),
 			new Name("Sekheman Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 70),
 			new Name("Vaal Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 75),
-			new Name("Blacksteel Crest Shield", 5, CATEGORY.SHIELD_AM_ES, 80),
+			new Name("Blacksteel Crest Shield", 1, CATEGORY.SHIELD_AM_ES, 80),
 
 			// https://poe2db.tw/us/Foci#FociItem
 			new Name("Twig Focus", 1, CATEGORY.FOCUS, 0),
@@ -792,21 +788,21 @@ export class NameManager {
 			new Name("Leyline Focus", 1, CATEGORY.FOCUS, 70),
 			new Name("Sacred Focus", 1, CATEGORY.FOCUS, 75),
 
-			new Name("Tasalian Focus", 20, CATEGORY.FOCUS, 80),
+			new Name("Tasalian Focus", 14.7, CATEGORY.FOCUS, 80),
 
 			// https://poe2db.tw/us/Quivers#QuiversItem
-			new Name("Broadhead Quiver", 1, CATEGORY.QUIVER, 0), // Adds 1 to 3 Physical Damage to Attacks
-			new Name("Two-Point Quiver", 1, CATEGORY.QUIVER, 24), // 20–30% increased Accuracy Rating
-			new Name("Serrated Quiver", 1, CATEGORY.QUIVER, 44), // Attacks have 20–30% chance to cause Bleeding
-			new Name("Toxic Quiver", 5, CATEGORY.QUIVER, 39), // 20–30% chance to Poison on Hit with Attacks
+			new Name("Visceral Quiver", 3, CATEGORY.QUIVER, 65), // 20–30% increased Critical Hit Chance for Attacks
+			new Name("Volant Quiver", 4.5, CATEGORY.QUIVER, 61), // 20–30% increased Arrow Speed
 			new Name("Primed Quiver", 5, CATEGORY.QUIVER, 51), // 7–10% increased Attack Speed
+			new Name("Penetrating Quiver", 8.5, CATEGORY.QUIVER, 55), //100% chance to Pierce an Enemy
 
-			new Name("Fire Quiver", 10, CATEGORY.QUIVER, 8), // Adds 3 to 5 Fire damage to Attacks
-			new Name("Sacral Quiver", 10, CATEGORY.QUIVER, 16), // Gain 2–3 Life per Enemy Hit with Attacks
-			new Name("Blunt Quiver", 10, CATEGORY.QUIVER, 33), // 25–40% increased Stun Buildup
-			new Name("Penetrating Quiver", 10, CATEGORY.QUIVER, 55), //100% chance to Pierce an Enemy
-			new Name("Volant Quiver", 10, CATEGORY.QUIVER, 61), // 20–30% increased Arrow Speed
-			new Name("Visceral Quiver", 10, CATEGORY.QUIVER, 65), // 20–30% increased Critical Hit Chance for Attacks
+			new Name("Fire Quiver", 14.7, CATEGORY.QUIVER, 8), // Adds 3 to 5 Fire damage to Attacks
+			new Name("Two-Point Quiver", 14.7, CATEGORY.QUIVER, 24), // 20–30% increased Accuracy Rating
+			new Name("Blunt Quiver", 14.7, CATEGORY.QUIVER, 33), // 25–40% increased Stun Buildup
+			new Name("Serrated Quiver", 14.7, CATEGORY.QUIVER, 44), // Attacks have 20–30% chance to cause Bleeding
+			new Name("Sacral Quiver", 20.3, CATEGORY.QUIVER, 16), // Gain 2–3 Life per Enemy Hit with Attacks
+			new Name("Toxic Quiver", 20.4, CATEGORY.QUIVER, 39), // 20–30% chance to Poison on Hit with Attacks
+			new Name("Broadhead Quiver", 73.5, CATEGORY.QUIVER, 0), // Adds 1 to 3 Physical Damage to Attacks
 
 			// https://poe2db.tw/us/Helmets
 			new Name("Rusted Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 0),
@@ -820,7 +816,7 @@ export class NameManager {
 			new Name("Warmonger Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 65),
 			new Name("Masked Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 70),
 			new Name("Paragon Greathelm", 1, CATEGORY_CUSTOM.HELMET_AM, 75),
-			new Name("Imperial Greathelm", 5, CATEGORY_CUSTOM.HELMET_AM, 80),
+			new Name("Imperial Greathelm", 7.5, CATEGORY_CUSTOM.HELMET_AM, 80),
 
 			new Name("Shabby Hood", 1, CATEGORY_CUSTOM.HELMET_EV, 0),
 			new Name("Felt Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 10),
@@ -833,7 +829,7 @@ export class NameManager {
 			new Name("Woven Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 65),
 			new Name("Desert Cap", 1, CATEGORY_CUSTOM.HELMET_EV, 70),
 			new Name("Trapper Hood", 1, CATEGORY_CUSTOM.HELMET_EV, 75),
-			new Name("Freebooter Cap", 5, CATEGORY_CUSTOM.HELMET_EV, 80),
+			new Name("Freebooter Cap", 1.5, CATEGORY_CUSTOM.HELMET_EV, 80),
 
 			new Name("Twig Circlet", 1, CATEGORY_CUSTOM.HELMET_ES, 0),
 			new Name("Wicker Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 10),
@@ -846,8 +842,7 @@ export class NameManager {
 			new Name("Skycrown Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 65),
 			new Name("Sorcerous Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 70),
 			new Name("Kamasan Tiara", 1, CATEGORY_CUSTOM.HELMET_ES, 75),
-
-			new Name("Ancestral Tiara", 20, CATEGORY_CUSTOM.HELMET_ES, 80),
+			new Name("Ancestral Tiara", 3.5, CATEGORY_CUSTOM.HELMET_ES, 80),
 
 			new Name("Brimmed Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 5),
 			new Name("Guarded Helm", 1, CATEGORY_CUSTOM.HELMET_AM_EV, 11),
@@ -868,7 +863,7 @@ export class NameManager {
 			new Name("Druidic Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 65),
 			new Name("Saintly Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 70),
 			new Name("Divine Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 75),
-			new Name("Cryptic Crown", 5, CATEGORY_CUSTOM.HELMET_AM_ES, 80),
+			new Name("Cryptic Crown", 1, CATEGORY_CUSTOM.HELMET_AM_ES, 80),
 
 			new Name("Hewn Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 5),
 			new Name("Face Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 10),
@@ -879,7 +874,7 @@ export class NameManager {
 			new Name("Brigand Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 65),
 			new Name("Faridun Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 70),
 			new Name("Soaring Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 75),
-			new Name("Grinning Mask", 5, CATEGORY_CUSTOM.HELMET_EV_ES, 80),
+			new Name("Grinning Mask", 1, CATEGORY_CUSTOM.HELMET_EV_ES, 80),
 
 			// https://poe2db.tw/us/Body_Armours#BodyArmoursItem
 			new Name("Rusted Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 0),
@@ -892,11 +887,10 @@ export class NameManager {
 			new Name("Vaal Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 37),
 			new Name("Juggernaut Plate", 1, CATEGORY_CUSTOM.BODY_AM, 45),
 			new Name("Chieftain Cuirass", 1, CATEGORY_CUSTOM.BODY_AM, 50),
-			new Name("Ornate Plate", 5, CATEGORY_CUSTOM.BODY_AM, 70), // 445 AM, Regenerate 1.5–2.5% of maximum Life per second
-			new Name("Utzaal Cuirass", 5, CATEGORY_CUSTOM.BODY_AM, 75), // 445 AM, 30–40% increased Stun Threshold
-
-			new Name("Soldier Cuirass", 10, CATEGORY_CUSTOM.BODY_AM, 65), // 534 AM
-			new Name("Warlord Cuirass", 10, CATEGORY_CUSTOM.BODY_AM, 80), // 445 AM, +15–25% of Armour also applies to Elemental Damage
+			new Name("Utzaal Cuirass", 2, CATEGORY_CUSTOM.BODY_AM, 75), // 445 AM, 30–40% increased Stun Threshold
+			new Name("Soldier Cuirass", 4, CATEGORY_CUSTOM.BODY_AM, 65), // 534 AM
+			new Name("Warlord Cuirass", 6, CATEGORY_CUSTOM.BODY_AM, 80), // 445 AM, +15–25% of Armour also applies to Elemental Damage
+			new Name("Ornate Plate", 9, CATEGORY_CUSTOM.BODY_AM, 70), // 445 AM, Regenerate 1.5–2.5% of maximum Life per second
 
 			new Name("Leather Vest", 1, CATEGORY_CUSTOM.BODY_EV, 0),
 			new Name("Quilted Vest", 1, CATEGORY_CUSTOM.BODY_EV, 4),
@@ -908,11 +902,10 @@ export class NameManager {
 			new Name("Serpentscale Coat", 1, CATEGORY_CUSTOM.BODY_EV, 36),
 			new Name("Corsair Vest", 1, CATEGORY_CUSTOM.BODY_EV, 45),
 			new Name("Smuggler Coat", 1, CATEGORY_CUSTOM.BODY_EV, 51),
-			new Name("Swiftstalker Coat", 5, CATEGORY_CUSTOM.BODY_EV, 65), // 406 EV, 20–30% reduced Slowing Potency of Debuffs on You
-			new Name("Wyrmscale Coat", 5, CATEGORY_CUSTOM.BODY_EV, 75), // 406 EV, 30–40% increased Elemental Ailment Threshold
-
-			new Name("Slipstrike Vest", 10, CATEGORY_CUSTOM.BODY_EV, 70), // 487 EV
-			new Name("Corsair Coat", 20, CATEGORY_CUSTOM.BODY_EV, 80), // 406 EV, 5% increased Movement Speed
+			new Name("Swiftstalker Coat", 1, CATEGORY_CUSTOM.BODY_EV, 65), // 406 EV, 20–30% reduced Slowing Potency of Debuffs on You
+			new Name("Wyrmscale Coat", 2, CATEGORY_CUSTOM.BODY_EV, 75), // 406 EV, 30–40% increased Elemental Ailment Threshold
+			new Name("Corsair Coat", 2, CATEGORY_CUSTOM.BODY_EV, 80), // 406 EV, 5% increased Movement Speed
+			new Name("Slipstrike Vest", 8.5, CATEGORY_CUSTOM.BODY_EV, 70), // 487 EV
 
 			new Name("Tattered Robe", 1, CATEGORY_CUSTOM.BODY_ES, 0),
 			new Name("Feathered Robe", 1, CATEGORY_CUSTOM.BODY_ES, 5),
@@ -924,11 +917,11 @@ export class NameManager {
 			new Name("Altar Robe", 1, CATEGORY_CUSTOM.BODY_ES, 40),
 			new Name("Elementalist Robe", 1, CATEGORY_CUSTOM.BODY_ES, 45),
 			new Name("Mystic Raiment", 1, CATEGORY_CUSTOM.BODY_ES, 49),
-			new Name("Sacramental Robe", 5, CATEGORY_CUSTOM.BODY_ES, 75), /// 153 ES, 40–50% faster start of Energy Shield Recharge
+			new Name("Feathered Raiment", 5, CATEGORY_CUSTOM.BODY_ES, 80), /// 153 ES, 5–10% of Damage is taken from Mana before Life
 
-			new Name("Flowing Raiment", 10, CATEGORY_CUSTOM.BODY_ES, 70), /// 153 ES, 40–50% increased Mana Regeneration Rate
-			new Name("Feathered Raiment", 10, CATEGORY_CUSTOM.BODY_ES, 80), /// 153 ES, 5–10% of Damage is taken from Mana before Life
-			new Name("Vile Robe", 20, CATEGORY_CUSTOM.BODY_ES, 65), /// 184 ES
+			new Name("Vile Robe", 10, CATEGORY_CUSTOM.BODY_ES, 65), /// 184 ES
+			new Name("Flowing Raiment", 14.7, CATEGORY_CUSTOM.BODY_ES, 70), /// 153 ES, 40–50% increased Mana Regeneration Rate
+			new Name("Sacramental Robe", 14.7, CATEGORY_CUSTOM.BODY_ES, 75), /// 153 ES, 40–50% faster start of Energy Shield Recharge
 
 			new Name("Chain Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 0),
 			new Name("Rogue Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 11),
@@ -938,9 +931,9 @@ export class NameManager {
 			new Name("Scale Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 37),
 			new Name("Knight Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 45),
 			new Name("Ancestral Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 50),
-			new Name("Dastard Armour", 1, CATEGORY_CUSTOM.BODY_AM_EV, 65), // 245 AM, 223 EV, +60–80 to maximum Life
-			new Name("Thane Mail", 1, CATEGORY_CUSTOM.BODY_AM_EV, 80), // 245 AM, 223 EV, Hits against you have 15–25% reduced Critical Damage Bonus
-			new Name("Death Mail", 5, CATEGORY_CUSTOM.BODY_AM_EV, 75), // 294 AM, 268 EV
+			new Name("Death Mail", 1.5, CATEGORY_CUSTOM.BODY_AM_EV, 75), // 294 AM, 268 EV
+			new Name("Dastard Armour", 3, CATEGORY_CUSTOM.BODY_AM_EV, 65), // 245 AM, 223 EV, +60–80 to maximum Life
+			new Name("Thane Mail", 5, CATEGORY_CUSTOM.BODY_AM_EV, 80), // 245 AM, 223 EV, Hits against you have 15–25% reduced Critical Damage Bonus
 
 			new Name("Pilgrim Vestments", 1, CATEGORY_CUSTOM.BODY_AM_ES, 0),
 			new Name("Pelt Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 10),
@@ -950,10 +943,10 @@ export class NameManager {
 			new Name("Sacrificial Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 36),
 			new Name("Cleric Vestments", 1, CATEGORY_CUSTOM.BODY_AM_ES, 45),
 			new Name("Tideseer Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 51),
+			new Name("Wolfskin Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 65), // 294 AM, 101 ES
 			new Name("Conjurer Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 70), // 245 AM, 84 ES, +20–30 to Spirit
 			new Name("Death Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 75), // 245 AM, 84 ES, +1% to all Maximum Elemental Resistances
-			new Name("Seastorm Mantle", 1, CATEGORY_CUSTOM.BODY_AM_ES, 80), // 245 AM, 84 ES, 8–14% of Damage taken Recouped as Life
-			new Name("Wolfskin Mantle", 5, CATEGORY_CUSTOM.BODY_AM_ES, 65), // 294 AM, 101 ES
+			new Name("Seastorm Mantle", 2, CATEGORY_CUSTOM.BODY_AM_ES, 80), // 245 AM, 84 ES, 8–14% of Damage taken Recouped as Life
 
 			new Name("Hermit Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 0),
 			new Name("Waxed Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 11),
@@ -963,13 +956,12 @@ export class NameManager {
 			new Name("Scalper's Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 39),
 			new Name("Scoundrel Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 45),
 			new Name("Ascetic Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 51),
-			new Name("Austere Garb", 1, CATEGORY_CUSTOM.BODY_EV_ES, 80), // 223 EV, 84 ES, 10–15% reduced Elemental Ailment Duration on you
-			new Name("Rambler Jacket", 5, CATEGORY_CUSTOM.BODY_EV_ES, 70), // 223 EV, 84 ES, +7–13% to Chaos Resistance
+			new Name("Falconer's Jacket", 1, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 223 EV, 84 ES, 5% increased Movement Speed
+			new Name("Sleek Jacket", 3, CATEGORY_CUSTOM.BODY_EV_ES, 65), // 268 EV, 101 ES
+			new Name("Rambler Jacket", 3, CATEGORY_CUSTOM.BODY_EV_ES, 70), // 223 EV, 84 ES, +7–13% to Chaos Resistance
+			new Name("Austere Garb", 3, CATEGORY_CUSTOM.BODY_EV_ES, 80), // 223 EV, 84 ES, 10–15% reduced Elemental Ailment Duration on you
 
-			new Name("Sleek Jacket", 10, CATEGORY_CUSTOM.BODY_EV_ES, 65), // 268 EV, 101 ES
-			new Name("Falconer's Jacket", 10, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 223 EV, 84 ES, 5% increased Movement Speed
-
-			new Name("Sacrificial Regalia", 10, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 269 AM, 245 EV, 93 ES, +1 to Level of all Corrupted Skill Gems //TODO Price unknown
+			new Name("Sacrificial Regalia", 1, CATEGORY_CUSTOM.BODY_EV_ES, 75), // 269 AM, 245 EV, 93 ES, +1 to Level of all Corrupted Skill Gems
 
 			// https://poe2db.tw/us/Gloves
 			new Name("Stocky Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 0),
@@ -981,7 +973,8 @@ export class NameManager {
 			new Name("Knightly Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 65),
 			new Name("Ornate Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 70),
 			new Name("Vaal Mitts", 1, CATEGORY_CUSTOM.GLOVES_AM, 75),
-			new Name("Massive Mitts", 5, CATEGORY_CUSTOM.GLOVES_AM, 80),
+
+			new Name("Massive Mitts", 11, CATEGORY_CUSTOM.GLOVES_AM, 80),
 
 			new Name("Suede Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 0),
 			new Name("Firm Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 11),
@@ -992,7 +985,7 @@ export class NameManager {
 			new Name("Stalking Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 65),
 			new Name("Grand Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 70),
 			new Name("Barbed Bracers", 1, CATEGORY_CUSTOM.GLOVES_EV, 75),
-			new Name("Polished Bracers", 5, CATEGORY_CUSTOM.GLOVES_EV, 80),
+			new Name("Polished Bracers", 5.5, CATEGORY_CUSTOM.GLOVES_EV, 80),
 
 			new Name("Torn Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 0),
 			new Name("Sombre Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 12),
@@ -1005,7 +998,7 @@ export class NameManager {
 			new Name("Opulent Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 70),
 			new Name("Vaal Gloves", 1, CATEGORY_CUSTOM.GLOVES_ES, 75),
 
-			new Name("Sirenscale Gloves", 10, CATEGORY_CUSTOM.GLOVES_ES, 80),
+			new Name("Sirenscale Gloves", 11.7, CATEGORY_CUSTOM.GLOVES_ES, 80),
 
 			new Name("Ringmail Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 6),
 			new Name("Layered Gauntlets", 1, CATEGORY_CUSTOM.GLOVES_AM_EV, 16),
@@ -1032,7 +1025,7 @@ export class NameManager {
 			new Name("War Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 65),
 			new Name("Elegant Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 70),
 			new Name("Vaal Wraps", 1, CATEGORY_CUSTOM.GLOVES_EV_ES, 75),
-			new Name("Secured Wraps", 5, CATEGORY_CUSTOM.GLOVES_EV_ES, 80),
+			new Name("Secured Wraps", 7.5, CATEGORY_CUSTOM.GLOVES_EV_ES, 80),
 
 			// https://poe2db.tw/us/Boots#BootsItem
 			new Name("Rough Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 0),
@@ -1044,7 +1037,8 @@ export class NameManager {
 			new Name("Bulwark Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 65),
 			new Name("Ornate Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 70),
 			new Name("Vaal Greaves", 1, CATEGORY_CUSTOM.BOOTS_AM, 75),
-			new Name("Tasalian Greaves", 5, CATEGORY_CUSTOM.BOOTS_AM, 80),
+
+			new Name("Tasalian Greaves", 14.9, CATEGORY_CUSTOM.BOOTS_AM, 80),
 
 			new Name("Rawhide Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 0),
 			new Name("Laced Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 11),
@@ -1055,7 +1049,8 @@ export class NameManager {
 			new Name("Cinched Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 65),
 			new Name("Cavalry Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 70),
 			new Name("Dragonscale Boots", 1, CATEGORY_CUSTOM.BOOTS_EV, 75),
-			new Name("Drakeskin Boots", 5, CATEGORY_CUSTOM.BOOTS_EV, 80),
+
+			new Name("Drakeskin Boots", 12.9, CATEGORY_CUSTOM.BOOTS_EV, 80),
 
 			new Name("Straw Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 0),
 			new Name("Wrapped Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 11),
@@ -1066,8 +1061,7 @@ export class NameManager {
 			new Name("Bound Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 65),
 			new Name("Luxurious Slippers", 1, CATEGORY_CUSTOM.BOOTS_ES, 70),
 			new Name("Sandsworn Sandals", 1, CATEGORY_CUSTOM.BOOTS_ES, 75),
-
-			new Name("Sekhema Sandals", 10, CATEGORY_CUSTOM.BOOTS_ES, 80),
+			new Name("Sekhema Sandals", 5.5, CATEGORY_CUSTOM.BOOTS_ES, 80),
 
 			new Name("Mail Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 6),
 			new Name("Braced Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 16),
@@ -1076,7 +1070,8 @@ export class NameManager {
 			new Name("Veteran Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 65),
 			new Name("Noble Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 70),
 			new Name("Fortress Sabatons", 1, CATEGORY_CUSTOM.BOOTS_AM_EV, 75),
-			new Name("Blacksteel Sabatons", 5, CATEGORY_CUSTOM.BOOTS_AM_EV, 80),
+
+			new Name("Blacksteel Sabatons", 29.2, CATEGORY_CUSTOM.BOOTS_AM_EV, 80),
 
 			new Name("Padded Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 5),
 			new Name("Secured Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 16),
@@ -1085,7 +1080,7 @@ export class NameManager {
 			new Name("Faithful Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 65),
 			new Name("Apostle Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 70),
 			new Name("Warlock Leggings", 1, CATEGORY_CUSTOM.BOOTS_AM_ES, 75),
-			new Name("Cryptic Leggings", 5, CATEGORY_CUSTOM.BOOTS_AM_ES, 80),
+			new Name("Cryptic Leggings", 3, CATEGORY_CUSTOM.BOOTS_AM_ES, 80),
 
 			new Name("Frayed Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 5),
 			new Name("Threaded Shoes", 1, CATEGORY_CUSTOM.BOOTS_EV_ES, 16),
@@ -1097,57 +1092,57 @@ export class NameManager {
 			new Name("Daggerfoot Shoes", 5, CATEGORY_CUSTOM.BOOTS_EV_ES, 80),
 
 			// https://poe2db.tw/us/Amulets#AmuletsItem
-			new Name("Crimson Amulet", 1, CATEGORY.AMULET, 0), // 2–4 Life Regeneration per second
+			new Name("Distorted Amulet", 1, CATEGORY.AMULET, 0).special(), // -1 Suffix Modifier allowed, 2 random instils
+			new Name("Dusk Amulet", 1, CATEGORY.AMULET, 0).special(), // +1 Prefix Modifier allowed, -1 Suffix Modifier allowed
+			new Name("Penumbra Amulet", 1, CATEGORY.AMULET, 0).special(), // +2 Prefix Modifier allowed, -2 Suffix Modifier allowed
+			new Name("Twisted Amulet", 1, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, 2 random instils
+			new Name("Pearlescent Amulet", 1, CATEGORY.AMULET, 8), // +7–10% to all Elemental Resistances
+			new Name("Gloam Amulet", 2, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, +1 Suffix Modifier allowed
+			new Name("Jade Amulet", 5, CATEGORY.AMULET, 8), // +10–15 to Dexterity
+			new Name("Solar Amulet", 6, CATEGORY.AMULET, 30), // +10–15 to Spirit
+			new Name("Bloodstone Amulet", 9, CATEGORY.AMULET, 18), // +30–40 to maximum Life
 
-			new Name("Azure Amulet", 10, CATEGORY.AMULET, 0), // 20–30% increased Mana Regeneration Rate
-			new Name("Distorted Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Suffix Modifier allowed, 2 random instils
-			new Name("Dusk Amulet", 10, CATEGORY.AMULET, 0).special(), // +1 Prefix Modifier allowed, -1 Suffix Modifier allowed
-			new Name("Gloam Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, +1 Suffix Modifier allowed
-			new Name("Penumbra Amulet", 10, CATEGORY.AMULET, 0).special(), // +2 Prefix Modifier allowed, -2 Suffix Modifier allowed
 			new Name("Tenebrous Amulet", 10, CATEGORY.AMULET, 0).special(), // -2 Prefix Modifier allowed, +2 Suffix Modifier allowed
-			new Name("Twisted Amulet", 10, CATEGORY.AMULET, 0).special(), // -1 Prefix Modifier allowed, 2 random instils
-			new Name("Amber Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Strength
-			new Name("Jade Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Dexterity
-			new Name("Lapis Amulet", 10, CATEGORY.AMULET, 8), // +10–15 to Intelligence
-			new Name("Pearlescent Amulet", 10, CATEGORY.AMULET, 8), // +7–10% to all Elemental Resistances
-			new Name("Lunar Amulet", 10, CATEGORY.AMULET, 14), // +20–30 to maximum Energy Shield
-			new Name("Bloodstone Amulet", 10, CATEGORY.AMULET, 18), // +30–40 to maximum Life
-			new Name("Stellar Amulet", 10, CATEGORY.AMULET, 25), // +5–7 to all Attributes
-			new Name("Solar Amulet", 20, CATEGORY.AMULET, 30), // +10–15 to Spirit
-			new Name("Gold Amulet", 20, CATEGORY.AMULET, 35), // 12–20% increased Rarity of Items found
+			new Name("Crimson Amulet", 14.7, CATEGORY.AMULET, 0), // 2–4 Life Regeneration per second
+			new Name("Azure Amulet", 14.7, CATEGORY.AMULET, 0), // 20–30% increased Mana Regeneration Rate
+			new Name("Amber Amulet", 14.7, CATEGORY.AMULET, 8), // +10–15 to Strength
+			new Name("Lapis Amulet", 14.7, CATEGORY.AMULET, 8), // +10–15 to Intelligence
+			new Name("Lunar Amulet", 14.7, CATEGORY.AMULET, 14), // +20–30 to maximum Energy Shield
+			new Name("Gold Amulet", 14.7, CATEGORY.AMULET, 35), // 12–20% increased Rarity of Items found
+			new Name("Stellar Amulet", 22.1, CATEGORY.AMULET, 25), // +5–7 to all Attributes
 
 			// https://poe2db.tw/us/Rings#RingsItem
-			new Name("Iron Ring", 1, CATEGORY.RING, 0), // Adds 1 to 4 Physical Damage to Attacks
-			new Name("Lazuli Ring", 1, CATEGORY.RING, 0), // +20–30 to maximum Mana
-			new Name("Emerald Ring", 1, CATEGORY.RING, 26), // +120–160 to Accuracy Rating
+			new Name("Dusk Ring", 1, CATEGORY.RING, 0).special(), // +1 Prefix Modifier allowed, -1 Suffix Modifier allowed
+			new Name("Gloam Ring", 1, CATEGORY.RING, 0).special(), // -1 Prefix Modifier allowed, +1 Suffix Modifier allowed
+			new Name("Sapphire Ring", 3.5, CATEGORY.RING, 12), // +20–30% to Cold Resistance
 			new Name("Ruby Ring", 5, CATEGORY.RING, 8), // +20–30% to Fire Resistance
-			new Name("Sapphire Ring", 5, CATEGORY.RING, 12), // +20–30% to Cold Resistance
-			new Name("Topaz Ring", 5, CATEGORY.RING, 16), // +20–30% to Lightning Resistance
+			new Name("Emerald Ring", 5, CATEGORY.RING, 26), // +120–160 to Accuracy Rating
+			new Name("Tenebrous Ring", 5.5, CATEGORY.RING, 0).special(), // -2 Prefix Modifier allowed, +2 Suffix Modifier allowed
+			new Name("Breach Ring", 8, CATEGORY.RING, 40), // Maximum Quality is 40%
+			new Name("Prismatic Ring", 9.5, CATEGORY.RING, 35), // +7–10% to all Elemental Resistances
 
-			new Name("Dusk Ring", 10, CATEGORY.RING, 0).special(), // +1 Prefix Modifier allowed, -1 Suffix Modifier allowed
-			new Name("Gloam Ring", 10, CATEGORY.RING, 0).special(), // -1 Prefix Modifier allowed, +1 Suffix Modifier allowed
-			new Name("Penumbra Ring", 10, CATEGORY.RING, 0).special(), // +2 Prefix Modifier allowed, -2 Suffix Modifier allowed
-			new Name("Tenebrous Ring", 10, CATEGORY.RING, 0).special(), // -2 Prefix Modifier allowed, +2 Suffix Modifier allowed
-			new Name("Amethyst Ring", 10, CATEGORY.RING, 20), // +7–13% to Chaos Resistance
-			new Name("Pearl Ring", 10, CATEGORY.RING, 32), // 7–10% increased Cast Speed
-			new Name("Prismatic Ring", 10, CATEGORY.RING, 35), // +7–10% to all Elemental Resistances
-			new Name("Breach Ring", 10, CATEGORY.RING, 40), // Maximum Quality is 40%
-			new Name("Unset Ring", 10, CATEGORY.RING, 44), // Grants 1 additional Skill Slot
-			new Name("Gold Ring", 20, CATEGORY.RING, 40), // 6–15% increased Rarity of Items found
+			new Name("Topaz Ring", 12.4, CATEGORY.RING, 16), // +20–30% to Lightning Resistance
+			new Name("Unset Ring", 12.4, CATEGORY.RING, 44), // Grants 1 additional Skill Slot
+			new Name("Amethyst Ring", 13.2, CATEGORY.RING, 20), // +7–13% to Chaos Resistance
+			new Name("Iron Ring", 14.7, CATEGORY.RING, 0), // Adds 1 to 4 Physical Damage to Attacks
+			new Name("Lazuli Ring", 14.7, CATEGORY.RING, 0), // +20–30 to maximum Mana
+			new Name("Penumbra Ring", 14.7, CATEGORY.RING, 0).special(), // +2 Prefix Modifier allowed, -2 Suffix Modifier allowed
+			new Name("Pearl Ring", 14.7, CATEGORY.RING, 32), // 7–10% increased Cast Speed
+			new Name("Gold Ring", 14.7, CATEGORY.RING, 40), // 6–15% increased Rarity of Items found
 
 			// https://poe2db.tw/us/Belts#BeltsItem
-			new Name("Wide Belt", 1, CATEGORY.BELT, 14), // 20–30% increased Flask Charges gained
-			new Name("Double Belt", 1, CATEGORY.BELT, 44), // 20–30% increased Charm Charges gained
-			new Name("Rawhide Belt", 5, CATEGORY.BELT, 0), // 20–30% increased Life Recovery from Flasks
-			new Name("Linen Belt", 5, CATEGORY.BELT, 0), // 20–30% increased Mana Recovery from Flasks
-			new Name("Plate Belt", 5, CATEGORY.BELT, 25), // +100–140 to Armour
-			new Name("Mail Belt", 5, CATEGORY.BELT, 40), // 10–15% reduced Flask Charges used
 			new Name("Utility Belt", 5, CATEGORY.BELT, 55), // 20% of Flask Recovery applied Instantly
-			new Name("Fine Belt", 5, CATEGORY.BELT, 62), // Flasks gain 0.17 charges per Second
+			new Name("Plate Belt", 6.5, CATEGORY.BELT, 25), // +100–140 to Armour
+			new Name("Heavy Belt", 8.5, CATEGORY.BELT, LEVEL_HEAVY_BELT), // 20–30% increased Stun Threshold
 
-			new Name("Long Belt", 10, CATEGORY.BELT, 20), // 15–20% increased Charm Effect Duration
-			new Name("Ornate Belt", 10, CATEGORY.BELT, 31), // 10–15% reduced Charm Charges used
-			new Name("Heavy Belt", 10, CATEGORY.BELT, LEVEL_HEAVY_BELT), // 20–30% increased Stun Threshold
+			new Name("Ornate Belt", 29.4, CATEGORY.BELT, 31), // 10–15% reduced Charm Charges used
+			new Name("Mail Belt", 29.4, CATEGORY.BELT, 40), // 10–15% reduced Flask Charges used
+			new Name("Double Belt", 29.4, CATEGORY.BELT, 44), // 20–30% increased Charm Charges gained
+			new Name("Fine Belt", 29.4, CATEGORY.BELT, 62), // Flasks gain 0.17 charges per Second
+			new Name("Wide Belt", 36.8, CATEGORY.BELT, 14), // 20–30% increased Flask Charges gained
+			new Name("Long Belt", 44.1, CATEGORY.BELT, 20), // 15–20% increased Charm Effect Duration
+			new Name("Linen Belt", 103, CATEGORY.BELT, 0), // 20–30% increased Mana Recovery from Flasks
+			new Name("Rawhide Belt", 118, CATEGORY.BELT, 0), // 20–30% increased Life Recovery from Flasks
 
 			// https://poe2db.tw/us/Flasks#Flask
 			new Name("Lesser Life Flask", 1, CATEGORY.FLASK_LIFE, 0),
@@ -1167,23 +1162,23 @@ export class NameManager {
 			new Name("Transcendent Life Flask", 1, CATEGORY.FLASK_LIFE, 50),
 			new Name("Transcendent Mana Flask", 1, CATEGORY.FLASK_MANA, 50),
 
-			new Name("Ultimate Life Flask", 20, CATEGORY.FLASK_LIFE, LEVEL_ULTIMATE_FLASK),
-			new Name("Ultimate Mana Flask", 20, CATEGORY.FLASK_MANA, LEVEL_ULTIMATE_FLASK),
+			new Name("Ultimate Mana Flask", 14.7, CATEGORY.FLASK_MANA, LEVEL_ULTIMATE_FLASK),
+			new Name("Ultimate Life Flask", 44.1, CATEGORY.FLASK_LIFE, LEVEL_ULTIMATE_FLASK),
 
 			// https://poe2db.tw/us/Charms#CharmsItem
 			new Name("Ruby Charm", 1, CATEGORY.CHARM, 5), // 20/40, 4s, +25% to Fire Resistance
 			new Name("Sapphire Charm", 1, CATEGORY.CHARM, 5), // 20/40, 4s, +25% to Cold Resistance
+			new Name("Topaz Charm", 1, CATEGORY.CHARM, 5), // 20/40, 4s, +25% to Lightning Resistance
 			new Name("Grounding Charm", 1, CATEGORY.CHARM, 32), // 30/40, 3s, Grants Immunity to Shock
-			new Name("Amethyst Charm", 1, CATEGORY.CHARM, 40), // 30/40, 4s, +18% to Chaos Resistance
-			new Name("Silver Charm", 5, CATEGORY.CHARM, 10), // 20/40, 3s, Your speed is unaffected by Slows
+			new Name("Silver Charm", 3, CATEGORY.CHARM, 10), // 20/40, 3s, Your speed is unaffected by Slows
+			new Name("Stone Charm", 4, CATEGORY.CHARM, 8), // 20/40, 3s, Cannot be Stunned
+			new Name("Thawing Charm", 4, CATEGORY.CHARM, 12), // 40/40, 3s, Grants Immunity to Freeze
+			new Name("Antidote Charm", 5, CATEGORY.CHARM, 24), // 20/40, 3s, Grants Immunity to Poison
+			new Name("Golden Charm", 5, CATEGORY.CHARM, 50), // 80/80, 1s, 15% increased Rarity of Items found
+			new Name("Dousing Charm", 6, CATEGORY.CHARM, 32), // 30/40, 3s, Grants Immunity to Ignite
+			new Name("Staunching Charm", 9.9, CATEGORY.CHARM, 18), // 30/40, 3s, Grants Immunity to Bleeding
 
-			new Name("Topaz Charm", 10, CATEGORY.CHARM, 5), // 20/40, 4s, +25% to Lightning Resistance
-			new Name("Stone Charm", 10, CATEGORY.CHARM, 8), // 20/40, 3s, Cannot be Stunned
-			new Name("Antidote Charm", 10, CATEGORY.CHARM, 24), // 20/40, 3s, Grants Immunity to Poison
-			new Name("Dousing Charm", 10, CATEGORY.CHARM, 32), // 30/40, 3s, Grants Immunity to Ignite
-			new Name("Thawing Charm", 20, CATEGORY.CHARM, 12), // 40/40, 3s, Grants Immunity to Freeze
-			new Name("Staunching Charm", 20, CATEGORY.CHARM, 18), // 30/40, 3s, Grants Immunity to Bleeding
-			new Name("Golden Charm", 20, CATEGORY.CHARM, 50), // 80/80, 1s, 15% increased Rarity of Items found
+			new Name("Amethyst Charm", 10, CATEGORY.CHARM, 40), // 30/40, 4s, +18% to Chaos Resistance
 		);
 
 		return nameManager
